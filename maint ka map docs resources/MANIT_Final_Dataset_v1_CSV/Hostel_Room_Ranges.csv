@@ -1,0 +1,18 @@
+﻿hostel_id,block,room_range_or_space,accommodation_type,published_count,count_computed_from_ranges,difference (computed - published),verification_status,source_ids
+H07,A,7001-7012; 7101-7112,Double,24,24,0,UNVERIFIED,S18
+H07,B,7013-7024; 7113-7124,Double,24,24,0,UNVERIFIED,S18
+H07,C,7025-7050; 7125-7150,Double,50,52,2,UNVERIFIED,S18
+H07,D,70015-70060; 71015-71060; 72015-72060,Double,136,138,2,UNVERIFIED,S18
+H07,D,70001-70014; 71001-71014; 72001-72014,Single,42,42,0,UNVERIFIED,S18
+H07,E,70001-70028; 71001-71028; 72001-72028,Single,94,84,-10,UNVERIFIED,S18
+H12,A,12001-12018; 12101-12119; 12201-12219; 12301-12319,Double,73,75,2,UNVERIFIED,S18
+H12,B,12019-12036; 12120-12137; 12220-12237; 12320-12337,Double,74,72,-2,UNVERIFIED,S18
+H12,C,12037-12055; 12138-12156; 12238-12256; 12338-12356,Double,74,76,2,UNVERIFIED,S18
+H12,D,12056-12073; 12157-12174; 12257-12274; 12357-12374,Double,74,72,-2,UNVERIFIED,S18
+H12,E,Warden Room; Caretaker Room; Visitor's Room; Mess; Guest Room; Sick Room; TV Room; Gym Room,Common/Service,,,,UNVERIFIED,S18
+H09,A,Block-level structure published; 24 rooms; four Type IV quarters,Residential,24,,,UNVERIFIED,S18
+H09,B,Block-level structure published; 24 rooms; four Type IV quarters,Residential,24,,,UNVERIFIED,S18
+H09,C,Bachelor Quarters,Residential,8,,,UNVERIFIED,S18
+H09,D,Bachelor Quarters,Residential,4,,,UNVERIFIED,S18
+H09,E,VIII Quarters,Residential,7,,,UNVERIFIED,S18
+H09,Office & Store,Office & Store,Service,2,,,UNVERIFIED,S18

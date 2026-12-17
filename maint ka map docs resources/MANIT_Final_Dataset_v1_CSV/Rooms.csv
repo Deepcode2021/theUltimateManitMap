@@ -1,0 +1,16 @@
+﻿room_id,building_id,building_as_sourced,floor,room_number,room_name,room_type,department,person,evidence,verification_status,v01_claimed_confidence,source_ids,notes
+ROOM-CH-201,UNRESOLVED,Chemical Engineering Dept,NOT FOUND,CH-201,,Room (venue),Chemical Engineering,NOT FOUND,Venue named in a public document,UNVERIFIED,HIGH,S18,Floor/wing not stated; do not infer from number
+ROOM-CH-207,UNRESOLVED,Chemical Engineering Dept,NOT FOUND,CH-207,,Faculty Office,Chemical Engineering,NOT FOUND (name not in v0.1),Faculty profile gives 'Room CH207',UNVERIFIED,HIGH,S18,Add faculty name + profile URL
+ROOM-B-308,MANIT-B08,"CSE Department, B-Block",2nd Floor (as stated),B-308,,Faculty Office,Computer Science & Engineering,NOT FOUND (name not in v0.1),Public faculty profile,UNVERIFIED,HIGH,S18,Add faculty name + profile URL
+ROOM-EE-322,UNRESOLVED,Electrical Engineering Dept,NOT FOUND,EE 322,,Faculty Office,Electrical Engineering,NOT FOUND (name not in v0.1),Public faculty profile,UNVERIFIED,HIGH,S18,Add faculty name + profile URL
+ROOM-F-206,MANIT-P02,Institutional Building (unconfirmed),NOT FOUND,F-206,,Room,Electronics (label needs verification),NOT FOUND,CPWD tender names room F-206,UNVERIFIED,MODERATE,S18,Purpose unknown
+ROOM-F-207,MANIT-P02,Institutional Building (unconfirmed),NOT FOUND,F-207,,Room,Electronics (label needs verification),NOT FOUND,CPWD tender names room F-207,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-F-208,MANIT-P02,Institutional Building (unconfirmed),NOT FOUND,F-208,,Room,Electronics (label needs verification),NOT FOUND,CPWD tender names room F-208,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-G1,MANIT-P02,Institutional Building (unconfirmed),Ground (as stated),G1,,Classroom,UNKNOWN,NOT FOUND,CPWD tender names G1,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-G2,MANIT-P02,Institutional Building (unconfirmed),Ground (as stated),G2,,Classroom,UNKNOWN,NOT FOUND,CPWD tender names G2,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-G3,MANIT-P02,Institutional Building (unconfirmed),Ground (as stated),G3,,Classroom,UNKNOWN,NOT FOUND,CPWD tender names G3,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-G4,MANIT-P02,Institutional Building (unconfirmed),Ground (as stated),G4,,Classroom,UNKNOWN,NOT FOUND,CPWD tender names G4,UNVERIFIED,MODERATE,S18,Dropped from v0.2 HTML; restored
+ROOM-TB-201,MANIT-B07,New Teaching Block,1st Floor (as stated),TB-201,,Office,IIIT Bhopal / teaching,NOT FOUND,Public IIIT address,UNVERIFIED,HIGH,S18,Not re-found in my searches
+ROOM-TC-102,MANIT-B07,New Teaching Block,NOT FOUND,TC-102,IIIT Bhopal office,Office,IIIT Bhopal,NOT FOUND,"Listed as IIIT Bhopal address: 'Room No TC 102, New Teaching Block'",PARTIALLY_VERIFIED,LOW,S13;S18,v0.1 said 'likely teaching space' - speculation removed
+ROOM-TC-105,MANIT-B07,New Teaching Block,NOT FOUND,TC-105,IIIT Bhopal contact room,Office,IIIT Bhopal,NOT FOUND,"2020 IIIT job notice gives contact 'Room No TC-105, New Teaching Block'",PARTIALLY_VERIFIED,LOW,S14;S18,v0.1 said 'Research/Academic'; source seen says IIIT Bhopal contact
+ROOM-TC-208,MANIT-B07,New Teaching Block,1st Floor (as stated),TC-208,Conference Room,Conference Room,IIIT Bhopal,NOT FOUND,IIIT admission notice calls it Conference Room,UNVERIFIED,HIGH,S18,Not re-found in my searches

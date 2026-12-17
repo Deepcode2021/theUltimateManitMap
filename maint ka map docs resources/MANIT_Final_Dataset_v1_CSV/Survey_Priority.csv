@@ -1,0 +1,13 @@
+﻿priority,building_id,building,"rationale (my judgement, not data)",capture
+P0,MANIT-B07,New Teaching Block (NTB),"Heavy daily classroom use by multiple institutes; large, complex; room series TB/TC; CRF inside","All floors, room numbers, stairs, lifts, toilets, entrances"
+P0,MANIT-B06,Learning Resource Centre,High traffic; 3 floors; multi-part; plan exists as text only,"Stairs, lifts, entrances; match the 38 spaces to physical rooms"
+P0,MANIT-B01,Institute Main Building,Admin offices students need; nothing is known,"Floors, offices, entrances"
+P0,MANIT-B04 / MANIT-B08,Department blocks (4) incl. CSE B-Block,Faculty/lab/classroom search is a core use case; only 4 rooms known,"Per block: floors, labs, HOD/dept offices, faculty doors"
+P0,MANIT-B26/B27/B35,"Hostels 1, 2 and 10 (fresher hostels in different years)",High traffic; allocation varies by year,"Blocks, floors, room ranges, entrances"
+P1,MANIT-B02,Auditorium & canteen,Events; capacity conflict,"Capacity, entrances, floors"
+P1,MANIT-B18 / MANIT-P01,Hostels 7 and 12 (girls),Ranges exist but counts conflict,Verify ranges; entrances
+P1,MANIT-B28-B34,"Hostels 3-6, 8, 9, 11",No room data,"Blocks, floors, ranges"
+P1,"MANIT-B24, B05, B50, B51","Sports complex, dispensary, CCF, CRF",Student services,"Rooms, entrances"
+P1,MANIT-P02,"Institutional Building (rooms F-206..208, G1..G4)",Identity unknown - identify first,Which building it is
+P2,MANIT-B40..B49,"Co-op store, substation, estate office, NCC, flats, sheds, labs, temple",Low student traffic / simple,"Entrances, coordinates"
+P2,RES,Residential quarters,Restricted; simple,Coordinates only

@@ -1,0 +1,156 @@
+[
+  {
+    "poi_id": "POI-01",
+    "name": "Radhakrishnan Auditorium",
+    "type": "Auditorium",
+    "building_id": "MANIT-B02",
+    "building_raw": "MANIT-B02",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11",
+      "S12"
+    ],
+    "note": "capacity conflict (1000 vs ~800)"
+  },
+  {
+    "poi_id": "POI-02",
+    "name": "Dispensary",
+    "type": "Medical",
+    "building_id": "MANIT-B05",
+    "building_raw": "MANIT-B05",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S09",
+      "S12"
+    ],
+    "note": "Free for students/staff per S12"
+  },
+  {
+    "poi_id": "POI-03",
+    "name": "Sports complex (indoor games, badminton, TT, chess, meditation hall)",
+    "type": "Sports",
+    "building_id": "MANIT-B24",
+    "building_raw": "MANIT-B24",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11",
+      "S12"
+    ],
+    "note": null
+  },
+  {
+    "poi_id": "POI-04",
+    "name": "Central Library / LRC",
+    "type": "Library",
+    "building_id": "MANIT-B06",
+    "building_raw": "MANIT-B06",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S12",
+      "S11"
+    ],
+    "note": null
+  },
+  {
+    "poi_id": "POI-05",
+    "name": "State Bank of India branch + ATM",
+    "type": "Bank/ATM",
+    "building_id": null,
+    "building_raw": "NOT FOUND",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S09",
+      "S10",
+      "S11"
+    ],
+    "note": "Location on campus not found"
+  },
+  {
+    "poi_id": "POI-06",
+    "name": "Post office",
+    "type": "Post",
+    "building_id": null,
+    "building_raw": "NOT FOUND",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S09",
+      "S11"
+    ],
+    "note": "Location not found"
+  },
+  {
+    "poi_id": "POI-07",
+    "name": "Canteen / cafeteria",
+    "type": "Food",
+    "building_id": "MANIT-B02",
+    "building_raw": "MANIT-B02 (v0.1 says canteen is with auditorium)",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S09",
+      "S18"
+    ],
+    "note": "Others not located"
+  },
+  {
+    "poi_id": "POI-08",
+    "name": "Shopping complex",
+    "type": "Commercial",
+    "building_id": null,
+    "building_raw": "NOT FOUND",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11"
+    ],
+    "note": "Cooperative Store is B40 per v0.1 - may differ"
+  },
+  {
+    "poi_id": "POI-09",
+    "name": "Lotus Lake and MANIT Boat Club",
+    "type": "Recreation",
+    "building_id": null,
+    "building_raw": "NOT FOUND",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11"
+    ],
+    "note": "Secondary only"
+  },
+  {
+    "poi_id": "POI-10",
+    "name": "Temple",
+    "type": "Religious",
+    "building_id": "MANIT-B49",
+    "building_raw": "MANIT-B49",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S18"
+    ],
+    "note": null
+  },
+  {
+    "poi_id": "POI-11",
+    "name": "Government Primary School",
+    "type": "Education",
+    "building_id": "MANIT-B23",
+    "building_raw": "MANIT-B23",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11",
+      "S18"
+    ],
+    "note": null
+  },
+  {
+    "poi_id": "POI-12",
+    "name": "Guest house (faculty/VIP)",
+    "type": "Accommodation",
+    "building_id": "MANIT-B10",
+    "building_raw": "MANIT-B10",
+    "coordinates_status": "NOT_FOUND",
+    "source_ids": [
+      "S11",
+      "S18"
+    ],
+    "note": "May be two different buildings"
+  }
+]

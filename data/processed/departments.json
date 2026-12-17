@@ -1,0 +1,415 @@
+[
+  {
+    "department_id": "DEP-01",
+    "name": "Architecture and Planning",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-02",
+    "name": "Biological Science and Engineering",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-03",
+    "name": "Chemical Engineering",
+    "type": "Academic",
+    "building_id": "MANIT-B04-CHEM",
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-04",
+    "name": "Chemistry",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-05",
+    "name": "Civil Engineering",
+    "type": "Academic",
+    "building_id": "MANIT-B04-CIVIL",
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-06",
+    "name": "Computer Science and Engineering",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-07",
+    "name": "Electrical Engineering",
+    "type": "Academic",
+    "building_id": "MANIT-B04-ELEC",
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-08",
+    "name": "Electronics and Communication Engineering",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-09",
+    "name": "Humanities",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-10",
+    "name": "Management Studies",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-11",
+    "name": "Materials and Metallurgical Engineering",
+    "type": "Academic",
+    "building_id": "MANIT-B04-CHEM",
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-12",
+    "name": "Mathematics, Bioinformatics and Computer Application",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-13",
+    "name": "Mechanical Engineering",
+    "type": "Academic",
+    "building_id": "MANIT-B04-MECH",
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "DEP-14",
+    "name": "Physics",
+    "type": "Academic",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-01",
+    "name": "Energy Centre",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-02",
+    "name": "Centre of Excellence in Water Management",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-03",
+    "name": "Centre of Excellence in Product Design and Smart Manufacturing",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-04",
+    "name": "Central Computing Facility",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-05",
+    "name": "ROLTA Incubation Centre",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "v0.1",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "department_id": "CTR-06",
+    "name": "Central Research Facility (CRF)",
+    "type": "Centre",
+    "building_id": "MANIT-B07",
+    "building_raw": "MANIT-B07 (per v0.1; NTB)",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "origin": "S10 + v0.1",
+    "source_ids": [
+      "S10",
+      "S18"
+    ],
+    "notes": "Existence from S10; NTB location from v0.1 only"
+  },
+  {
+    "department_id": "CTR-07",
+    "name": "Centre of Excellence in Artificial Intelligence",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "S10 (new)",
+    "source_ids": [
+      "S10"
+    ],
+    "notes": "Named in a secondary source but absent from v0.1 - confirm on manit.ac.in"
+  },
+  {
+    "department_id": "CTR-08",
+    "name": "Centre of Excellence in Cable Technology",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "S10 (new)",
+    "source_ids": [
+      "S10"
+    ],
+    "notes": "Named in a secondary source but absent from v0.1 - confirm on manit.ac.in"
+  },
+  {
+    "department_id": "CTR-09",
+    "name": "Data Center",
+    "type": "Centre",
+    "building_id": null,
+    "building_raw": "UNRESOLVED",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "UNVERIFIED",
+    "origin": "S10 (new)",
+    "source_ids": [
+      "S10"
+    ],
+    "notes": "Named in a secondary source; may be part of CCF"
+  },
+  {
+    "department_id": "ORG-01",
+    "name": "IIIT Bhopal (hosted at MANIT)",
+    "type": "External institute",
+    "building_id": "MANIT-B07",
+    "building_raw": "MANIT-B07",
+    "floor": null,
+    "hod_office_room": null,
+    "dept_office_room": null,
+    "official_url": null,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "origin": "S08;S09;S13;S14;S16",
+    "source_ids": [
+      "S08",
+      "S09",
+      "S13",
+      "S14",
+      "S16"
+    ],
+    "notes": "Separate institute using part of NTB; rooms TC-102, TC-105"
+  }
+]

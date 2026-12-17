@@ -1,0 +1,200 @@
+[
+  {
+    "floor_id": "FLR-B06-G",
+    "building_id": "MANIT-B06",
+    "floor_name": "Ground",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Ground-floor spaces in Library_Floorplan"
+  },
+  {
+    "floor_id": "FLR-B06-1",
+    "building_id": "MANIT-B06",
+    "floor_name": "First",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "floor_id": "FLR-B06-2",
+    "building_id": "MANIT-B06",
+    "floor_name": "Second",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null
+  },
+  {
+    "floor_id": "FLR-B08-2",
+    "building_id": "MANIT-B08",
+    "floor_name": "2nd Floor, B-Block (as stated)",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Inferred from room B-308 claim only; other floors unknown"
+  },
+  {
+    "floor_id": "FLR-B07-1",
+    "building_id": "MANIT-B07",
+    "floor_name": "1st Floor (as stated)",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Claimed for TB-201 and TC-208; other floors unknown"
+  },
+  {
+    "floor_id": "FLR-P02-G",
+    "building_id": "MANIT-P02",
+    "floor_name": "Ground (as stated)",
+    "floor_number": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Claimed for G1-G4 only"
+  },
+  {
+    "floor_id": "FLR-B04-CIVIL-G",
+    "building_id": "MANIT-B04-CIVIL",
+    "floor_name": "Ground Floor",
+    "floor_number": 0,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-CIVIL-1",
+    "building_id": "MANIT-B04-CIVIL",
+    "floor_name": "First Floor",
+    "floor_number": 1,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-CIVIL-2",
+    "building_id": "MANIT-B04-CIVIL",
+    "floor_name": "Second Floor",
+    "floor_number": 2,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-MECH-G",
+    "building_id": "MANIT-B04-MECH",
+    "floor_name": "Ground Floor",
+    "floor_number": 0,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-MECH-1",
+    "building_id": "MANIT-B04-MECH",
+    "floor_name": "First Floor",
+    "floor_number": 1,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-MECH-2",
+    "building_id": "MANIT-B04-MECH",
+    "floor_name": "Second Floor",
+    "floor_number": 2,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-CHEM-G",
+    "building_id": "MANIT-B04-CHEM",
+    "floor_name": "Ground Floor",
+    "floor_number": 0,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-CHEM-1",
+    "building_id": "MANIT-B04-CHEM",
+    "floor_name": "First Floor",
+    "floor_number": 1,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-CHEM-2",
+    "building_id": "MANIT-B04-CHEM",
+    "floor_name": "Second Floor",
+    "floor_number": 2,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-ELEC-G",
+    "building_id": "MANIT-B04-ELEC",
+    "floor_name": "Ground Floor",
+    "floor_number": 0,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-ELEC-1",
+    "building_id": "MANIT-B04-ELEC",
+    "floor_name": "First Floor",
+    "floor_number": 1,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  },
+  {
+    "floor_id": "FLR-B04-ELEC-2",
+    "building_id": "MANIT-B04-ELEC",
+    "floor_name": "Second Floor",
+    "floor_number": 2,
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+  }
+]

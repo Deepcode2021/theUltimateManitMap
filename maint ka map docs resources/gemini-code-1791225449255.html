@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANIT Bhopal - GIS & Indoor Mapping Dataset (v0.2)</title>
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #2563eb;
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --border: #e2e8f0;
+            --text: #0f172a;
+            --text-muted: #64748b;
+            
+            --badge-high-bg: #dcfce7;
+            --badge-high-fg: #15803d;
+            --badge-med-bg: #fef9c3;
+            --badge-med-fg: #a16207;
+            --badge-low-bg: #fee2e2;
+            --badge-low-fg: #b91c1c;
+
+            --badge-p0-bg: #fef2f2;
+            --badge-p0-fg: #dc2626;
+            --badge-p1-bg: #fff7ed;
+            --badge-p1-fg: #ea580c;
+            --badge-p2-bg: #f0fdf4;
+            --badge-p2-fg: #16a34a;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.5; padding: 2rem 1rem; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        
+        header { background-color: var(--primary); color: #ffffff; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        header h1 { font-size: 1.875rem; font-weight: 700; margin-bottom: 0.5rem; }
+        header p { color: #94a3b8; font-size: 0.95rem; }
+
+        .section-title { font-size: 1.35rem; font-weight: 700; color: var(--primary); margin: 2rem 0 1rem 0; padding-bottom: 0.5rem; border-bottom: 2px solid var(--border); }
+        .card { background-color: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+
+        .table-responsive { width: 100%; overflow-x: auto; background-color: var(--surface); border: 1px solid var(--border); border-radius: 8px; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem; }
+        th { background-color: #f1f5f9; color: var(--primary); font-weight: 600; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+        td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); color: var(--text); vertical-align: top; }
+        tr:last-child td { border-bottom: none; }
+        tr:hover td { background-color: #f8fafc; }
+
+        .badge { display: inline-block; padding: 0.2rem 0.5rem; font-size: 0.75rem; font-weight: 600; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.025em; }
+        .badge-high { background-color: var(--badge-high-bg); color: var(--badge-high-fg); }
+        .badge-medium { background-color: var(--badge-med-bg); color: var(--badge-med-fg); }
+        .badge-low { background-color: var(--badge-low-bg); color: var(--badge-low-fg); }
+        .badge-p0 { background-color: var(--badge-p0-bg); color: var(--badge-p0-fg); border: 1px solid #fca5a5; }
+        .badge-p1 { background-color: var(--badge-p1-bg); color: var(--badge-p1-fg); border: 1px solid #fdba74; }
+        .badge-p2 { background-color: var(--badge-p2-bg); color: var(--badge-p2-fg); border: 1px solid #86efac; }
+
+        .code-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background-color: #f1f5f9; padding: 0.1rem 0.3rem; border-radius: 4px; color: #0f172a; font-size: 0.825rem; }
+        ul, ol { padding-left: 1.25rem; margin-bottom: 1rem; }
+        li { margin-bottom: 0.5rem; font-size: 0.95rem; }
+        .meta-text { color: var(--text-muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>MANIT Bhopal Campus Digital Map Dataset</h1>
+        <p>Merged Spatial Database v0.2 | Includes Master Data & Second-Pass Search Report Updates</p>
+    </header>
+
+    <!-- TABLE 1: CAMPUS -->
+    <h2 class="section-title">Table 1 — Campus Overview</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>campus_id</th>
+                    <th>name</th>
+                    <th>area</th>
+                    <th>student_intake</th>
+                    <th>residential_units</th>
+                    <th>boundary_source</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="code-tag">MANIT-001</span></td>
+                    <td>Maulana Azad National Institute of Technology</td>
+                    <td>650 acres</td>
+                    <td>1,840 (1,465 Boys, 375 Girls)</td>
+                    <td>368 Staff Quarters</td>
+                    <td>Govt Compendium (2011-12)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLE 2: BUILDINGS -->
+    <h2 class="section-title">Table 2 — Main Building Inventory</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>building_id</th>
+                    <th>name</th>
+                    <th>type</th>
+                    <th>department</th>
+                    <th>floors/capacity</th>
+                    <th>source</th>
+                    <th>confidence</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="code-tag">MANIT-B01</span></td>
+                    <td>Institute Main Building</td>
+                    <td>Admin/Academic</td>
+                    <td>Administration</td>
+                    <td>NOT FOUND</td>
+                    <td>Campus Master Plan</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">MANIT-B02</span></td>
+                    <td>Radhakrishnan Auditorium</td>
+                    <td>Auditorium</td>
+                    <td>Administration</td>
+                    <td>800 to 1,000 Capacity</td>
+                    <td>Base Plan / Wikipedia</td>
+                    <td><span class="badge badge-medium">MEDIUM</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">MANIT-B03</span></td>
+                    <td>Energy Centre</td>
+                    <td>Research</td>
+                    <td>Energy</td>
+                    <td>NOT FOUND</td>
+                    <td>MANIT Official</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">MANIT-B04</span></td>
+                    <td>Department Blocks (x4)</td>
+                    <td>Academic</td>
+                    <td>Multiple</td>
+                    <td>NOT FOUND</td>
+                    <td>Campus Base Plan</td>
+                    <td><span class="badge badge-medium">MEDIUM</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">BLD-NTB</span></td>
+                    <td>New Teaching Block (NTB)</td>
+                    <td>Academic</td>
+                    <td>Multiple / IIIT</td>
+                    <td>G+1 (Min)</td>
+                    <td>IIIT Bhopal</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">BLD-LRC</span></td>
+                    <td>Central Library / LRC</td>
+                    <td>Library</td>
+                    <td>Central Library</td>
+                    <td>3 (G+2)</td>
+                    <td>library.manit.ac.in</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">BLD-NEW</span></td>
+                    <td>New Classroom Complex (Planned)</td>
+                    <td>Academic</td>
+                    <td>Unknown</td>
+                    <td>6 Blocks x 250 Capacity</td>
+                    <td>CPWD Tender 37765057</td>
+                    <td><span class="badge badge-medium">MEDIUM</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLE 4: ROOMS -->
+    <h2 class="section-title">Table 4 — Verified Room Level Data</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>room_id</th>
+                    <th>building</th>
+                    <th>room_number</th>
+                    <th>room_type</th>
+                    <th>department</th>
+                    <th>source</th>
+                    <th>confidence</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="code-tag">ROOM-CH-201</span></td>
+                    <td>Chemical Engineering Dept</td>
+                    <td>CH-201</td>
+                    <td>Room (Venue)</td>
+                    <td>Chemical Engineering</td>
+                    <td>Public Document</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">ROOM-CH-207</span></td>
+                    <td>Chemical Engineering Dept</td>
+                    <td>CH-207</td>
+                    <td>Faculty Office</td>
+                    <td>Chemical Engineering</td>
+                    <td>Faculty Profile</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">ROOM-B-308</span></td>
+                    <td>CSE Department (Block B, 2F)</td>
+                    <td>B-308</td>
+                    <td>Faculty Office</td>
+                    <td>Computer Science & Eng</td>
+                    <td>Faculty Profile</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">ROOM-EE-322</span></td>
+                    <td>Electrical Engineering Dept</td>
+                    <td>EE 322</td>
+                    <td>Faculty Office</td>
+                    <td>Electrical Engineering</td>
+                    <td>Faculty Profile</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">ROOM-F-206</span></td>
+                    <td>Electronics Dept (Inst. Bldg)</td>
+                    <td>F-206</td>
+                    <td>Room</td>
+                    <td>Electronics</td>
+                    <td>CPWD Tender</td>
+                    <td><span class="badge badge-medium">MEDIUM</span></td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">RM-NTB-201</span></td>
+                    <td>New Teaching Block (NTB)</td>
+                    <td>TB-201</td>
+                    <td>Office</td>
+                    <td>IIIT (Guest)</td>
+                    <td>iiitbhopal.ac.in</td>
+                    <td><span class="badge badge-high">HIGH</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLE 7: HOSTELS -->
+    <h2 class="section-title">Table 7 — Hostel Allocations</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>hostel_id</th>
+                    <th>name</th>
+                    <th>gender</th>
+                    <th>allocation (secondary)</th>
+                    <th>source</th>
+                    <th>confidence</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><span class="code-tag">H01</span></td><td>Hostel No. 1 (Homi J. Bhabha)</td><td>Boys</td><td>First Year</td><td>PaGaLGuY / Tender</td><td><span class="badge badge-high">HIGH</span></td></tr>
+                <tr><td><span class="code-tag">H02</span></td><td>Hostel No. 2 (Vikram Sarabhai)</td><td>Boys</td><td>First Year</td><td>PaGaLGuY / Tender</td><td><span class="badge badge-high">HIGH</span></td></tr>
+                <tr><td><span class="code-tag">H03</span></td><td>Hostel No. 3</td><td>Boys</td><td>First Year</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H04</span></td><td>Hostel No. 4</td><td>Boys</td><td>Second Year</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H05</span></td><td>Hostel No. 5 (M. Visvesvarayya)</td><td>Boys</td><td>Second Year</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H06</span></td><td>Hostel No. 6</td><td>Boys</td><td>Second Year</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H07</span></td><td>Hostel No. 7</td><td>Girls</td><td>Girls</td><td>Base Data</td><td><span class="badge badge-high">HIGH</span></td></tr>
+                <tr><td><span class="code-tag">H08</span></td><td>Hostel No. 8 (Blocks A & B)</td><td>Boys</td><td>Third Year</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H09</span></td><td>Hostel No. 9</td><td>Unknown</td><td>NRI Students</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+                <tr><td><span class="code-tag">H10</span></td><td>Hostel No. 10 (Blocks A-D)</td><td>Boys</td><td>Fourth Year & PG</td><td>PaGaLGuY Circular</td><td><span class="badge badge-medium">MEDIUM</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLE 8: HOSTEL 7 ROOM RANGES -->
+    <h2 class="section-title">Table 8 — Hostel 7 (Girls) Room Configuration</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>hostel_id</th>
+                    <th>block</th>
+                    <th>room_ranges</th>
+                    <th>capacity</th>
+                    <th>type</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="code-tag">H07</span></td>
+                    <td>A</td>
+                    <td>7001-7012; 7101-7112</td>
+                    <td>24 Rooms</td>
+                    <td>Double</td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">H07</span></td>
+                    <td>B</td>
+                    <td>7013-7024; 7113-7124</td>
+                    <td>24 Rooms</td>
+                    <td>Double</td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">H07</span></td>
+                    <td>C</td>
+                    <td>7025-7050; 7125-7150</td>
+                    <td>50 Rooms</td>
+                    <td>Double</td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">H07</span></td>
+                    <td>D</td>
+                    <td>70015-70060; 71015-71060; 72015-72060</td>
+                    <td>136 Rooms</td>
+                    <td>Double</td>
+                </tr>
+                <tr>
+                    <td><span class="code-tag">H07</span></td>
+                    <td>D</td>
+                    <td>70001-70014; 71001-71014; 72001-72014</td>
+                    <td>42 Rooms</td>
+                    <td>Single</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- TABLE 9: RESIDENTIAL -->
+    <h2 class="section-title">Table 9 — Staff Residential Units (Mapped via Tenders)</h2>
+    <div class="card">
+        <p class="meta-text" style="margin-bottom: 1rem;">Note: 368 total staff quarters exist. Below are units verified via CPWD and internal maintenance tenders. Coordinates require on-site mapping.</p>
+        <ul>
+            <li><strong>Type II Quarters:</strong> II/08, II/09, II/11 (Source: Tender MANIT/BS/2018/2335)</li>
+            <li><strong>Type III Quarters:</strong> III/08, III/10, III/12, III/14 (Source: Tender MANIT/BS/2018/2335)</li>
+            <li><strong>Type VIII Quarters:</strong> 3 Units scheduled for renovation (Source: CPWD Tender detail)</li>
+        </ul>
+    </div>
+
+    <!-- FIELD SURVEY PRIORITY -->
+    <h2 class="section-title">Revised Field Survey Priority Matrix</h2>
+    <div class="card">
+        <ul>
+            <li>
+                <span class="badge badge-p0">Priority 0 (Survey First)</span> 
+                <strong>Core Academic & First Year Routes:</strong> New Teaching Block (NTB), Central Library / LRC, Main Administrative Building, CSE, ECE, EE Departments, and First-Year Hostels (1, 2, 3).
+            </li>
+            <li>
+                <span class="badge badge-p1">Priority 1 (Important)</span> 
+                <strong>Secondary Departments & Hostels:</strong> Civil, Mechanical, Chemical, Architecture, Physics, Chemistry, Maths, Bio, Humanities, Management, Hostels 4-10, Auditorium, Computer Centre, Sports Complex, Dispensary, and Canteens.
+            </li>
+            <li>
+                <span class="badge badge-p2">Priority 2 (Lower Priority)</span> 
+                <strong>Peripheral/Restricted Zones:</strong> Workshops, Residential Quarters, Guest House, Substations, Minor structures.
+            </li>
+        </ul>
+    </div>
+
+    <div class="card meta-text" style="background-color: #f8fafc;">
+        <strong>Forensic Note:</strong> The MANIT Telephone Directory (2021) lists 4-digit phone extensions rather than physical room numbers for faculty. Therefore, faculty room mapping mandates physical door-to-door cataloging across the Priority 0 and Priority 1 blocks.
+    </div>
+
+</div>
+
+</body>
+</html>

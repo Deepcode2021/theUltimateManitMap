@@ -1,0 +1,4863 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+  "generated_at": "2026-12-16T16:00:58.475807+00:00",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BOUNDARY-WAY-360267597",
+      "properties": {
+        "candidate_id": "CAND-OSM-BOUNDARY-WAY-360267597",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/360267597",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "campus_boundary",
+        "proposed_name": "Maulana Azad National Insititute of Technology",
+        "match_method": "proximity_hint_review_only",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM perimeter way/360267597 contains university boundary polygon, phone (+91 755 4051000), website, and Wikidata Q6792425 while Campus.csv has boundary NOT FOUND."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4041945,
+              23.2208152
+            ],
+            [
+              77.404127,
+              23.2207597
+            ],
+            [
+              77.4040219,
+              23.2206632
+            ],
+            [
+              77.4039686,
+              23.2206189
+            ],
+            [
+              77.4039581,
+              23.2206114
+            ],
+            [
+              77.4037936,
+              23.2207466
+            ],
+            [
+              77.4032707,
+              23.2204732
+            ],
+            [
+              77.4028429,
+              23.2201997
+            ],
+            [
+              77.4029943,
+              23.2199522
+            ],
+            [
+              77.402577,
+              23.2197256
+            ],
+            [
+              77.4020277,
+              23.2193713
+            ],
+            [
+              77.4016562,
+              23.2190267
+            ],
+            [
+              77.4012513,
+              23.2185882
+            ],
+            [
+              77.4008094,
+              23.2183681
+            ],
+            [
+              77.4003833,
+              23.2182888
+            ],
+            [
+              77.3998516,
+              23.2180979
+            ],
+            [
+              77.399581,
+              23.2179572
+            ],
+            [
+              77.3994378,
+              23.2178827
+            ],
+            [
+              77.3988938,
+              23.2176028
+            ],
+            [
+              77.398804,
+              23.2173892
+            ],
+            [
+              77.3983533,
+              23.2169459
+            ],
+            [
+              77.3979466,
+              23.2167857
+            ],
+            [
+              77.3975364,
+              23.2164426
+            ],
+            [
+              77.3974325,
+              23.2163116
+            ],
+            [
+              77.3975434,
+              23.2160737
+            ],
+            [
+              77.3977793,
+              23.2156336
+            ],
+            [
+              77.3976983,
+              23.2154233
+            ],
+            [
+              77.3975751,
+              23.2151838
+            ],
+            [
+              77.3979765,
+              23.2146984
+            ],
+            [
+              77.3981403,
+              23.2143958
+            ],
+            [
+              77.3981843,
+              23.2142599
+            ],
+            [
+              77.3993005,
+              23.213488
+            ],
+            [
+              77.3992977,
+              23.2131514
+            ],
+            [
+              77.3992027,
+              23.212886
+            ],
+            [
+              77.3989157,
+              23.2123051
+            ],
+            [
+              77.3987273,
+              23.2119346
+            ],
+            [
+              77.3986534,
+              23.2115786
+            ],
+            [
+              77.3983357,
+              23.2101326
+            ],
+            [
+              77.3991051,
+              23.2098352
+            ],
+            [
+              77.4005783,
+              23.2092801
+            ],
+            [
+              77.401448,
+              23.2082024
+            ],
+            [
+              77.4020713,
+              23.2073415
+            ],
+            [
+              77.4027685,
+              23.206801
+            ],
+            [
+              77.403022,
+              23.2067331
+            ],
+            [
+              77.4033161,
+              23.2065729
+            ],
+            [
+              77.4038654,
+              23.2064823
+            ],
+            [
+              77.4047246,
+              23.2063722
+            ],
+            [
+              77.4061247,
+              23.2061016
+            ],
+            [
+              77.4065508,
+              23.2064447
+            ],
+            [
+              77.4077942,
+              23.206046
+            ],
+            [
+              77.4084366,
+              23.206046
+            ],
+            [
+              77.4088477,
+              23.2061444
+            ],
+            [
+              77.4091628,
+              23.2062576
+            ],
+            [
+              77.4098125,
+              23.2063256
+            ],
+            [
+              77.4099903,
+              23.2063661
+            ],
+            [
+              77.4102438,
+              23.2067318
+            ],
+            [
+              77.4104534,
+              23.2070861
+            ],
+            [
+              77.4105379,
+              23.2072706
+            ],
+            [
+              77.4106048,
+              23.2073904
+            ],
+            [
+              77.411022,
+              23.2078564
+            ],
+            [
+              77.4116911,
+              23.2076428
+            ],
+            [
+              77.4119499,
+              23.207502
+            ],
+            [
+              77.4122492,
+              23.2073936
+            ],
+            [
+              77.4126728,
+              23.2074731
+            ],
+            [
+              77.4127152,
+              23.2074319
+            ],
+            [
+              77.4133924,
+              23.2074159
+            ],
+            [
+              77.4133451,
+              23.2077752
+            ],
+            [
+              77.4133401,
+              23.2080955
+            ],
+            [
+              77.4134273,
+              23.2082695
+            ],
+            [
+              77.4134746,
+              23.2086699
+            ],
+            [
+              77.4135529,
+              23.2087563
+            ],
+            [
+              77.4138979,
+              23.2091368
+            ],
+            [
+              77.4139576,
+              23.2092489
+            ],
+            [
+              77.4140547,
+              23.2094938
+            ],
+            [
+              77.4140572,
+              23.2096128
+            ],
+            [
+              77.4142913,
+              23.2098233
+            ],
+            [
+              77.4143983,
+              23.2100773
+            ],
+            [
+              77.4144133,
+              23.2102695
+            ],
+            [
+              77.4143489,
+              23.2103835
+            ],
+            [
+              77.4141842,
+              23.2106746
+            ],
+            [
+              77.4139203,
+              23.2112695
+            ],
+            [
+              77.4139352,
+              23.2113977
+            ],
+            [
+              77.4143983,
+              23.2119446
+            ],
+            [
+              77.4145652,
+              23.2121529
+            ],
+            [
+              77.4151727,
+              23.2123497
+            ],
+            [
+              77.4155063,
+              23.2124412
+            ],
+            [
+              77.4156981,
+              23.2124183
+            ],
+            [
+              77.4170003,
+              23.2122009
+            ],
+            [
+              77.4172418,
+              23.2121345
+            ],
+            [
+              77.4175281,
+              23.2121414
+            ],
+            [
+              77.4178717,
+              23.2122581
+            ],
+            [
+              77.4181133,
+              23.2125464
+            ],
+            [
+              77.4183623,
+              23.2130979
+            ],
+            [
+              77.4182801,
+              23.2133725
+            ],
+            [
+              77.4180784,
+              23.2137982
+            ],
+            [
+              77.417802,
+              23.2141117
+            ],
+            [
+              77.4176228,
+              23.2143497
+            ],
+            [
+              77.4176875,
+              23.2146975
+            ],
+            [
+              77.4172169,
+              23.2150773
+            ],
+            [
+              77.4167961,
+              23.2151483
+            ],
+            [
+              77.4165347,
+              23.2150842
+            ],
+            [
+              77.416338,
+              23.215329
+            ],
+            [
+              77.4162085,
+              23.2154847
+            ],
+            [
+              77.4162558,
+              23.2156563
+            ],
+            [
+              77.4163156,
+              23.2157341
+            ],
+            [
+              77.4162757,
+              23.2158119
+            ],
+            [
+              77.4161512,
+              23.2158851
+            ],
+            [
+              77.4159147,
+              23.2158302
+            ],
+            [
+              77.4155711,
+              23.2157226
+            ],
+            [
+              77.4152175,
+              23.2158965
+            ],
+            [
+              77.4148639,
+              23.2157821
+            ],
+            [
+              77.4146662,
+              23.2156556
+            ],
+            [
+              77.4129608,
+              23.2147429
+            ],
+            [
+              77.4106915,
+              23.2136871
+            ],
+            [
+              77.4106815,
+              23.2134536
+            ],
+            [
+              77.4103429,
+              23.2130463
+            ],
+            [
+              77.4094664,
+              23.2136207
+            ],
+            [
+              77.409437,
+              23.2139109
+            ],
+            [
+              77.4093822,
+              23.2142084
+            ],
+            [
+              77.4093225,
+              23.2147462
+            ],
+            [
+              77.4095939,
+              23.2149864
+            ],
+            [
+              77.4096312,
+              23.215364
+            ],
+            [
+              77.4097208,
+              23.2154715
+            ],
+            [
+              77.4098951,
+              23.2156592
+            ],
+            [
+              77.4099026,
+              23.2158583
+            ],
+            [
+              77.4097233,
+              23.2161878
+            ],
+            [
+              77.4097507,
+              23.2163869
+            ],
+            [
+              77.4098279,
+              23.2164326
+            ],
+            [
+              77.4101466,
+              23.2164738
+            ],
+            [
+              77.410301,
+              23.2165951
+            ],
+            [
+              77.4103508,
+              23.2167987
+            ],
+            [
+              77.4102984,
+              23.2172723
+            ],
+            [
+              77.4101998,
+              23.2176347
+            ],
+            [
+              77.4099508,
+              23.2188715
+            ],
+            [
+              77.4099259,
+              23.2189356
+            ],
+            [
+              77.4098138,
+              23.2192948
+            ],
+            [
+              77.4094503,
+              23.2196678
+            ],
+            [
+              77.4093183,
+              23.2197285
+            ],
+            [
+              77.4092013,
+              23.2197822
+            ],
+            [
+              77.409027,
+              23.2197662
+            ],
+            [
+              77.4090071,
+              23.2196609
+            ],
+            [
+              77.4088627,
+              23.2195625
+            ],
+            [
+              77.4085514,
+              23.2194847
+            ],
+            [
+              77.4084543,
+              23.2195969
+            ],
+            [
+              77.4080186,
+              23.2193566
+            ],
+            [
+              77.4077148,
+              23.2190706
+            ],
+            [
+              77.407172,
+              23.2188028
+            ],
+            [
+              77.406679,
+              23.2186518
+            ],
+            [
+              77.4064563,
+              23.2184024
+            ],
+            [
+              77.406402,
+              23.2180546
+            ],
+            [
+              77.4061835,
+              23.2180523
+            ],
+            [
+              77.4059694,
+              23.2181232
+            ],
+            [
+              77.4057901,
+              23.2183063
+            ],
+            [
+              77.4056457,
+              23.2184504
+            ],
+            [
+              77.4054316,
+              23.2185077
+            ],
+            [
+              77.4052946,
+              23.2186175
+            ],
+            [
+              77.4054689,
+              23.2188715
+            ],
+            [
+              77.4055028,
+              23.2189867
+            ],
+            [
+              77.4054913,
+              23.2191369
+            ],
+            [
+              77.405426,
+              23.2193409
+            ],
+            [
+              77.4052797,
+              23.2196358
+            ],
+            [
+              77.4051203,
+              23.2199149
+            ],
+            [
+              77.4046871,
+              23.2203543
+            ],
+            [
+              77.4046238,
+              23.2204166
+            ],
+            [
+              77.4042079,
+              23.2208254
+            ],
+            [
+              77.4041945,
+              23.2208152
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3648626443",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3648626443",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3648626443",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "SBI ATM MANIT",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM node/3648626443 (bank_atm) with coordinates [77.4056239, 23.2168806]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4056239,
+          23.2168806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3673314743",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3673314743",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3673314743",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "State Bank of India",
+        "match_method": "exact_id",
+        "matched_entity_id": "POI-05",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEW",
+        "evidence_summary": "Inside-campus OSM node/3673314743 (bank_atm) with coordinates [77.4061658, 23.2170798]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4061658,
+          23.2170798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-11332866882",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-11332866882",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/11332866882",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Nescafe",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM node/11332866882 (food_dining) with coordinates [77.4060388, 23.2174845]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4060388,
+          23.2174845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3673314738",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3673314738",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3673314738",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Amul",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM node/3673314738 (food_dining) with coordinates [77.4039269, 23.2171718]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4039269,
+          23.2171718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3673314739",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3673314739",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3673314739",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "MANIT Canteen",
+        "match_method": "exact_id",
+        "matched_entity_id": "POI-07",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEW",
+        "evidence_summary": "Inside-campus OSM node/3673314739 (food_dining) with coordinates [77.4062995, 23.2153081]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4062995,
+          23.2153081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3673314740",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3673314740",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3673314740",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Nescafe",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM node/3673314740 (food_dining) with coordinates [77.4065564, 23.2155435]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4065564,
+          23.2155435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3673314741",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3673314741",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3673314741",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Nescafe",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": "CAND-OSM-POI-NODE-11332866882",
+        "conflict_count": 0,
+        "decision_status": "DUPLICATE",
+        "evidence_summary": "Inside-campus OSM node/3673314741 (food_dining) with coordinates [77.4060322, 23.2174585]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4060322,
+          23.2174585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3406137395",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3406137395",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3406137395",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4054647,
+          23.2160036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3406137397",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3406137397",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3406137397",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4054766,
+          23.2167463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3648550489",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3648550489",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3648550489",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=lift_gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.405799,
+          23.2168443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3680488704",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3680488704",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3680488704",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4065056,
+          23.2156288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3680488705",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3680488705",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3680488705",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.406735,
+          23.2159014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3778159832",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3778159832",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3778159832",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4040219,
+          23.2206632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-GATE-NODE-3778159836",
+      "properties": {
+        "candidate_id": "CAND-OSM-GATE-NODE-3778159836",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3778159836",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "entrance",
+        "proposed_name": "Campus Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": "CAND-OSM-GATE-NODE-3778159832",
+        "conflict_count": 0,
+        "decision_status": "DUPLICATE",
+        "evidence_summary": "OSM barrier=gate node inside campus boundary."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.404127,
+          23.2207597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-WAY-1094455612",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-WAY-1094455612",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1094455612",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "lrc ground",
+        "match_method": "proximity_hint_review_only",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM way/1094455612 (greenspace) with coordinates [77.4086257, 23.2162898]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4086257,
+          23.2162898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-WAY-361405191",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-WAY-361405191",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/361405191",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Hostel no. 7",
+        "match_method": "proximity_hint_review_only",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM way/361405191 (other) with coordinates [77.4010848, 23.2144744]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4010848,
+          23.2144744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-NODE-3680461616",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-NODE-3680461616",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/node/3680461616",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "Post Office (OSM)",
+        "match_method": "exact_id",
+        "matched_entity_id": "POI-06",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEW",
+        "evidence_summary": "Inside-campus OSM node/3680461616 (post_office) with coordinates [77.4059222, 23.2171302]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4059222,
+          23.2171302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-POI-WAY-1221482542",
+      "properties": {
+        "candidate_id": "CAND-OSM-POI-WAY-1221482542",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1221482542",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "facility",
+        "proposed_name": "tennis court",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "Inside-campus OSM way/1221482542 (sports_recreation) with coordinates [77.4072739, 23.212801]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4072739,
+          23.212801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5355976",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5355976",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5355976",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Bio Informatics Depertment",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B04",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5355976 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\", \"building:levels\": \"3\", \"name\": \"Bio Informatics Depertment\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                77.4051372,
+                23.2174831
+              ],
+              [
+                77.4052269,
+                23.2173771
+              ],
+              [
+                77.4053522,
+                23.2174666
+              ],
+              [
+                77.4052625,
+                23.2175726
+              ],
+              [
+                77.4051372,
+                23.2174831
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                77.4050943,
+                23.2172713
+              ],
+              [
+                77.4052298,
+                23.2173629
+              ],
+              [
+                77.4053372,
+                23.2172289
+              ],
+              [
+                77.4053592,
+                23.2172438
+              ],
+              [
+                77.4053934,
+                23.2172011
+              ],
+              [
+                77.405236,
+                23.2170945
+              ],
+              [
+                77.4050943,
+                23.2172713
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                77.4054042,
+                23.2172078
+              ],
+              [
+                77.4054273,
+                23.2172069
+              ],
+              [
+                77.4054421,
+                23.2171982
+              ],
+              [
+                77.4054478,
+                23.2172524
+              ],
+              [
+                77.4055097,
+                23.2172469
+              ],
+              [
+                77.4055141,
+                23.2172881
+              ],
+              [
+                77.4056175,
+                23.2172788
+              ],
+              [
+                77.4056071,
+                23.2171807
+              ],
+              [
+                77.4056699,
+                23.2171751
+              ],
+              [
+                77.4056592,
+                23.2170743
+              ],
+              [
+                77.4055433,
+                23.2170846
+              ],
+              [
+                77.4055469,
+                23.2171183
+              ],
+              [
+                77.4054698,
+                23.2171251
+              ],
+              [
+                77.40546,
+                23.217033
+              ],
+              [
+                77.4053893,
+                23.2170393
+              ],
+              [
+                77.4054011,
+                23.2171508
+              ],
+              [
+                77.4053789,
+                23.2171756
+              ],
+              [
+                77.4054059,
+                23.217196
+              ],
+              [
+                77.4053971,
+                23.2172059
+              ],
+              [
+                77.4054042,
+                23.2172078
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-1212521337",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-1212521337",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1212521337",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Departments Manit",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B04",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/1212521337 inside campus with tags {\"building\": \"yes\", \"name\": \"Departments Manit\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4078958,
+              23.2143296
+            ],
+            [
+              77.4078973,
+              23.2144145
+            ],
+            [
+              77.4081213,
+              23.2144113
+            ],
+            [
+              77.4081222,
+              23.2144655
+            ],
+            [
+              77.4087929,
+              23.2144558
+            ],
+            [
+              77.408768,
+              23.2139537
+            ],
+            [
+              77.4081142,
+              23.2139947
+            ],
+            [
+              77.4081154,
+              23.2140638
+            ],
+            [
+              77.4080447,
+              23.2140648
+            ],
+            [
+              77.4080459,
+              23.2141377
+            ],
+            [
+              77.4078926,
+              23.21414
+            ],
+            [
+              77.4078958,
+              23.2143296
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-1221493494",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-1221493494",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1221493494",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "canteen",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B02",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/1221493494 inside campus with tags {\"addr:city\": \"Bhopal\", \"addr:district\": \"Bhopal\", \"addr:postcode\": \"462003\", \"addr:street\": \"manit road\", \"building\": \"commercial\", \"building:levels\": \"2\", \"height\": \"2\", \"name\": \"canteen\", \"smoking\": \"no\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.3997406,
+              23.2160868
+            ],
+            [
+              77.3996354,
+              23.2159557
+            ],
+            [
+              77.3998392,
+              23.2158424
+            ],
+            [
+              77.3999411,
+              23.2159508
+            ],
+            [
+              77.3997406,
+              23.2160868
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-1359981437",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-1359981437",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1359981437",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "cse department",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B08",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/1359981437 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"3\", \"height\": \"45 feet\", \"name\": \"cse department\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.408735,
+              23.2170952
+            ],
+            [
+              77.4090469,
+              23.2170952
+            ],
+            [
+              77.4090718,
+              23.2165941
+            ],
+            [
+              77.4089696,
+              23.2165905
+            ],
+            [
+              77.4089657,
+              23.2166339
+            ],
+            [
+              77.4088057,
+              23.2166375
+            ],
+            [
+              77.4087992,
+              23.216717
+            ],
+            [
+              77.408735,
+              23.2167194
+            ],
+            [
+              77.408735,
+              23.2170952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-1359981466",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-1359981466",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1359981466",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "cse department",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B08",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/1359981466 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"3\", \"name\": \"cse department\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4095726,
+              23.2171013
+            ],
+            [
+              77.4098727,
+              23.2171049
+            ],
+            [
+              77.4098767,
+              23.2167242
+            ],
+            [
+              77.4098229,
+              23.2167242
+            ],
+            [
+              77.4098229,
+              23.2166387
+            ],
+            [
+              77.4096735,
+              23.2166411
+            ],
+            [
+              77.4095673,
+              23.2166495
+            ],
+            [
+              77.4095726,
+              23.2171013
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-359826164",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-359826164",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/359826164",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Faculty Guest House",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B10",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/359826164 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"2\", \"name\": \"Faculty Guest House\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4077327,
+              23.2180645
+            ],
+            [
+              77.4077313,
+              23.2179055
+            ],
+            [
+              77.4075984,
+              23.2179065
+            ],
+            [
+              77.4075987,
+              23.2179353
+            ],
+            [
+              77.4075627,
+              23.2179355
+            ],
+            [
+              77.4075624,
+              23.217903
+            ],
+            [
+              77.4074196,
+              23.2179042
+            ],
+            [
+              77.4074199,
+              23.2179323
+            ],
+            [
+              77.407331,
+              23.217933
+            ],
+            [
+              77.4073302,
+              23.2178531
+            ],
+            [
+              77.4072558,
+              23.2178537
+            ],
+            [
+              77.4072566,
+              23.2179378
+            ],
+            [
+              77.4071682,
+              23.2179385
+            ],
+            [
+              77.4071688,
+              23.2180046
+            ],
+            [
+              77.4072259,
+              23.2180042
+            ],
+            [
+              77.4072257,
+              23.2179909
+            ],
+            [
+              77.4072503,
+              23.2179907
+            ],
+            [
+              77.4072588,
+              23.2179906
+            ],
+            [
+              77.4072603,
+              23.2181542
+            ],
+            [
+              77.4074704,
+              23.2181525
+            ],
+            [
+              77.4074695,
+              23.2180666
+            ],
+            [
+              77.4077327,
+              23.2180645
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-361405354",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-361405354",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/361405354",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "NRI Hostel",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B34",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/361405354 inside campus with tags {\"building\": \"yes\", \"name\": \"NRI Hostel\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4111843,
+              23.2136882
+            ],
+            [
+              77.411169,
+              23.2137858
+            ],
+            [
+              77.4114483,
+              23.2138226
+            ],
+            [
+              77.4114635,
+              23.2137251
+            ],
+            [
+              77.4111843,
+              23.2136882
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-361405377",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-361405377",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/361405377",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "NRI Hostel",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B34",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/361405377 inside campus with tags {\"building\": \"yes\", \"name\": \"NRI Hostel\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4107889,
+              23.2136049
+            ],
+            [
+              77.410776,
+              23.2136874
+            ],
+            [
+              77.4108798,
+              23.2137011
+            ],
+            [
+              77.4108733,
+              23.2137428
+            ],
+            [
+              77.4109572,
+              23.2137539
+            ],
+            [
+              77.4109637,
+              23.2137122
+            ],
+            [
+              77.411059,
+              23.2137247
+            ],
+            [
+              77.4110719,
+              23.2136422
+            ],
+            [
+              77.4107889,
+              23.2136049
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-374426108",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-374426108",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/374426108",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "MANIT Main Gate",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/374426108 inside campus with tags {\"building\": \"roof\", \"name\": \"MANIT Main Gate\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4040136,
+              23.2206306
+            ],
+            [
+              77.4040601,
+              23.2206748
+            ],
+            [
+              77.4040964,
+              23.2207052
+            ],
+            [
+              77.4041873,
+              23.2207959
+            ],
+            [
+              77.4042578,
+              23.2207315
+            ],
+            [
+              77.4040748,
+              23.220573
+            ],
+            [
+              77.4040136,
+              23.2206306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5355975",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5355975",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5355975",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5355975)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5355975 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4058928,
+              23.2138311
+            ],
+            [
+              77.4064216,
+              23.2138195
+            ],
+            [
+              77.4064163,
+              23.2136833
+            ],
+            [
+              77.4064447,
+              23.2136794
+            ],
+            [
+              77.4064468,
+              23.213434
+            ],
+            [
+              77.4064142,
+              23.2134292
+            ],
+            [
+              77.4064079,
+              23.2133103
+            ],
+            [
+              77.4058802,
+              23.21332
+            ],
+            [
+              77.4058844,
+              23.2134543
+            ],
+            [
+              77.4058602,
+              23.2134591
+            ],
+            [
+              77.4058623,
+              23.2135557
+            ],
+            [
+              77.4059601,
+              23.2135557
+            ],
+            [
+              77.405959,
+              23.2135905
+            ],
+            [
+              77.4058592,
+              23.2135934
+            ],
+            [
+              77.4058655,
+              23.2136929
+            ],
+            [
+              77.4059548,
+              23.2136939
+            ],
+            [
+              77.4059538,
+              23.2137219
+            ],
+            [
+              77.4058844,
+              23.2137229
+            ],
+            [
+              77.4058928,
+              23.2138311
+            ]
+          ],
+          [
+            [
+              77.4060883,
+              23.213661
+            ],
+            [
+              77.4060925,
+              23.2134562
+            ],
+            [
+              77.4062649,
+              23.2134553
+            ],
+            [
+              77.406267,
+              23.213663
+            ],
+            [
+              77.4060883,
+              23.213661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380278",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380278",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380278",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380278)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380278 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4073528,
+              23.2072839
+            ],
+            [
+              77.4074179,
+              23.2072286
+            ],
+            [
+              77.4074336,
+              23.2072442
+            ],
+            [
+              77.4076286,
+              23.2070784
+            ],
+            [
+              77.4073769,
+              23.2068283
+            ],
+            [
+              77.4071236,
+              23.2070436
+            ],
+            [
+              77.4071881,
+              23.2071077
+            ],
+            [
+              77.4071427,
+              23.2071463
+            ],
+            [
+              77.4072859,
+              23.2072887
+            ],
+            [
+              77.4073245,
+              23.2072558
+            ],
+            [
+              77.4073528,
+              23.2072839
+            ]
+          ],
+          [
+            [
+              77.4073739,
+              23.2071699
+            ],
+            [
+              77.407502,
+              23.2070611
+            ],
+            [
+              77.4073902,
+              23.20695
+            ],
+            [
+              77.4072621,
+              23.2070589
+            ],
+            [
+              77.4073739,
+              23.2071699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380282",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380282",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380282",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380282)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380282 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4070293,
+              23.2066994
+            ],
+            [
+              77.4071863,
+              23.2068587
+            ],
+            [
+              77.4072388,
+              23.206815
+            ],
+            [
+              77.4072798,
+              23.2068566
+            ],
+            [
+              77.4074356,
+              23.2067267
+            ],
+            [
+              77.4072376,
+              23.2065259
+            ],
+            [
+              77.4071755,
+              23.2065777
+            ],
+            [
+              77.4071995,
+              23.206602
+            ],
+            [
+              77.4071688,
+              23.2066276
+            ],
+            [
+              77.4071452,
+              23.2066036
+            ],
+            [
+              77.407157,
+              23.2065938
+            ],
+            [
+              77.4071233,
+              23.2065596
+            ],
+            [
+              77.4070633,
+              23.2066095
+            ],
+            [
+              77.4070966,
+              23.2066433
+            ],
+            [
+              77.4070293,
+              23.2066994
+            ]
+          ],
+          [
+            [
+              77.4071755,
+              23.2067173
+            ],
+            [
+              77.4072266,
+              23.2067691
+            ],
+            [
+              77.4072579,
+              23.2067729
+            ],
+            [
+              77.4073118,
+              23.206728
+            ],
+            [
+              77.407312,
+              23.2067085
+            ],
+            [
+              77.407257,
+              23.2066527
+            ],
+            [
+              77.4072388,
+              23.2066498
+            ],
+            [
+              77.4071769,
+              23.2067013
+            ],
+            [
+              77.4071755,
+              23.2067173
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380285",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380285",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380285",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380285)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380285 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4097407,
+              23.2067291
+            ],
+            [
+              77.4097322,
+              23.2067364
+            ],
+            [
+              77.409773,
+              23.2067765
+            ],
+            [
+              77.4098064,
+              23.2067478
+            ],
+            [
+              77.4099799,
+              23.2069184
+            ],
+            [
+              77.4098226,
+              23.2070534
+            ],
+            [
+              77.4096217,
+              23.2068557
+            ],
+            [
+              77.4096266,
+              23.2066179
+            ],
+            [
+              77.4095507,
+              23.2066166
+            ],
+            [
+              77.4095503,
+              23.2066393
+            ],
+            [
+              77.4094859,
+              23.2066382
+            ],
+            [
+              77.4094812,
+              23.2068671
+            ],
+            [
+              77.409578,
+              23.2068688
+            ],
+            [
+              77.4094964,
+              23.2069389
+            ],
+            [
+              77.4095786,
+              23.2070199
+            ],
+            [
+              77.4096209,
+              23.2069836
+            ],
+            [
+              77.4097503,
+              23.2071108
+            ],
+            [
+              77.4095851,
+              23.2072526
+            ],
+            [
+              77.4094513,
+              23.2071209
+            ],
+            [
+              77.4094955,
+              23.2070829
+            ],
+            [
+              77.4094178,
+              23.2070064
+            ],
+            [
+              77.4093108,
+              23.2070982
+            ],
+            [
+              77.4096181,
+              23.2074006
+            ],
+            [
+              77.4097882,
+              23.2072545
+            ],
+            [
+              77.4099101,
+              23.2073744
+            ],
+            [
+              77.4098386,
+              23.2074358
+            ],
+            [
+              77.4098285,
+              23.2074259
+            ],
+            [
+              77.4097865,
+              23.207462
+            ],
+            [
+              77.4097683,
+              23.2074442
+            ],
+            [
+              77.4097495,
+              23.2074604
+            ],
+            [
+              77.409726,
+              23.2074373
+            ],
+            [
+              77.4096775,
+              23.2074789
+            ],
+            [
+              77.4097521,
+              23.2075523
+            ],
+            [
+              77.4097673,
+              23.2075392
+            ],
+            [
+              77.4098194,
+              23.2075905
+            ],
+            [
+              77.4099643,
+              23.2074661
+            ],
+            [
+              77.4100201,
+              23.207521
+            ],
+            [
+              77.4100068,
+              23.2075382
+            ],
+            [
+              77.4099981,
+              23.2075726
+            ],
+            [
+              77.4100044,
+              23.2076074
+            ],
+            [
+              77.4100247,
+              23.2076373
+            ],
+            [
+              77.4100559,
+              23.2076579
+            ],
+            [
+              77.4100933,
+              23.2076658
+            ],
+            [
+              77.4101312,
+              23.2076601
+            ],
+            [
+              77.4101638,
+              23.2076414
+            ],
+            [
+              77.4101861,
+              23.2076127
+            ],
+            [
+              77.4101948,
+              23.2075783
+            ],
+            [
+              77.410193,
+              23.2075682
+            ],
+            [
+              77.410212,
+              23.2075519
+            ],
+            [
+              77.410243,
+              23.2075823
+            ],
+            [
+              77.4104071,
+              23.2074415
+            ],
+            [
+              77.4103147,
+              23.2073505
+            ],
+            [
+              77.4102171,
+              23.2074344
+            ],
+            [
+              77.4101165,
+              23.2073354
+            ],
+            [
+              77.4102655,
+              23.2072075
+            ],
+            [
+              77.4102886,
+              23.2072302
+            ],
+            [
+              77.4103594,
+              23.2071694
+            ],
+            [
+              77.4098308,
+              23.2066518
+            ],
+            [
+              77.4098187,
+              23.2066622
+            ],
+            [
+              77.409776,
+              23.2066607
+            ],
+            [
+              77.4097757,
+              23.2066692
+            ],
+            [
+              77.4097432,
+              23.2066681
+            ],
+            [
+              77.4097407,
+              23.2067291
+            ]
+          ],
+          [
+            [
+              77.4100703,
+              23.2070124
+            ],
+            [
+              77.4101654,
+              23.207106
+            ],
+            [
+              77.4100059,
+              23.207243
+            ],
+            [
+              77.4099518,
+              23.2071898
+            ],
+            [
+              77.4099195,
+              23.2072176
+            ],
+            [
+              77.4098783,
+              23.2071772
+            ],
+            [
+              77.4100703,
+              23.2070124
+            ]
+          ],
+          [
+            [
+              77.4103124,
+              23.207415
+            ],
+            [
+              77.4103298,
+              23.2074322
+            ],
+            [
+              77.410357,
+              23.2074089
+            ],
+            [
+              77.4103396,
+              23.2073918
+            ],
+            [
+              77.4103124,
+              23.207415
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380286",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380286",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380286",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380286)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380286 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4090396,
+              23.2076226
+            ],
+            [
+              77.4090669,
+              23.2075991
+            ],
+            [
+              77.4090494,
+              23.2075819
+            ],
+            [
+              77.4090221,
+              23.2076054
+            ],
+            [
+              77.4089767,
+              23.2075607
+            ],
+            [
+              77.4090594,
+              23.2074898
+            ],
+            [
+              77.4089675,
+              23.2073993
+            ],
+            [
+              77.4088202,
+              23.2075256
+            ],
+            [
+              77.4088282,
+              23.2075334
+            ],
+            [
+              77.4087671,
+              23.2075859
+            ],
+            [
+              77.4084567,
+              23.2072804
+            ],
+            [
+              77.4085179,
+              23.2072279
+            ],
+            [
+              77.4085445,
+              23.2072541
+            ],
+            [
+              77.4086972,
+              23.2071232
+            ],
+            [
+              77.4085648,
+              23.2069854
+            ],
+            [
+              77.4083973,
+              23.2071213
+            ],
+            [
+              77.4084156,
+              23.2071404
+            ],
+            [
+              77.4083564,
+              23.2071885
+            ],
+            [
+              77.4083152,
+              23.2071456
+            ],
+            [
+              77.4083194,
+              23.2071422
+            ],
+            [
+              77.40828,
+              23.2071013
+            ],
+            [
+              77.4085131,
+              23.2069122
+            ],
+            [
+              77.4085267,
+              23.2069264
+            ],
+            [
+              77.4085475,
+              23.2069096
+            ],
+            [
+              77.4085413,
+              23.2069031
+            ],
+            [
+              77.4085588,
+              23.2068889
+            ],
+            [
+              77.4085427,
+              23.2068722
+            ],
+            [
+              77.408595,
+              23.2068298
+            ],
+            [
+              77.4086658,
+              23.2069034
+            ],
+            [
+              77.40863,
+              23.2069324
+            ],
+            [
+              77.4087608,
+              23.2070686
+            ],
+            [
+              77.408928,
+              23.2069252
+            ],
+            [
+              77.4087992,
+              23.2067999
+            ],
+            [
+              77.4087585,
+              23.2068352
+            ],
+            [
+              77.4086843,
+              23.206763
+            ],
+            [
+              77.4087266,
+              23.2067263
+            ],
+            [
+              77.408718,
+              23.2066946
+            ],
+            [
+              77.4086648,
+              23.2066837
+            ],
+            [
+              77.4087182,
+              23.206464
+            ],
+            [
+              77.4087419,
+              23.2064689
+            ],
+            [
+              77.4087485,
+              23.2064419
+            ],
+            [
+              77.4088112,
+              23.2064547
+            ],
+            [
+              77.4088046,
+              23.2064818
+            ],
+            [
+              77.4088493,
+              23.206491
+            ],
+            [
+              77.4088,
+              23.2066934
+            ],
+            [
+              77.4091059,
+              23.2069909
+            ],
+            [
+              77.4090593,
+              23.2070314
+            ],
+            [
+              77.4090245,
+              23.2069976
+            ],
+            [
+              77.4089209,
+              23.2070866
+            ],
+            [
+              77.4090506,
+              23.2072142
+            ],
+            [
+              77.4090979,
+              23.2071736
+            ],
+            [
+              77.4090784,
+              23.2071545
+            ],
+            [
+              77.4091408,
+              23.207101
+            ],
+            [
+              77.4091258,
+              23.2070863
+            ],
+            [
+              77.4091747,
+              23.2070443
+            ],
+            [
+              77.4092708,
+              23.207139
+            ],
+            [
+              77.4091397,
+              23.2072515
+            ],
+            [
+              77.4091917,
+              23.2073028
+            ],
+            [
+              77.40928,
+              23.2072928
+            ],
+            [
+              77.4093511,
+              23.2073628
+            ],
+            [
+              77.4093286,
+              23.2074401
+            ],
+            [
+              77.4090751,
+              23.2076575
+            ],
+            [
+              77.4090396,
+              23.2076226
+            ]
+          ],
+          [
+            [
+              77.4088173,
+              23.2071754
+            ],
+            [
+              77.4088573,
+              23.2072148
+            ],
+            [
+              77.4088122,
+              23.2072535
+            ],
+            [
+              77.4088601,
+              23.2073007
+            ],
+            [
+              77.4087167,
+              23.2074237
+            ],
+            [
+              77.4086288,
+              23.2073371
+            ],
+            [
+              77.4088173,
+              23.2071754
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380288",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380288",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380288",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380288)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380288 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4117408,
+              23.2087179
+            ],
+            [
+              77.4117382,
+              23.2088893
+            ],
+            [
+              77.411439,
+              23.2088789
+            ],
+            [
+              77.4114399,
+              23.2088391
+            ],
+            [
+              77.4113785,
+              23.2088378
+            ],
+            [
+              77.4113776,
+              23.208877
+            ],
+            [
+              77.4112903,
+              23.2088741
+            ],
+            [
+              77.4112876,
+              23.2089452
+            ],
+            [
+              77.4113925,
+              23.2089486
+            ],
+            [
+              77.4113912,
+              23.2089797
+            ],
+            [
+              77.4114338,
+              23.2089812
+            ],
+            [
+              77.4114352,
+              23.20895
+            ],
+            [
+              77.4115461,
+              23.2089536
+            ],
+            [
+              77.411541,
+              23.2090928
+            ],
+            [
+              77.4115322,
+              23.2090843
+            ],
+            [
+              77.4115044,
+              23.2091087
+            ],
+            [
+              77.4115391,
+              23.2091422
+            ],
+            [
+              77.4115348,
+              23.2092589
+            ],
+            [
+              77.4114965,
+              23.2092592
+            ],
+            [
+              77.4114969,
+              23.2093238
+            ],
+            [
+              77.4115324,
+              23.2093236
+            ],
+            [
+              77.4115292,
+              23.2094099
+            ],
+            [
+              77.4116205,
+              23.2094127
+            ],
+            [
+              77.4116293,
+              23.2091772
+            ],
+            [
+              77.411762,
+              23.2091766
+            ],
+            [
+              77.4117612,
+              23.2092539
+            ],
+            [
+              77.411729,
+              23.2092539
+            ],
+            [
+              77.411729,
+              23.2093428
+            ],
+            [
+              77.4117462,
+              23.2093428
+            ],
+            [
+              77.4117462,
+              23.2093679
+            ],
+            [
+              77.4118118,
+              23.2093679
+            ],
+            [
+              77.4118118,
+              23.2093428
+            ],
+            [
+              77.4118496,
+              23.2093428
+            ],
+            [
+              77.4118496,
+              23.2092539
+            ],
+            [
+              77.4118066,
+              23.2092539
+            ],
+            [
+              77.4118074,
+              23.2091764
+            ],
+            [
+              77.4120195,
+              23.2091755
+            ],
+            [
+              77.412019,
+              23.2090841
+            ],
+            [
+              77.4118529,
+              23.2090848
+            ],
+            [
+              77.4118551,
+              23.2089406
+            ],
+            [
+              77.4119878,
+              23.2089415
+            ],
+            [
+              77.4119876,
+              23.2089557
+            ],
+            [
+              77.4119494,
+              23.2089554
+            ],
+            [
+              77.4119488,
+              23.2090191
+            ],
+            [
+              77.4120608,
+              23.2090199
+            ],
+            [
+              77.4120613,
+              23.2089562
+            ],
+            [
+              77.4120229,
+              23.2089559
+            ],
+            [
+              77.412023,
+              23.2089418
+            ],
+            [
+              77.412067,
+              23.2089421
+            ],
+            [
+              77.4120667,
+              23.2089681
+            ],
+            [
+              77.4121617,
+              23.2089688
+            ],
+            [
+              77.4121623,
+              23.2088989
+            ],
+            [
+              77.4121397,
+              23.2088988
+            ],
+            [
+              77.4121409,
+              23.2087495
+            ],
+            [
+              77.4120665,
+              23.2087489
+            ],
+            [
+              77.4120652,
+              23.208905
+            ],
+            [
+              77.4118557,
+              23.2089036
+            ],
+            [
+              77.4118575,
+              23.2087849
+            ],
+            [
+              77.4117973,
+              23.2087841
+            ],
+            [
+              77.4117983,
+              23.2087151
+            ],
+            [
+              77.4116053,
+              23.2085292
+            ],
+            [
+              77.4116903,
+              23.2084522
+            ],
+            [
+              77.4115573,
+              23.2083283
+            ],
+            [
+              77.4115636,
+              23.2083226
+            ],
+            [
+              77.4115473,
+              23.2083075
+            ],
+            [
+              77.4115944,
+              23.2082648
+            ],
+            [
+              77.4116107,
+              23.2082799
+            ],
+            [
+              77.4116244,
+              23.2082675
+            ],
+            [
+              77.411758,
+              23.2083919
+            ],
+            [
+              77.411844,
+              23.2083139
+            ],
+            [
+              77.4119614,
+              23.2084234
+            ],
+            [
+              77.4121796,
+              23.208428
+            ],
+            [
+              77.4121744,
+              23.208597
+            ],
+            [
+              77.4122694,
+              23.2085995
+            ],
+            [
+              77.4122719,
+              23.2085172
+            ],
+            [
+              77.4123924,
+              23.2085196
+            ],
+            [
+              77.4123919,
+              23.2086936
+            ],
+            [
+              77.4122239,
+              23.2086931
+            ],
+            [
+              77.4122237,
+              23.2087611
+            ],
+            [
+              77.412386,
+              23.2087616
+            ],
+            [
+              77.412386,
+              23.2087866
+            ],
+            [
+              77.4124546,
+              23.2087868
+            ],
+            [
+              77.4124549,
+              23.2086938
+            ],
+            [
+              77.4124378,
+              23.2086937
+            ],
+            [
+              77.412438,
+              23.2086511
+            ],
+            [
+              77.4124521,
+              23.2086512
+            ],
+            [
+              77.412452,
+              23.2086868
+            ],
+            [
+              77.4125192,
+              23.2086869
+            ],
+            [
+              77.4125195,
+              23.2085886
+            ],
+            [
+              77.4124523,
+              23.2085885
+            ],
+            [
+              77.4124522,
+              23.2086269
+            ],
+            [
+              77.4124381,
+              23.2086269
+            ],
+            [
+              77.4124384,
+              23.2085205
+            ],
+            [
+              77.4126015,
+              23.2085236
+            ],
+            [
+              77.4126018,
+              23.2085649
+            ],
+            [
+              77.412664,
+              23.2085645
+            ],
+            [
+              77.4126637,
+              23.2085248
+            ],
+            [
+              77.4127564,
+              23.2085266
+            ],
+            [
+              77.4127583,
+              23.208444
+            ],
+            [
+              77.4126508,
+              23.208442
+            ],
+            [
+              77.4126544,
+              23.2083907
+            ],
+            [
+              77.4126109,
+              23.208388
+            ],
+            [
+              77.4126071,
+              23.2084411
+            ],
+            [
+              77.4124881,
+              23.2084388
+            ],
+            [
+              77.4124952,
+              23.2082678
+            ],
+            [
+              77.4125864,
+              23.208271
+            ],
+            [
+              77.4125855,
+              23.208292
+            ],
+            [
+              77.4126919,
+              23.2082957
+            ],
+            [
+              77.4126952,
+              23.2082155
+            ],
+            [
+              77.4125889,
+              23.2082117
+            ],
+            [
+              77.4125874,
+              23.208248
+            ],
+            [
+              77.4124961,
+              23.2082448
+            ],
+            [
+              77.412499,
+              23.208177
+            ],
+            [
+              77.412533,
+              23.2081782
+            ],
+            [
+              77.4125378,
+              23.2080619
+            ],
+            [
+              77.4125038,
+              23.2080608
+            ],
+            [
+              77.4125065,
+              23.2079967
+            ],
+            [
+              77.4124252,
+              23.2079939
+            ],
+            [
+              77.4124218,
+              23.2080766
+            ],
+            [
+              77.412372,
+              23.2080748
+            ],
+            [
+              77.4123705,
+              23.2081091
+            ],
+            [
+              77.4124203,
+              23.2081109
+            ],
+            [
+              77.4124158,
+              23.2082206
+            ],
+            [
+              77.4120762,
+              23.2082153
+            ],
+            [
+              77.4120748,
+              23.2082873
+            ],
+            [
+              77.4121838,
+              23.208289
+            ],
+            [
+              77.4121805,
+              23.2083981
+            ],
+            [
+              77.4119937,
+              23.2083941
+            ],
+            [
+              77.4119962,
+              23.2083918
+            ],
+            [
+              77.411983,
+              23.2083796
+            ],
+            [
+              77.412041,
+              23.208327
+            ],
+            [
+              77.4119551,
+              23.208247
+            ],
+            [
+              77.4118946,
+              23.2083019
+            ],
+            [
+              77.4117802,
+              23.2081953
+            ],
+            [
+              77.4117529,
+              23.20822
+            ],
+            [
+              77.4117041,
+              23.2081746
+            ],
+            [
+              77.4116779,
+              23.2081983
+            ],
+            [
+              77.4116586,
+              23.2081803
+            ],
+            [
+              77.411629,
+              23.2082071
+            ],
+            [
+              77.4114605,
+              23.2080502
+            ],
+            [
+              77.4114281,
+              23.2080796
+            ],
+            [
+              77.4115081,
+              23.2081541
+            ],
+            [
+              77.4114238,
+              23.2082306
+            ],
+            [
+              77.4113438,
+              23.208156
+            ],
+            [
+              77.4113123,
+              23.2081846
+            ],
+            [
+              77.4114781,
+              23.208339
+            ],
+            [
+              77.4114592,
+              23.2083562
+            ],
+            [
+              77.4114778,
+              23.2083735
+            ],
+            [
+              77.4114546,
+              23.2083945
+            ],
+            [
+              77.4115029,
+              23.2084395
+            ],
+            [
+              77.411472,
+              23.2084675
+            ],
+            [
+              77.411589,
+              23.2085765
+            ],
+            [
+              77.411528,
+              23.2086318
+            ],
+            [
+              77.4116112,
+              23.2087094
+            ],
+            [
+              77.4116722,
+              23.2086541
+            ],
+            [
+              77.4117408,
+              23.2087179
+            ]
+          ],
+          [
+            [
+              77.4122816,
+              23.2083176
+            ],
+            [
+              77.4124155,
+              23.2083197
+            ],
+            [
+              77.4124095,
+              23.2084643
+            ],
+            [
+              77.4122771,
+              23.2084618
+            ],
+            [
+              77.4122816,
+              23.2083176
+            ]
+          ],
+          [
+            [
+              77.4116402,
+              23.2089836
+            ],
+            [
+              77.4117722,
+              23.2089879
+            ],
+            [
+              77.4117703,
+              23.2091123
+            ],
+            [
+              77.4116354,
+              23.2091129
+            ],
+            [
+              77.4116402,
+              23.2089836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-5380289",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-5380289",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/5380289",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/5380289)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/5380289 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4097019,
+              23.2085855
+            ],
+            [
+              77.4098659,
+              23.2087405
+            ],
+            [
+              77.4098442,
+              23.2087599
+            ],
+            [
+              77.4098655,
+              23.20878
+            ],
+            [
+              77.4098442,
+              23.2087991
+            ],
+            [
+              77.4098932,
+              23.2088454
+            ],
+            [
+              77.4098637,
+              23.2088717
+            ],
+            [
+              77.4099757,
+              23.2089775
+            ],
+            [
+              77.4099091,
+              23.2090371
+            ],
+            [
+              77.4099899,
+              23.2091134
+            ],
+            [
+              77.4100565,
+              23.2090539
+            ],
+            [
+              77.4101312,
+              23.2091245
+            ],
+            [
+              77.4101252,
+              23.2092928
+            ],
+            [
+              77.4098184,
+              23.2092838
+            ],
+            [
+              77.4098199,
+              23.2092403
+            ],
+            [
+              77.4097615,
+              23.2092386
+            ],
+            [
+              77.40976,
+              23.2092821
+            ],
+            [
+              77.409664,
+              23.2092792
+            ],
+            [
+              77.4096611,
+              23.209362
+            ],
+            [
+              77.4097696,
+              23.2093652
+            ],
+            [
+              77.4097684,
+              23.2094015
+            ],
+            [
+              77.4098115,
+              23.2094028
+            ],
+            [
+              77.4098128,
+              23.2093665
+            ],
+            [
+              77.4099155,
+              23.2093695
+            ],
+            [
+              77.409912,
+              23.2094842
+            ],
+            [
+              77.4098706,
+              23.2094831
+            ],
+            [
+              77.4098692,
+              23.2095286
+            ],
+            [
+              77.4099106,
+              23.2095297
+            ],
+            [
+              77.4099065,
+              23.2096633
+            ],
+            [
+              77.4098778,
+              23.2096626
+            ],
+            [
+              77.409876,
+              23.2097217
+            ],
+            [
+              77.4099047,
+              23.2097224
+            ],
+            [
+              77.4099024,
+              23.209797
+            ],
+            [
+              77.4099914,
+              23.2097993
+            ],
+            [
+              77.4099981,
+              23.2095816
+            ],
+            [
+              77.4101345,
+              23.2095856
+            ],
+            [
+              77.410132,
+              23.2096585
+            ],
+            [
+              77.4101113,
+              23.2096579
+            ],
+            [
+              77.4101084,
+              23.2097423
+            ],
+            [
+              77.410129,
+              23.2097429
+            ],
+            [
+              77.410128,
+              23.2097718
+            ],
+            [
+              77.4101867,
+              23.2097735
+            ],
+            [
+              77.4101876,
+              23.2097472
+            ],
+            [
+              77.4102043,
+              23.2097477
+            ],
+            [
+              77.4102073,
+              23.2096611
+            ],
+            [
+              77.4101768,
+              23.2096602
+            ],
+            [
+              77.4101794,
+              23.2095869
+            ],
+            [
+              77.4103928,
+              23.2095932
+            ],
+            [
+              77.4103957,
+              23.2095102
+            ],
+            [
+              77.4102316,
+              23.2095053
+            ],
+            [
+              77.4102374,
+              23.2093373
+            ],
+            [
+              77.410369,
+              23.2093412
+            ],
+            [
+              77.4103687,
+              23.2093505
+            ],
+            [
+              77.410331,
+              23.2093494
+            ],
+            [
+              77.4103288,
+              23.2094142
+            ],
+            [
+              77.4104314,
+              23.2094172
+            ],
+            [
+              77.4104336,
+              23.2093549
+            ],
+            [
+              77.4104006,
+              23.209354
+            ],
+            [
+              77.410401,
+              23.2093421
+            ],
+            [
+              77.4104408,
+              23.2093433
+            ],
+            [
+              77.4104391,
+              23.2093944
+            ],
+            [
+              77.4104863,
+              23.2093958
+            ],
+            [
+              77.4104874,
+              23.2093639
+            ],
+            [
+              77.4105485,
+              23.2093657
+            ],
+            [
+              77.4105507,
+              23.209303
+            ],
+            [
+              77.4105086,
+              23.2093017
+            ],
+            [
+              77.4105149,
+              23.2091213
+            ],
+            [
+              77.4104378,
+              23.209119
+            ],
+            [
+              77.4104312,
+              23.2093073
+            ],
+            [
+              77.4102386,
+              23.2093016
+            ],
+            [
+              77.4102427,
+              23.2091849
+            ],
+            [
+              77.4101618,
+              23.2091825
+            ],
+            [
+              77.4101647,
+              23.209102
+            ],
+            [
+              77.4099874,
+              23.2089345
+            ],
+            [
+              77.4100764,
+              23.208855
+            ],
+            [
+              77.4099446,
+              23.2087305
+            ],
+            [
+              77.4100178,
+              23.208665
+            ],
+            [
+              77.4101536,
+              23.2087933
+            ],
+            [
+              77.4102336,
+              23.2087219
+            ],
+            [
+              77.4103511,
+              23.2088329
+            ],
+            [
+              77.4105602,
+              23.2088357
+            ],
+            [
+              77.4105562,
+              23.2090043
+            ],
+            [
+              77.4106451,
+              23.2090061
+            ],
+            [
+              77.4106472,
+              23.2089165
+            ],
+            [
+              77.4107834,
+              23.2089187
+            ],
+            [
+              77.4107813,
+              23.2090684
+            ],
+            [
+              77.4105888,
+              23.2090656
+            ],
+            [
+              77.4105875,
+              23.2091399
+            ],
+            [
+              77.410798,
+              23.209143
+            ],
+            [
+              77.410798,
+              23.209141
+            ],
+            [
+              77.4108433,
+              23.2091416
+            ],
+            [
+              77.4108444,
+              23.2090639
+            ],
+            [
+              77.4108819,
+              23.2090648
+            ],
+            [
+              77.4108844,
+              23.2089749
+            ],
+            [
+              77.4108456,
+              23.208974
+            ],
+            [
+              77.4108464,
+              23.2089197
+            ],
+            [
+              77.4109912,
+              23.2089219
+            ],
+            [
+              77.4109906,
+              23.2089519
+            ],
+            [
+              77.4110526,
+              23.2089529
+            ],
+            [
+              77.4110531,
+              23.2089229
+            ],
+            [
+              77.4111373,
+              23.2089242
+            ],
+            [
+              77.4111388,
+              23.2088443
+            ],
+            [
+              77.4110423,
+              23.2088428
+            ],
+            [
+              77.4110427,
+              23.2088069
+            ],
+            [
+              77.4109964,
+              23.2088064
+            ],
+            [
+              77.4109959,
+              23.2088421
+            ],
+            [
+              77.4108778,
+              23.2088402
+            ],
+            [
+              77.4108856,
+              23.2086882
+            ],
+            [
+              77.4109852,
+              23.2086897
+            ],
+            [
+              77.4109852,
+              23.2087122
+            ],
+            [
+              77.4110841,
+              23.2087122
+            ],
+            [
+              77.4110841,
+              23.2086912
+            ],
+            [
+              77.4111186,
+              23.2086917
+            ],
+            [
+              77.4111194,
+              23.208647
+            ],
+            [
+              77.4110841,
+              23.2086465
+            ],
+            [
+              77.4110841,
+              23.2086307
+            ],
+            [
+              77.4109852,
+              23.2086307
+            ],
+            [
+              77.4109852,
+              23.208645
+            ],
+            [
+              77.4108878,
+              23.2086435
+            ],
+            [
+              77.4109007,
+              23.208391
+            ],
+            [
+              77.4108173,
+              23.2083874
+            ],
+            [
+              77.4108058,
+              23.2086146
+            ],
+            [
+              77.4104655,
+              23.2086104
+            ],
+            [
+              77.4104643,
+              23.2086937
+            ],
+            [
+              77.4105635,
+              23.208695
+            ],
+            [
+              77.4105608,
+              23.2088072
+            ],
+            [
+              77.410374,
+              23.2088047
+            ],
+            [
+              77.410358,
+              23.2087895
+            ],
+            [
+              77.4104247,
+              23.2087298
+            ],
+            [
+              77.4103418,
+              23.2086516
+            ],
+            [
+              77.4102751,
+              23.2087112
+            ],
+            [
+              77.4102132,
+              23.2086527
+            ],
+            [
+              77.4102187,
+              23.2086479
+            ],
+            [
+              77.4101726,
+              23.2086044
+            ],
+            [
+              77.4101445,
+              23.2086295
+            ],
+            [
+              77.4100928,
+              23.2085806
+            ],
+            [
+              77.4100668,
+              23.2086039
+            ],
+            [
+              77.4100466,
+              23.2085847
+            ],
+            [
+              77.4100244,
+              23.2086046
+            ],
+            [
+              77.4098573,
+              23.2084466
+            ],
+            [
+              77.4098184,
+              23.2084814
+            ],
+            [
+              77.4099021,
+              23.2085606
+            ],
+            [
+              77.4098216,
+              23.2086326
+            ],
+            [
+              77.4097378,
+              23.2085534
+            ],
+            [
+              77.4097019,
+              23.2085855
+            ]
+          ],
+          [
+            [
+              77.4108042,
+              23.2087571
+            ],
+            [
+              77.410797,
+              23.2088981
+            ],
+            [
+              77.4106518,
+              23.2088958
+            ],
+            [
+              77.4106551,
+              23.2087552
+            ],
+            [
+              77.4108042,
+              23.2087571
+            ]
+          ],
+          [
+            [
+              77.4100072,
+              23.2094313
+            ],
+            [
+              77.4100854,
+              23.2094336
+            ],
+            [
+              77.4100843,
+              23.2094669
+            ],
+            [
+              77.4101457,
+              23.2094687
+            ],
+            [
+              77.4101425,
+              23.2095619
+            ],
+            [
+              77.4100033,
+              23.2095579
+            ],
+            [
+              77.4100072,
+              23.2094313
+            ]
+          ],
+          [
+            [
+              77.4098576,
+              23.208702
+            ],
+            [
+              77.4098952,
+              23.2087375
+            ],
+            [
+              77.4099537,
+              23.2086852
+            ],
+            [
+              77.4099161,
+              23.2086497
+            ],
+            [
+              77.4098576,
+              23.208702
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-RELATION-7232772",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-RELATION-7232772",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/relation/7232772",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (relation/7232772)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM relation/7232772 inside campus with tags {\"building\": \"yes\", \"type\": \"multipolygon\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4078877,
+              23.2175027
+            ],
+            [
+              77.4078271,
+              23.2175033
+            ],
+            [
+              77.4078323,
+              23.21797
+            ],
+            [
+              77.4080039,
+              23.2179684
+            ],
+            [
+              77.4080035,
+              23.217935
+            ],
+            [
+              77.4080047,
+              23.2179349
+            ],
+            [
+              77.4080053,
+              23.2179947
+            ],
+            [
+              77.408206,
+              23.2179928
+            ],
+            [
+              77.4082111,
+              23.2184479
+            ],
+            [
+              77.4082589,
+              23.2184475
+            ],
+            [
+              77.4082594,
+              23.218498
+            ],
+            [
+              77.4082117,
+              23.2184985
+            ],
+            [
+              77.4082159,
+              23.2188722
+            ],
+            [
+              77.4083977,
+              23.2188705
+            ],
+            [
+              77.4083934,
+              23.2184798
+            ],
+            [
+              77.4083969,
+              23.2184797
+            ],
+            [
+              77.4083969,
+              23.2184852
+            ],
+            [
+              77.4087206,
+              23.2184821
+            ],
+            [
+              77.4087201,
+              23.218443
+            ],
+            [
+              77.409042,
+              23.2184399
+            ],
+            [
+              77.4090424,
+              23.2184791
+            ],
+            [
+              77.4094152,
+              23.2184755
+            ],
+            [
+              77.4094148,
+              23.2184429
+            ],
+            [
+              77.4095375,
+              23.2184417
+            ],
+            [
+              77.4095332,
+              23.2180535
+            ],
+            [
+              77.4095026,
+              23.2180538
+            ],
+            [
+              77.4095005,
+              23.2178702
+            ],
+            [
+              77.4095311,
+              23.2178699
+            ],
+            [
+              77.4095271,
+              23.2175185
+            ],
+            [
+              77.4094648,
+              23.2175191
+            ],
+            [
+              77.4094644,
+              23.2174814
+            ],
+            [
+              77.4093936,
+              23.2174821
+            ],
+            [
+              77.4093933,
+              23.2174578
+            ],
+            [
+              77.4093495,
+              23.2174582
+            ],
+            [
+              77.4093487,
+              23.2173887
+            ],
+            [
+              77.409216,
+              23.2173899
+            ],
+            [
+              77.409217,
+              23.2174806
+            ],
+            [
+              77.4089487,
+              23.2174832
+            ],
+            [
+              77.4089483,
+              23.2174465
+            ],
+            [
+              77.4087674,
+              23.2174482
+            ],
+            [
+              77.4087672,
+              23.2174259
+            ],
+            [
+              77.4086291,
+              23.2174272
+            ],
+            [
+              77.4086293,
+              23.2174496
+            ],
+            [
+              77.4084467,
+              23.2174513
+            ],
+            [
+              77.4084478,
+              23.2175492
+            ],
+            [
+              77.4083848,
+              23.2175498
+            ],
+            [
+              77.4083839,
+              23.2174674
+            ],
+            [
+              77.408176,
+              23.2174694
+            ],
+            [
+              77.4081753,
+              23.2174048
+            ],
+            [
+              77.4080371,
+              23.2174061
+            ],
+            [
+              77.4080379,
+              23.2174707
+            ],
+            [
+              77.4078873,
+              23.2174721
+            ],
+            [
+              77.4078877,
+              23.2175027
+            ]
+          ],
+          [
+            [
+              77.408862,
+              23.2178473
+            ],
+            [
+              77.4085145,
+              23.2178506
+            ],
+            [
+              77.4085116,
+              23.2175914
+            ],
+            [
+              77.4086292,
+              23.2175903
+            ],
+            [
+              77.4086295,
+              23.2176095
+            ],
+            [
+              77.4086548,
+              23.2176093
+            ],
+            [
+              77.4086555,
+              23.2176755
+            ],
+            [
+              77.408744,
+              23.2176747
+            ],
+            [
+              77.4087433,
+              23.2176085
+            ],
+            [
+              77.4087716,
+              23.2176082
+            ],
+            [
+              77.4087714,
+              23.2175889
+            ],
+            [
+              77.4088591,
+              23.2175881
+            ],
+            [
+              77.408862,
+              23.2178473
+            ]
+          ],
+          [
+            [
+              77.4085482,
+              23.2179895
+            ],
+            [
+              77.408552,
+              23.2183307
+            ],
+            [
+              77.4084761,
+              23.2183314
+            ],
+            [
+              77.4084761,
+              23.2183274
+            ],
+            [
+              77.4083917,
+              23.2183282
+            ],
+            [
+              77.4083879,
+              23.217991
+            ],
+            [
+              77.4085482,
+              23.2179895
+            ]
+          ],
+          [
+            [
+              77.4090211,
+              23.2175866
+            ],
+            [
+              77.4093609,
+              23.2175833
+            ],
+            [
+              77.4093638,
+              23.2178425
+            ],
+            [
+              77.409024,
+              23.2178457
+            ],
+            [
+              77.4090211,
+              23.2175866
+            ]
+          ],
+          [
+            [
+              77.408336,
+              23.2175931
+            ],
+            [
+              77.4083389,
+              23.2178522
+            ],
+            [
+              77.4080038,
+              23.2178554
+            ],
+            [
+              77.4080039,
+              23.2178624
+            ],
+            [
+              77.4080027,
+              23.2178624
+            ],
+            [
+              77.4079997,
+              23.2175962
+            ],
+            [
+              77.408336,
+              23.2175931
+            ]
+          ],
+          [
+            [
+              77.409127,
+              23.2183252
+            ],
+            [
+              77.4091232,
+              23.2179841
+            ],
+            [
+              77.4093654,
+              23.2179818
+            ],
+            [
+              77.4093692,
+              23.2183229
+            ],
+            [
+              77.409127,
+              23.2183252
+            ]
+          ],
+          [
+            [
+              77.4089839,
+              23.2179854
+            ],
+            [
+              77.4089877,
+              23.2183266
+            ],
+            [
+              77.4087151,
+              23.2183291
+            ],
+            [
+              77.4087113,
+              23.217988
+            ],
+            [
+              77.4089839,
+              23.2179854
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-1221491895",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-1221491895",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/1221491895",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "MANIT Hindu Temple (OSM place_of_worship)",
+        "match_method": "exact_id",
+        "matched_entity_id": "MANIT-B49",
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/1221491895 inside campus with tags {\"amenity\": \"place_of_worship\", \"building\": \"yes\", \"religion\": \"hindu\"}; current classification: review_needed."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.398323,
+              23.2153305
+            ],
+            [
+              77.3984973,
+              23.2155314
+            ],
+            [
+              77.3981862,
+              23.2157557
+            ],
+            [
+              77.3980024,
+              23.2155499
+            ],
+            [
+              77.398323,
+              23.2153305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-359826169",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-359826169",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/359826169",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (way/359826169)",
+        "match_method": "unmatched",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 0,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/359826169 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"2\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4060548,
+              23.2155793
+            ],
+            [
+              77.406055,
+              23.2153137
+            ],
+            [
+              77.4061173,
+              23.2153137
+            ],
+            [
+              77.4061173,
+              23.2153525
+            ],
+            [
+              77.4062273,
+              23.2153525
+            ],
+            [
+              77.4062274,
+              23.2152724
+            ],
+            [
+              77.4064581,
+              23.2152726
+            ],
+            [
+              77.4064579,
+              23.2154879
+            ],
+            [
+              77.4064332,
+              23.2154879
+            ],
+            [
+              77.4064331,
+              23.2155795
+            ],
+            [
+              77.4060548,
+              23.2155793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-361405248",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-361405248",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/361405248",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (way/361405248)",
+        "match_method": "proximity_hint_review_only",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/361405248 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"1\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4015629,
+              23.2170003
+            ],
+            [
+              77.401611,
+              23.2169975
+            ],
+            [
+              77.4016071,
+              23.2169412
+            ],
+            [
+              77.4015591,
+              23.216944
+            ],
+            [
+              77.4015629,
+              23.2170003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CAND-OSM-BLD-WAY-361405325",
+      "properties": {
+        "candidate_id": "CAND-OSM-BLD-WAY-361405325",
+        "discovery_source_id": "DSC-SRC-OSM-LOCAL",
+        "source_url": "https://www.openstreetmap.org/way/361405325",
+        "retrieved_at": "2026-12-16T16:00:58.475807+00:00",
+        "license_type": "ODbL-1.0",
+        "attribution_text": "© OpenStreetMap contributors (http://opendatacommons.org/licenses/odbl/1-0/)",
+        "entity_type": "building",
+        "proposed_name": "Tagged OSM Structure (way/361405325)",
+        "match_method": "proximity_hint_review_only",
+        "matched_entity_id": null,
+        "duplicate_of_candidate_id": null,
+        "conflict_count": 1,
+        "decision_status": "NEEDS_REVIEW",
+        "evidence_summary": "OSM way/361405325 inside campus with tags {\"building\": \"yes\", \"building:levels\": \"1\"}; current classification: unidentified_campus_structure."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4014629,
+              23.2169171
+            ],
+            [
+              77.4014302,
+              23.2169799
+            ],
+            [
+              77.4015072,
+              23.2170138
+            ],
+            [
+              77.4015399,
+              23.216951
+            ],
+            [
+              77.4014629,
+              23.2169171
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

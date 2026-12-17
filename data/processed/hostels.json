@@ -1,0 +1,419 @@
+[
+  {
+    "hostel_id": "H01",
+    "hostel_number": "1",
+    "official_name": "Homi Jehangir Bhabha Bhawan",
+    "gender": "Boys",
+    "building_id": "MANIT-B26",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18",
+      "S07",
+      "S04"
+    ],
+    "notes": null,
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H02",
+    "hostel_number": "2",
+    "official_name": "Vikram Sarabhai Bhawan",
+    "gender": "Boys",
+    "building_id": "MANIT-B27",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18",
+      "S07",
+      "S04"
+    ],
+    "notes": null,
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H03",
+    "hostel_number": "3",
+    "official_name": null,
+    "gender": "Boys",
+    "building_id": "MANIT-B28",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Rooms originally single-occupancy (S07, historical)",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H04",
+    "hostel_number": "4",
+    "official_name": null,
+    "gender": "Boys",
+    "building_id": "MANIT-B29",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Rooms originally single-occupancy (S07, historical)",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H05",
+    "hostel_number": "5",
+    "official_name": "Mokshagundam Visvesvarayya Bhawan",
+    "gender": "Boys",
+    "building_id": "MANIT-B30",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Rooms originally single-occupancy (S07, historical)",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H06",
+    "hostel_number": "6",
+    "official_name": "Jagadish Chandra Bose Bhawan",
+    "gender": "Boys",
+    "building_id": "MANIT-B31",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Rooms originally single-occupancy (S07, historical)",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H07",
+    "hostel_number": "7",
+    "official_name": "Kalpana Chawla Bhawan",
+    "gender": "Girls",
+    "building_id": "MANIT-B18",
+    "room_data_status": "Blocks A-E; official room ranges available",
+    "allocation_historical": "Girls, all years [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Room ranges from v0.1 (source not documented). Verify against hostel page",
+    "room_ranges": [
+      {
+        "hostel_id": "H07",
+        "block": "A",
+        "room_range_or_space": "7001-7012; 7101-7112",
+        "accommodation_type": "Double",
+        "published_count": "24",
+        "count_computed_from_ranges": "24",
+        "difference": "0",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H07",
+        "block": "B",
+        "room_range_or_space": "7013-7024; 7113-7124",
+        "accommodation_type": "Double",
+        "published_count": "24",
+        "count_computed_from_ranges": "24",
+        "difference": "0",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H07",
+        "block": "C",
+        "room_range_or_space": "7025-7050; 7125-7150",
+        "accommodation_type": "Double",
+        "published_count": "50",
+        "count_computed_from_ranges": "52",
+        "difference": "2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H07",
+        "block": "D",
+        "room_range_or_space": "70015-70060; 71015-71060; 72015-72060",
+        "accommodation_type": "Double",
+        "published_count": "136",
+        "count_computed_from_ranges": "138",
+        "difference": "2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H07",
+        "block": "D",
+        "room_range_or_space": "70001-70014; 71001-71014; 72001-72014",
+        "accommodation_type": "Single",
+        "published_count": "42",
+        "count_computed_from_ranges": "42",
+        "difference": "0",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H07",
+        "block": "E",
+        "room_range_or_space": "70001-70028; 71001-71028; 72001-72028",
+        "accommodation_type": "Single",
+        "published_count": "94",
+        "count_computed_from_ranges": "84",
+        "difference": "-10",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ]
+  },
+  {
+    "hostel_id": "H08",
+    "hostel_number": "8",
+    "official_name": "Ramanujan Bhavan",
+    "gender": "Boys",
+    "building_id": "MANIT-B32",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "Third year (Blocks A, B) [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "Block A completed 2013, Block B 2014 (S07, LOW)",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H09",
+    "hostel_number": "9",
+    "official_name": "Raja Ramanna Bhawan",
+    "gender": "CONFLICTING (Boys per v0.1 list; Unknown per v0.2)",
+    "building_id": "MANIT-B34",
+    "room_data_status": "Blocks A-E + Office/Store; room count/quarters structure published",
+    "allocation_historical": "NRI students [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18",
+      "S07"
+    ],
+    "notes": "v0.1 Hostels lists Boys, v0.1 ranges show quarters-type blocks, v0.2 says gender Unknown, circular says NRI students - CONFLICT",
+    "room_ranges": [
+      {
+        "hostel_id": "H09",
+        "block": "A",
+        "room_range_or_space": "Block-level structure published; 24 rooms; four Type IV quarters",
+        "accommodation_type": "Residential",
+        "published_count": "24",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H09",
+        "block": "B",
+        "room_range_or_space": "Block-level structure published; 24 rooms; four Type IV quarters",
+        "accommodation_type": "Residential",
+        "published_count": "24",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H09",
+        "block": "C",
+        "room_range_or_space": "Bachelor Quarters",
+        "accommodation_type": "Residential",
+        "published_count": "8",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H09",
+        "block": "D",
+        "room_range_or_space": "Bachelor Quarters",
+        "accommodation_type": "Residential",
+        "published_count": "4",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H09",
+        "block": "E",
+        "room_range_or_space": "VIII Quarters",
+        "accommodation_type": "Residential",
+        "published_count": "7",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H09",
+        "block": "Office & Store",
+        "room_range_or_space": "Office & Store",
+        "accommodation_type": "Service",
+        "published_count": "2",
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ]
+  },
+  {
+    "hostel_id": "H10",
+    "hostel_number": "10",
+    "official_name": null,
+    "gender": "Boys",
+    "building_id": "MANIT-B35",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": "Blocks A-C fourth year; Block D M.Tech/MBA/MCA [HISTORICAL ~2014; S07; LOW]",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "source_ids": [
+      "S18",
+      "S07",
+      "S15"
+    ],
+    "notes": "S15 (2023, anecdotal): freshers get Blocks C and D; 4 floors/block; 32 rooms/floor; 2-seater. Contradicts 2014 circular - allocation changes by year",
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H11",
+    "hostel_number": "11",
+    "official_name": null,
+    "gender": "Boys",
+    "building_id": "MANIT-B33",
+    "room_data_status": "Room structure not found publicly in this pass",
+    "allocation_historical": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": null,
+    "room_ranges": []
+  },
+  {
+    "hostel_id": "H12",
+    "hostel_number": "12",
+    "official_name": "Bhagini Nivedita Bhavan",
+    "gender": "Girls",
+    "building_id": "MANIT-P01",
+    "room_data_status": "Blocks A-E; official room ranges available",
+    "allocation_historical": null,
+    "verification_status": "UNVERIFIED",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Room ranges from v0.1 (source not documented). Verify against hostel page",
+    "room_ranges": [
+      {
+        "hostel_id": "H12",
+        "block": "A",
+        "room_range_or_space": "12001-12018; 12101-12119; 12201-12219; 12301-12319",
+        "accommodation_type": "Double",
+        "published_count": "73",
+        "count_computed_from_ranges": "75",
+        "difference": "2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H12",
+        "block": "B",
+        "room_range_or_space": "12019-12036; 12120-12137; 12220-12237; 12320-12337",
+        "accommodation_type": "Double",
+        "published_count": "74",
+        "count_computed_from_ranges": "72",
+        "difference": "-2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H12",
+        "block": "C",
+        "room_range_or_space": "12037-12055; 12138-12156; 12238-12256; 12338-12356",
+        "accommodation_type": "Double",
+        "published_count": "74",
+        "count_computed_from_ranges": "76",
+        "difference": "2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H12",
+        "block": "D",
+        "room_range_or_space": "12056-12073; 12157-12174; 12257-12274; 12357-12374",
+        "accommodation_type": "Double",
+        "published_count": "74",
+        "count_computed_from_ranges": "72",
+        "difference": "-2",
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      },
+      {
+        "hostel_id": "H12",
+        "block": "E",
+        "room_range_or_space": "Warden Room; Caretaker Room; Visitor's Room; Mess; Guest Room; Sick Room; TV Room; Gym Room",
+        "accommodation_type": "Common/Service",
+        "published_count": null,
+        "count_computed_from_ranges": null,
+        "difference": null,
+        "verification_status": "UNVERIFIED",
+        "source_ids": [
+          "S18"
+        ]
+      }
+    ]
+  }
+]

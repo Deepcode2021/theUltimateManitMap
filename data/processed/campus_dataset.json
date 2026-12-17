@@ -1,0 +1,5043 @@
+{
+  "generated_from": "maint ka map docs resources/MANIT_Final_Dataset_v1.xlsx",
+  "csv_parity": {
+    "Campus": {
+      "xlsx_rows": 13,
+      "csv_rows": 13,
+      "matches": 1
+    },
+    "Buildings": {
+      "xlsx_rows": 43,
+      "csv_rows": 43,
+      "matches": 1
+    },
+    "Departments": {
+      "xlsx_rows": 24,
+      "csv_rows": 24,
+      "matches": 1
+    },
+    "Floors": {
+      "xlsx_rows": 6,
+      "csv_rows": 6,
+      "matches": 1
+    },
+    "Rooms": {
+      "xlsx_rows": 15,
+      "csv_rows": 15,
+      "matches": 1
+    },
+    "Library_Spaces": {
+      "xlsx_rows": 38,
+      "csv_rows": 38,
+      "matches": 1
+    },
+    "Hostels": {
+      "xlsx_rows": 12,
+      "csv_rows": 12,
+      "matches": 1
+    },
+    "Hostel_Room_Ranges": {
+      "xlsx_rows": 17,
+      "csv_rows": 17,
+      "matches": 1
+    },
+    "Residential_Units": {
+      "xlsx_rows": 9,
+      "csv_rows": 9,
+      "matches": 1
+    },
+    "POIs_Facilities": {
+      "xlsx_rows": 12,
+      "csv_rows": 12,
+      "matches": 1
+    },
+    "Conflicts": {
+      "xlsx_rows": 16,
+      "csv_rows": 16,
+      "matches": 1
+    },
+    "Missing_Data": {
+      "xlsx_rows": 13,
+      "csv_rows": 13,
+      "matches": 1
+    },
+    "Floorplan_Sources": {
+      "xlsx_rows": 5,
+      "csv_rows": 5,
+      "matches": 1
+    },
+    "Survey_Priority": {
+      "xlsx_rows": 12,
+      "csv_rows": 12,
+      "matches": 1
+    },
+    "Sources": {
+      "xlsx_rows": 20,
+      "csv_rows": 20,
+      "matches": 1
+    }
+  },
+  "summary": {
+    "buildings_total": 47,
+    "buildings_matched_osm_candidate": 16,
+    "buildings_osm_review_needed": 6,
+    "buildings_unmatched_osm": 25,
+    "departments_total": 24,
+    "hostels_total": 12,
+    "floors_total": 18,
+    "rooms_total": 15,
+    "library_spaces_total": 38,
+    "facilities_total": 12,
+    "conflicts_total": 16,
+    "missing_data_total": 13,
+    "sources_total": 20
+  },
+  "campus": [
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "official_name",
+      "value": "Maulana Azad National Institute of Technology (MANIT), Bhopal",
+      "raw_value": "Maulana Azad National Institute of Technology (MANIT), Bhopal",
+      "as_of": "current",
+      "source_ids": [
+        "S06",
+        "S11"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "former_names",
+      "value": "Maulana Azad College of Technology (MACT); Regional Engineering College, Bhopal",
+      "raw_value": "Maulana Azad College of Technology (MACT); Regional Engineering College, Bhopal",
+      "as_of": "historical",
+      "source_ids": [
+        "S11"
+      ],
+      "confidence": "LOW",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "established",
+      "value": "1960",
+      "raw_value": "1960",
+      "as_of": "historical",
+      "source_ids": [
+        "S06",
+        "S11"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "postal_address",
+      "value": "Link Road No. 3, Near Kali Mata Mandir, Bhopal, Madhya Pradesh 462003",
+      "raw_value": "Link Road No. 3, Near Kali Mata Mandir, Bhopal, Madhya Pradesh 462003",
+      "as_of": "current",
+      "source_ids": [
+        "S17"
+      ],
+      "confidence": "LOW",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "note": "From recruitment notice text"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "area_acres",
+      "value": "650",
+      "raw_value": "650",
+      "as_of": "2011-12",
+      "source_ids": [
+        "S06"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "note": "Govt compendium; repeated by S11"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "latitude / longitude",
+      "value": null,
+      "raw_value": "NOT FOUND",
+      "as_of": null,
+      "source_ids": [],
+      "confidence": null,
+      "verification_status": "NOT_FOUND",
+      "note": "No sourced campus centroid. The Overpass query uses an approximate centre (23.2160, 77.4070) that is UNVERIFIED and must not be stored as data"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "boundary_polygon",
+      "value": null,
+      "raw_value": "NOT FOUND",
+      "as_of": null,
+      "source_ids": [],
+      "confidence": null,
+      "verification_status": "NOT_FOUND",
+      "note": "S06 gives area only, not a boundary (v0.2 HTML wrongly cited it as boundary_source)"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "osm_relation_id",
+      "value": null,
+      "raw_value": "NOT FOUND",
+      "as_of": null,
+      "source_ids": [],
+      "confidence": null,
+      "verification_status": "NOT_FOUND",
+      "note": "OSM not searched successfully"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "gates_and_entrances",
+      "value": null,
+      "raw_value": "NOT FOUND",
+      "as_of": null,
+      "source_ids": [],
+      "confidence": null,
+      "verification_status": "NOT_FOUND",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "hostels_count",
+      "value": "11 (8 boys, 3 girls)",
+      "raw_value": "11 (8 boys, 3 girls)",
+      "as_of": "2011-12 HISTORICAL",
+      "source_ids": [
+        "S06"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED",
+      "note": "Current count is 12 per v0.1 (see Hostels); do not mix"
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "hostel_intake",
+      "value": "1840 total (1465 boys, 375 girls); residing 1765",
+      "raw_value": "1840 total (1465 boys, 375 girls); residing 1765",
+      "as_of": "2011-12 HISTORICAL",
+      "source_ids": [
+        "S06"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "students_total",
+      "value": "4021 (3357 male, 664 female)",
+      "raw_value": "4021 (3357 male, 664 female)",
+      "as_of": "2011-12 HISTORICAL",
+      "source_ids": [
+        "S06"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED",
+      "note": null
+    },
+    {
+      "campus_id": "MANIT-001",
+      "attribute": "staff_quarters",
+      "value": "368 (177 teaching, 191 non-teaching)",
+      "raw_value": "368 (177 teaching, 191 non-teaching)",
+      "as_of": "2011-12 HISTORICAL",
+      "source_ids": [
+        "S06"
+      ],
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED",
+      "note": null
+    }
+  ],
+  "buildings": [
+    {
+      "building_id": "MANIT-B01",
+      "name": "Institute Main Building",
+      "alternate_names": null,
+      "category": "Administrative/Academic",
+      "hostel_id": null,
+      "description": "Main institute building",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.406934,
+        23.2164923
+      ],
+      "candidate_centroids": [
+        [
+          77.406934,
+          23.2164923
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/7256249"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/7256249 ('Manit Main Building', multipolygon with 5 courtyards).",
+      "footprint_available": true,
+      "mapping_note": "Publicly identified; exact current footprint/floor data pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B02",
+      "name": "Radhakrishnan Auditorium & Canteen",
+      "alternate_names": "Sarvepalli Radhakrishnan Auditorium (per S11)",
+      "category": "Auditorium/Food",
+      "hostel_id": null,
+      "description": "Auditorium and canteen",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.3997891,
+        23.2159589
+      ],
+      "candidate_centroids": [
+        [
+          77.3997891,
+          23.2159589
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/1221493494"
+      ],
+      "osm_match_reason": "way/1221493494 is tagged 'canteen' only; Radhakrishnan Auditorium footprint is not separately tagged in OSM.",
+      "footprint_available": true,
+      "mapping_note": "Publicly identified; exact floor/room data pending",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "notes": "Auditorium existence corroborated (secondary). Capacity conflict - see Conflicts",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B03",
+      "name": "Energy Centre",
+      "alternate_names": null,
+      "category": "Academic/Research",
+      "hostel_id": null,
+      "description": "Energy Centre",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Publicly identified; exact room data pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B04",
+      "name": "Department Blocks (4 blocks)",
+      "alternate_names": null,
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Department blocks",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4081646,
+        23.214221
+      ],
+      "candidate_centroids": [
+        [
+          77.4081646,
+          23.214221
+        ],
+        [
+          77.4052447,
+          23.2174749
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/1212521337",
+        "relation/5355976"
+      ],
+      "osm_match_reason": "Legacy v1.0 aggregate entry ('Department Blocks (4 blocks)'). Individual blocks are split into MANIT-B04-MECH, MANIT-B04-CHEM, MANIT-B04-ELEC, and MANIT-B04-CIVIL; way/1212521337 ('Departments Manit', overlapping Mechanical Block) and relation/5355976 ('Bio Informatics Depertment') remain under review.",
+      "footprint_available": true,
+      "mapping_note": "Campus plan identifies 4 department blocks; individual block mapping pending",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B05",
+      "name": "MANIT Dispensary",
+      "alternate_names": null,
+      "category": "Healthcare",
+      "hostel_id": null,
+      "description": "Dispensary",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Official campus facility; exact rooms pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S09",
+        "S12"
+      ],
+      "notes": "Dispensary existence corroborated (secondary)",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B06",
+      "name": "Learning Resource Centre (LRC)",
+      "alternate_names": "LRC; Central Library",
+      "category": "Academic/Library",
+      "hostel_id": null,
+      "description": "Learning Resource Centre",
+      "floors_declared": "3 (Ground, First, Second)",
+      "floors_status": "UNVERIFIED",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4091722,
+        23.2162029
+      ],
+      "candidate_centroids": [
+        [
+          77.4091722,
+          23.2162029
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/1359981467"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/1359981467 ('learning resource center', 3 levels).",
+      "footprint_available": true,
+      "mapping_note": "Officially referenced; exact floor/room data pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S12",
+        "S11"
+      ],
+      "notes": "Library existence corroborated (secondary); floors from v0.1 library sheet only | From v0.1 Library_Floorplan sheet; v0.2 labels it G+2. Underlying plan not provided",
+      "is_provisional": false,
+      "indoor_status": "text_spaces_only",
+      "indoor_note": "38 unverified text-level spaces from v0.1 Library_Floorplan exist, but physical floor plan geometry, stairs, lifts, and entrances are unavailable.",
+      "floors": [
+        {
+          "floor_id": "FLR-B06-G",
+          "building_id": "MANIT-B06",
+          "floor_name": "Ground",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Ground-floor spaces in Library_Floorplan"
+        },
+        {
+          "floor_id": "FLR-B06-1",
+          "building_id": "MANIT-B06",
+          "floor_name": "First",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": null
+        },
+        {
+          "floor_id": "FLR-B06-2",
+          "building_id": "MANIT-B06",
+          "floor_name": "Second",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": null
+        }
+      ],
+      "rooms": [],
+      "library_spaces_count": 38,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B07",
+      "name": "New Teaching Block (NTB)",
+      "alternate_names": "NTB",
+      "category": "Academic/Teaching",
+      "hostel_id": null,
+      "description": "Teaching block; used by IIIT Bhopal and other activities",
+      "floors_declared": "REQUIRES VERIFICATION",
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Room identifiers include TB/TC series; full room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S08",
+        "S09",
+        "S13",
+        "S14",
+        "S16"
+      ],
+      "notes": "NTB existence + IIIT use corroborated; rooms TC-102 and TC-105 corroborated | v0.2 says 'G+1 (Min)'; no source seen. v0.1 labels TB-201 and TC-208 as 1st floor. Do not infer count",
+      "is_provisional": false,
+      "indoor_status": "partial_room_list_only",
+      "indoor_note": "4 room reference(s) recorded without spatial floor plan geometry or verified complete floor layouts.",
+      "floors": [
+        {
+          "floor_id": "FLR-B07-1",
+          "building_id": "MANIT-B07",
+          "floor_name": "1st Floor (as stated)",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Claimed for TB-201 and TC-208; other floors unknown"
+        }
+      ],
+      "rooms": [
+        {
+          "room_id": "ROOM-TB-201",
+          "building_id": "MANIT-B07",
+          "building_as_sourced": "New Teaching Block",
+          "floor": "1st Floor (as stated)",
+          "room_number": "TB-201",
+          "room_name": null,
+          "room_type": "Office",
+          "department": "IIIT Bhopal / teaching",
+          "person": null,
+          "evidence": "Public IIIT address",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "HIGH",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Not re-found in my searches"
+        },
+        {
+          "room_id": "ROOM-TC-102",
+          "building_id": "MANIT-B07",
+          "building_as_sourced": "New Teaching Block",
+          "floor": null,
+          "room_number": "TC-102",
+          "room_name": "IIIT Bhopal office",
+          "room_type": "Office",
+          "department": "IIIT Bhopal",
+          "person": null,
+          "evidence": "Listed as IIIT Bhopal address: 'Room No TC 102, New Teaching Block'",
+          "verification_status": "PARTIALLY_VERIFIED",
+          "v01_claimed_confidence": "LOW",
+          "source_ids": [
+            "S13",
+            "S18"
+          ],
+          "notes": "v0.1 said 'likely teaching space' - speculation removed"
+        },
+        {
+          "room_id": "ROOM-TC-105",
+          "building_id": "MANIT-B07",
+          "building_as_sourced": "New Teaching Block",
+          "floor": null,
+          "room_number": "TC-105",
+          "room_name": "IIIT Bhopal contact room",
+          "room_type": "Office",
+          "department": "IIIT Bhopal",
+          "person": null,
+          "evidence": "2020 IIIT job notice gives contact 'Room No TC-105, New Teaching Block'",
+          "verification_status": "PARTIALLY_VERIFIED",
+          "v01_claimed_confidence": "LOW",
+          "source_ids": [
+            "S14",
+            "S18"
+          ],
+          "notes": "v0.1 said 'Research/Academic'; source seen says IIIT Bhopal contact"
+        },
+        {
+          "room_id": "ROOM-TC-208",
+          "building_id": "MANIT-B07",
+          "building_as_sourced": "New Teaching Block",
+          "floor": "1st Floor (as stated)",
+          "room_number": "TC-208",
+          "room_name": "Conference Room",
+          "room_type": "Conference Room",
+          "department": "IIIT Bhopal",
+          "person": null,
+          "evidence": "IIIT admission notice calls it Conference Room",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "HIGH",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Not re-found in my searches"
+        }
+      ],
+      "library_spaces_count": 0,
+      "departments": [
+        {
+          "department_id": "CTR-06",
+          "name": "Central Research Facility (CRF)"
+        },
+        {
+          "department_id": "ORG-01",
+          "name": "IIIT Bhopal (hosted at MANIT)"
+        }
+      ]
+    },
+    {
+      "building_id": "MANIT-B08",
+      "name": "CSE Department",
+      "alternate_names": null,
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Computer Science & Engineering",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4088911,
+        23.2167604
+      ],
+      "candidate_centroids": [
+        [
+          77.4088911,
+          23.2167604
+        ],
+        [
+          77.4097441,
+          23.2167977
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/1359981437",
+        "way/1359981466"
+      ],
+      "osm_match_reason": "Two separate OSM ways are labeled 'cse department'; confirm which corresponds to B-Block vs adjacent wing.",
+      "footprint_available": true,
+      "mapping_note": "B-Block explicitly used in public CSE lab/profile records",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "partial_room_list_only",
+      "indoor_note": "1 room reference(s) recorded without spatial floor plan geometry or verified complete floor layouts.",
+      "floors": [
+        {
+          "floor_id": "FLR-B08-2",
+          "building_id": "MANIT-B08",
+          "floor_name": "2nd Floor, B-Block (as stated)",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Inferred from room B-308 claim only; other floors unknown"
+        }
+      ],
+      "rooms": [
+        {
+          "room_id": "ROOM-B-308",
+          "building_id": "MANIT-B08",
+          "building_as_sourced": "CSE Department, B-Block",
+          "floor": "2nd Floor (as stated)",
+          "room_number": "B-308",
+          "room_name": null,
+          "room_type": "Faculty Office",
+          "department": "Computer Science & Engineering",
+          "person": "NOT FOUND (name not in v0.1)",
+          "evidence": "Public faculty profile",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "HIGH",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Add faculty name + profile URL"
+        }
+      ],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B09",
+      "name": "ROLTA Incubation Centre",
+      "alternate_names": null,
+      "category": "Innovation/Incubation",
+      "hostel_id": null,
+      "description": "Startup/incubation centre",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Officially identified",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B10",
+      "name": "VIP Guest House",
+      "alternate_names": null,
+      "category": "Accommodation",
+      "hostel_id": null,
+      "description": "Guest accommodation",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4073951,
+        23.2179694
+      ],
+      "candidate_centroids": [
+        [
+          77.4073951,
+          23.2179694
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/359826164"
+      ],
+      "osm_match_reason": "Conflict CF15: dataset names 'VIP Guest House' while OSM way/359826164 is 'Faculty Guest House' (may be separate buildings).",
+      "footprint_available": true,
+      "mapping_note": "Officially identified",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S11"
+      ],
+      "notes": "Wikipedia lists a faculty guest house; v0.1 says 'VIP Guest House' - may be different buildings",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B11",
+      "name": "Director Bungalow",
+      "alternate_names": null,
+      "category": "Residential/Administration",
+      "hostel_id": null,
+      "description": "Director residence",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies; exact current status pending",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B12",
+      "name": "Chairman House",
+      "alternate_names": null,
+      "category": "Residential/Administration",
+      "hostel_id": null,
+      "description": "Chairman residence",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies; exact current status pending",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B15",
+      "name": "Officers' Club",
+      "alternate_names": null,
+      "category": "Community",
+      "hostel_id": null,
+      "description": "Officers' club",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4016887,
+        23.2170818
+      ],
+      "candidate_centroids": [
+        [
+          77.4016887,
+          23.2170818
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/361405170"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/361405170 ('Officers Club MANIT', 1 level).",
+      "footprint_available": true,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B17",
+      "name": "Children Park",
+      "alternate_names": null,
+      "category": "Recreation",
+      "hostel_id": null,
+      "description": "Children's park",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B18",
+      "name": "Kalpana Chawla Girls Hostel (Hostel 7)",
+      "alternate_names": "Kalpana Chawla Bhawan",
+      "category": "Hostel",
+      "hostel_id": "H07",
+      "description": "Girls hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4010848,
+        23.2144744
+      ],
+      "candidate_centroids": [
+        [
+          77.4010848,
+          23.2144744
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/5380290"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/5380290 (outer way/361405191 'Hostel no. 7').",
+      "footprint_available": true,
+      "mapping_note": "Official room structure available",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "room_ranges_only",
+      "indoor_note": "Block room-number ranges exist (with unresolved count conflicts), but floor plan geometry is unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B23",
+      "name": "Government Primary School",
+      "alternate_names": null,
+      "category": "Education",
+      "hostel_id": null,
+      "description": "School",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S11"
+      ],
+      "notes": "School on campus mentioned (secondary)",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B24",
+      "name": "Sports Complex",
+      "alternate_names": null,
+      "category": "Sports",
+      "hostel_id": null,
+      "description": "Indoor sports facilities",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4062682,
+        23.2116265
+      ],
+      "candidate_centroids": [
+        [
+          77.4062682,
+          23.2116265
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/359826163"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/359826163 ('MANIT Sports Complex').",
+      "footprint_available": true,
+      "mapping_note": "Officially identified",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "notes": "Sports complex existence corroborated (secondary)",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B25",
+      "name": "MPSTEP Building",
+      "alternate_names": null,
+      "category": "Innovation/Research",
+      "hostel_id": null,
+      "description": "MPSTEP building",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B26",
+      "name": "Hostel 1 - Homi Jehangir Bhabha Bhawan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H01",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4089773,
+        23.2123353
+      ],
+      "candidate_centroids": [
+        [
+          77.4089773,
+          23.2123353
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/359826165"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/359826165 ('Hostel no. 1').",
+      "footprint_available": true,
+      "mapping_note": "Official name; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S04"
+      ],
+      "notes": "Hostels 1 and 2 named in CPWD renovation tenders",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B27",
+      "name": "Hostel 2 - Vikram Sarabhai Bhawan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H02",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4095363,
+        23.2115148
+      ],
+      "candidate_centroids": [
+        [
+          77.4095363,
+          23.2115148
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/359826167"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/359826167 ('Hostel no. 2').",
+      "footprint_available": true,
+      "mapping_note": "Official name; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S04"
+      ],
+      "notes": "Hostels 1 and 2 named in CPWD renovation tenders",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B28",
+      "name": "Hostel 3",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H03",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4104449,
+        23.2107183
+      ],
+      "candidate_centroids": [
+        [
+          77.4104449,
+          23.2107183
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/359826166"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/359826166 ('Hostel no. 3').",
+      "footprint_available": true,
+      "mapping_note": "Officially listed; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B29",
+      "name": "Hostel 4",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H04",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.411457,
+        23.2102118
+      ],
+      "candidate_centroids": [
+        [
+          77.411457,
+          23.2102118
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/359826168"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/359826168 ('Hostel no. 4').",
+      "footprint_available": true,
+      "mapping_note": "Officially listed; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B30",
+      "name": "Hostel 5 - Mokshagundam Visvesvarayya Bhawan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H05",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.414179,
+        23.2145208
+      ],
+      "candidate_centroids": [
+        [
+          77.414179,
+          23.2145208
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/361405116"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/361405116 ('Hostel no. 5').",
+      "footprint_available": true,
+      "mapping_note": "Official name; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B31",
+      "name": "Hostel 6 - Jagadish Chandra Bose Bhawan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H06",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4166809,
+        23.2139345
+      ],
+      "candidate_centroids": [
+        [
+          77.4166809,
+          23.2139345
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "way/361405102"
+      ],
+      "osm_match_reason": "Direct OSM name match: way/361405102 ('Hostel no. 6').",
+      "footprint_available": true,
+      "mapping_note": "Official name; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B32",
+      "name": "Hostel 8 - Ramanujan Bhavan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H08",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4130237,
+        23.2101512
+      ],
+      "candidate_centroids": [
+        [
+          77.4130237,
+          23.2101512
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/5380291"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/5380291 (outer way/361405129 'Hostel no. 8').",
+      "footprint_available": true,
+      "mapping_note": "Official name; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S07"
+      ],
+      "notes": "Hostel 8 Blocks A (2013) and B (2014) completed per article; LOW",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B33",
+      "name": "Hostel 11",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H11",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Officially listed; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B34",
+      "name": "Hostel 9 - Raja Ramanna Bhawan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H09",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4113163,
+        23.2137554
+      ],
+      "candidate_centroids": [
+        [
+          77.4113163,
+          23.2137554
+        ],
+        [
+          77.4109212,
+          23.2136962
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/361405354",
+        "way/361405377"
+      ],
+      "osm_match_reason": "Conflict CF03: Two OSM structures are labeled 'NRI Hostel'; verify Hostel 9 (Raja Ramanna Bhawan) vs Old NRI Quarters (MANIT-B45).",
+      "footprint_available": true,
+      "mapping_note": "Official room/block information partially available",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "room_ranges_only",
+      "indoor_note": "Block room-number ranges exist (with unresolved count conflicts), but floor plan geometry is unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B35",
+      "name": "Hostel 10",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H10",
+      "description": "Boys hostel",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Officially listed; detailed room map pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S07",
+        "S15"
+      ],
+      "notes": "Hostel 10 blocks A-D exist per secondary sources; LOW",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B40",
+      "name": "Cooperative Store",
+      "alternate_names": null,
+      "category": "Commercial/Student Service",
+      "hostel_id": null,
+      "description": "Campus store",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B41",
+      "name": "Electric Substation",
+      "alternate_names": null,
+      "category": "Utility",
+      "hostel_id": null,
+      "description": "Electrical infrastructure",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B42",
+      "name": "Estate Office",
+      "alternate_names": null,
+      "category": "Administration",
+      "hostel_id": null,
+      "description": "Estate/maintenance office",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B43",
+      "name": "NCC and 2 Barracks",
+      "alternate_names": null,
+      "category": "Student/Defence",
+      "hostel_id": null,
+      "description": "NCC facilities",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B44",
+      "name": "Bachelor Flats",
+      "alternate_names": null,
+      "category": "Residential",
+      "hostel_id": null,
+      "description": "Bachelor accommodation",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B45",
+      "name": "Old NRI Quarters",
+      "alternate_names": null,
+      "category": "Residential",
+      "hostel_id": null,
+      "description": "NRI accommodation",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B46",
+      "name": "Vehicle Shed",
+      "alternate_names": null,
+      "category": "Transport/Utility",
+      "hostel_id": null,
+      "description": "Vehicle storage",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B47",
+      "name": "Hydraulic Machine Research & Testing Lab",
+      "alternate_names": null,
+      "category": "Research/Lab",
+      "hostel_id": null,
+      "description": "Hydraulic research/testing",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B48",
+      "name": "Workshop",
+      "alternate_names": null,
+      "category": "Academic/Workshop",
+      "hostel_id": null,
+      "description": "Engineering workshop",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Official campus facility; detailed rooms pending",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B49",
+      "name": "MANIT Temple",
+      "alternate_names": null,
+      "category": "Religious/Community",
+      "hostel_id": null,
+      "description": "Temple",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.3982522,
+        23.2155419
+      ],
+      "candidate_centroids": [
+        [
+          77.3982522,
+          23.2155419
+        ]
+      ],
+      "osm_match_status": "review_needed",
+      "osm_ids": [
+        "way/1221491895"
+      ],
+      "osm_match_reason": "way/1221491895 is tagged amenity=place_of_worship (religion=hindu) inside campus without a name tag.",
+      "footprint_available": true,
+      "mapping_note": "Campus plan identifies",
+      "v01_claimed_confidence": "MODERATE",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Carried from v0.1; its source is not documented",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B50",
+      "name": "Central Computing Facility (CCF)",
+      "alternate_names": "CCF",
+      "category": "Computing",
+      "hostel_id": null,
+      "description": "Campus-wide computing/network facility",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Official CCF facility",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S10"
+      ],
+      "notes": "CCF mentioned (secondary)",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B51",
+      "name": "Central Research Facility (CRF)",
+      "alternate_names": "CRF",
+      "category": "Research",
+      "hostel_id": null,
+      "description": "Central research facility",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Located in New Teaching Block (NTB)",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S10"
+      ],
+      "notes": "CRF mentioned (secondary); location in NTB per v0.1 only",
+      "is_provisional": false,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-P01",
+      "name": "Hostel 12 - Bhagini Nivedita Bhavan",
+      "alternate_names": null,
+      "category": "Hostel",
+      "hostel_id": "H12",
+      "description": "Girls hostel (Blocks A-E)",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Listed in v0.1 Hostels sheet but has no building row. PROVISIONAL ID; base-plan number unknown (gaps in v0.1 sequence: B13,14,16,19-22,36-39)",
+      "v01_claimed_confidence": "not stated",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Provisional record created for completeness",
+      "is_provisional": true,
+      "indoor_status": "room_ranges_only",
+      "indoor_note": "Block room-number ranges exist (with unresolved count conflicts), but floor plan geometry is unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-P02",
+      "name": "Institutional Building (identity unconfirmed)",
+      "alternate_names": null,
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Building containing rooms F-206..F-208 and G1..G4 per v0.1 (CPWD tender)",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Which real building this is (Electronics dept? Main Building?) is NOT established",
+      "v01_claimed_confidence": "MODERATE (v0.1)",
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "PROVISIONAL placeholder so rooms can be stored; merge into a real building ID once identified",
+      "is_provisional": true,
+      "indoor_status": "partial_room_list_only",
+      "indoor_note": "7 room reference(s) recorded without spatial floor plan geometry or verified complete floor layouts.",
+      "floors": [
+        {
+          "floor_id": "FLR-P02-G",
+          "building_id": "MANIT-P02",
+          "floor_name": "Ground (as stated)",
+          "floor_number": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Claimed for G1-G4 only"
+        }
+      ],
+      "rooms": [
+        {
+          "room_id": "ROOM-F-206",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": null,
+          "room_number": "F-206",
+          "room_name": null,
+          "room_type": "Room",
+          "department": "Electronics (label needs verification)",
+          "person": null,
+          "evidence": "CPWD tender names room F-206",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Purpose unknown"
+        },
+        {
+          "room_id": "ROOM-F-207",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": null,
+          "room_number": "F-207",
+          "room_name": null,
+          "room_type": "Room",
+          "department": "Electronics (label needs verification)",
+          "person": null,
+          "evidence": "CPWD tender names room F-207",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        },
+        {
+          "room_id": "ROOM-F-208",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": null,
+          "room_number": "F-208",
+          "room_name": null,
+          "room_type": "Room",
+          "department": "Electronics (label needs verification)",
+          "person": null,
+          "evidence": "CPWD tender names room F-208",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        },
+        {
+          "room_id": "ROOM-G1",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": "Ground (as stated)",
+          "room_number": "G1",
+          "room_name": null,
+          "room_type": "Classroom",
+          "department": "UNKNOWN",
+          "person": null,
+          "evidence": "CPWD tender names G1",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        },
+        {
+          "room_id": "ROOM-G2",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": "Ground (as stated)",
+          "room_number": "G2",
+          "room_name": null,
+          "room_type": "Classroom",
+          "department": "UNKNOWN",
+          "person": null,
+          "evidence": "CPWD tender names G2",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        },
+        {
+          "room_id": "ROOM-G3",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": "Ground (as stated)",
+          "room_number": "G3",
+          "room_name": null,
+          "room_type": "Classroom",
+          "department": "UNKNOWN",
+          "person": null,
+          "evidence": "CPWD tender names G3",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        },
+        {
+          "room_id": "ROOM-G4",
+          "building_id": "MANIT-P02",
+          "building_as_sourced": "Institutional Building (unconfirmed)",
+          "floor": "Ground (as stated)",
+          "room_number": "G4",
+          "room_name": null,
+          "room_type": "Classroom",
+          "department": "UNKNOWN",
+          "person": null,
+          "evidence": "CPWD tender names G4",
+          "verification_status": "UNVERIFIED",
+          "v01_claimed_confidence": "MODERATE",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Dropped from v0.2 HTML; restored"
+        }
+      ],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-P03",
+      "name": "New Classroom Complex (6 blocks x 250 seats) - status unknown",
+      "alternate_names": null,
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "CPWD tender 37765057: 'construction of 6 nos. 250 nos capacity (each) class room complex at MANIT'",
+      "floors_declared": null,
+      "floors_status": "NOT_FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "centroid": null,
+      "candidate_centroids": [],
+      "osm_match_status": "unmatched",
+      "osm_ids": [],
+      "osm_match_reason": "No matching named building polygon identified in current map.osm extract.",
+      "footprint_available": false,
+      "mapping_note": "Tender title only. v0.2 labelled it 'Planned' - unsupported; it may be built, cancelled, or be the NTB itself",
+      "v01_claimed_confidence": "LOW",
+      "verification_status": "UNVERIFIED",
+      "origin": "S05",
+      "source_ids": [
+        "S05"
+      ],
+      "notes": "Do not map until confirmed",
+      "is_provisional": true,
+      "indoor_status": "unavailable",
+      "indoor_note": "Indoor floor plans, verified floor layouts, and room coordinates are unavailable.",
+      "floors": [],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": []
+    },
+    {
+      "building_id": "MANIT-B04-CIVIL",
+      "name": "Civil Engineering Department Block",
+      "alternate_names": "Civil Department; Department Block - Civil",
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Civil Engineering department wing (north-west department block; 3 levels in OSM).",
+      "floors_declared": "3 (Ground, First, Second)",
+      "floors_status": "OSM_LEVELS_3",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.40744,
+        23.2141782
+      ],
+      "candidate_centroids": [
+        [
+          77.40744,
+          23.2141782
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/7256248"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/7256248 ('Civil Department', 3 levels in OSM tags).",
+      "footprint_available": true,
+      "mapping_note": "Split from aggregate MANIT-B04 using named OSM department multipolygon; individual floor plans ready for upload in /admin/floors.",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1+OSM",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Civil Engineering department wing (north-west department block; 3 levels in OSM). Floors initialized from OSM building:levels=3; room-level geometry pending verification.",
+      "is_provisional": false,
+      "indoor_status": "floors_initialized_no_plan",
+      "indoor_note": "3 individual floor record(s) defined (Ground Floor, First Floor, Second Floor). Individual floor-plan drawings and room geometry can be uploaded per floor via Admin Floor Editor.",
+      "floors": [
+        {
+          "floor_id": "FLR-B04-CIVIL-G",
+          "building_id": "MANIT-B04-CIVIL",
+          "floor_name": "Ground Floor",
+          "floor_number": 0,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-CIVIL-1",
+          "building_id": "MANIT-B04-CIVIL",
+          "floor_name": "First Floor",
+          "floor_number": 1,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-CIVIL-2",
+          "building_id": "MANIT-B04-CIVIL",
+          "floor_name": "Second Floor",
+          "floor_number": 2,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        }
+      ],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": [
+        {
+          "department_id": "DEP-05",
+          "name": "Civil Engineering"
+        }
+      ]
+    },
+    {
+      "building_id": "MANIT-B04-MECH",
+      "name": "Mechanical Engineering Department Block",
+      "alternate_names": "Mechanical Department; Department Block - Mechanical",
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Mechanical Engineering department wing (north-east department block; 3 levels in OSM).",
+      "floors_declared": "3 (Ground, First, Second)",
+      "floors_status": "OSM_LEVELS_3",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4081661,
+        23.2142239
+      ],
+      "candidate_centroids": [
+        [
+          77.4081661,
+          23.2142239
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/7232771"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/7232771 ('Mechanical Department', 3 levels in OSM tags).",
+      "footprint_available": true,
+      "mapping_note": "Split from aggregate MANIT-B04 using named OSM department multipolygon; individual floor plans ready for upload in /admin/floors.",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1+OSM",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Mechanical Engineering department wing (north-east department block; 3 levels in OSM). Floors initialized from OSM building:levels=3; room-level geometry pending verification.",
+      "is_provisional": false,
+      "indoor_status": "floors_initialized_no_plan",
+      "indoor_note": "3 individual floor record(s) defined (Ground Floor, First Floor, Second Floor). Individual floor-plan drawings and room geometry can be uploaded per floor via Admin Floor Editor.",
+      "floors": [
+        {
+          "floor_id": "FLR-B04-MECH-G",
+          "building_id": "MANIT-B04-MECH",
+          "floor_name": "Ground Floor",
+          "floor_number": 0,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-MECH-1",
+          "building_id": "MANIT-B04-MECH",
+          "floor_name": "First Floor",
+          "floor_number": 1,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-MECH-2",
+          "building_id": "MANIT-B04-MECH",
+          "floor_name": "Second Floor",
+          "floor_number": 2,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        }
+      ],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": [
+        {
+          "department_id": "DEP-13",
+          "name": "Mechanical Engineering"
+        }
+      ]
+    },
+    {
+      "building_id": "MANIT-B04-CHEM",
+      "name": "Metallurgical & Chemical Engineering Department Block",
+      "alternate_names": "Metallurgical and Chemical Department; MME & Chemical Block",
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Combined Materials & Metallurgical Engineering and Chemical Engineering block (south-west department block; 3 levels in OSM).",
+      "floors_declared": "3 (Ground, First, Second)",
+      "floors_status": "OSM_LEVELS_3",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4074779,
+        23.2136049
+      ],
+      "candidate_centroids": [
+        [
+          77.4074779,
+          23.2136049
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/7256246"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/7256246 ('Metallurgical and Chemical Department', 3 levels in OSM tags).",
+      "footprint_available": true,
+      "mapping_note": "Split from aggregate MANIT-B04 using named OSM department multipolygon; individual floor plans ready for upload in /admin/floors.",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1+OSM",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Combined Materials & Metallurgical Engineering and Chemical Engineering block (south-west department block; 3 levels in OSM). Floors initialized from OSM building:levels=3; room-level geometry pending verification.",
+      "is_provisional": false,
+      "indoor_status": "floors_initialized_no_plan",
+      "indoor_note": "3 individual floor record(s) defined (Ground Floor, First Floor, Second Floor). Individual floor-plan drawings and room geometry can be uploaded per floor via Admin Floor Editor.",
+      "floors": [
+        {
+          "floor_id": "FLR-B04-CHEM-G",
+          "building_id": "MANIT-B04-CHEM",
+          "floor_name": "Ground Floor",
+          "floor_number": 0,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-CHEM-1",
+          "building_id": "MANIT-B04-CHEM",
+          "floor_name": "First Floor",
+          "floor_number": 1,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-CHEM-2",
+          "building_id": "MANIT-B04-CHEM",
+          "floor_name": "Second Floor",
+          "floor_number": 2,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        }
+      ],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": [
+        {
+          "department_id": "DEP-03",
+          "name": "Chemical Engineering"
+        },
+        {
+          "department_id": "DEP-11",
+          "name": "Materials and Metallurgical Engineering"
+        }
+      ]
+    },
+    {
+      "building_id": "MANIT-B04-ELEC",
+      "name": "Electrical Engineering Department Block",
+      "alternate_names": "Electrical Department; Department Block - Electrical",
+      "category": "Academic",
+      "hostel_id": null,
+      "description": "Electrical Engineering department wing (south-east department block; 3 levels in OSM).",
+      "floors_declared": "3 (Ground, First, Second)",
+      "floors_status": "OSM_LEVELS_3",
+      "coordinates_status": "OSM_CANDIDATE",
+      "centroid": [
+        77.4081067,
+        23.2135939
+      ],
+      "candidate_centroids": [
+        [
+          77.4081067,
+          23.2135939
+        ]
+      ],
+      "osm_match_status": "matched_osm_candidate",
+      "osm_ids": [
+        "relation/7256247"
+      ],
+      "osm_match_reason": "Direct OSM name match: relation/7256247 ('Electrical Department', 3 levels in OSM tags).",
+      "footprint_available": true,
+      "mapping_note": "Split from aggregate MANIT-B04 using named OSM department multipolygon; individual floor plans ready for upload in /admin/floors.",
+      "v01_claimed_confidence": "HIGH",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "v0.1+OSM",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Electrical Engineering department wing (south-east department block; 3 levels in OSM). Floors initialized from OSM building:levels=3; room-level geometry pending verification.",
+      "is_provisional": false,
+      "indoor_status": "floors_initialized_no_plan",
+      "indoor_note": "3 individual floor record(s) defined (Ground Floor, First Floor, Second Floor). Individual floor-plan drawings and room geometry can be uploaded per floor via Admin Floor Editor.",
+      "floors": [
+        {
+          "floor_id": "FLR-B04-ELEC-G",
+          "building_id": "MANIT-B04-ELEC",
+          "floor_name": "Ground Floor",
+          "floor_number": 0,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-ELEC-1",
+          "building_id": "MANIT-B04-ELEC",
+          "floor_name": "First Floor",
+          "floor_number": 1,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        },
+        {
+          "floor_id": "FLR-B04-ELEC-2",
+          "building_id": "MANIT-B04-ELEC",
+          "floor_name": "Second Floor",
+          "floor_number": 2,
+          "verification_status": "PARTIALLY_VERIFIED",
+          "source_ids": [
+            "S18"
+          ],
+          "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+        }
+      ],
+      "rooms": [],
+      "library_spaces_count": 0,
+      "departments": [
+        {
+          "department_id": "DEP-07",
+          "name": "Electrical Engineering"
+        }
+      ]
+    }
+  ],
+  "departments": [
+    {
+      "department_id": "DEP-01",
+      "name": "Architecture and Planning",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-02",
+      "name": "Biological Science and Engineering",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-03",
+      "name": "Chemical Engineering",
+      "type": "Academic",
+      "building_id": "MANIT-B04-CHEM",
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-04",
+      "name": "Chemistry",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-05",
+      "name": "Civil Engineering",
+      "type": "Academic",
+      "building_id": "MANIT-B04-CIVIL",
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-06",
+      "name": "Computer Science and Engineering",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-07",
+      "name": "Electrical Engineering",
+      "type": "Academic",
+      "building_id": "MANIT-B04-ELEC",
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-08",
+      "name": "Electronics and Communication Engineering",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-09",
+      "name": "Humanities",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-10",
+      "name": "Management Studies",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-11",
+      "name": "Materials and Metallurgical Engineering",
+      "type": "Academic",
+      "building_id": "MANIT-B04-CHEM",
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-12",
+      "name": "Mathematics, Bioinformatics and Computer Application",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-13",
+      "name": "Mechanical Engineering",
+      "type": "Academic",
+      "building_id": "MANIT-B04-MECH",
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "DEP-14",
+      "name": "Physics",
+      "type": "Academic",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-01",
+      "name": "Energy Centre",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-02",
+      "name": "Centre of Excellence in Water Management",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-03",
+      "name": "Centre of Excellence in Product Design and Smart Manufacturing",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-04",
+      "name": "Central Computing Facility",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-05",
+      "name": "ROLTA Incubation Centre",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "v0.1",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "department_id": "CTR-06",
+      "name": "Central Research Facility (CRF)",
+      "type": "Centre",
+      "building_id": "MANIT-B07",
+      "building_raw": "MANIT-B07 (per v0.1; NTB)",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "S10 + v0.1",
+      "source_ids": [
+        "S10",
+        "S18"
+      ],
+      "notes": "Existence from S10; NTB location from v0.1 only"
+    },
+    {
+      "department_id": "CTR-07",
+      "name": "Centre of Excellence in Artificial Intelligence",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "S10 (new)",
+      "source_ids": [
+        "S10"
+      ],
+      "notes": "Named in a secondary source but absent from v0.1 - confirm on manit.ac.in"
+    },
+    {
+      "department_id": "CTR-08",
+      "name": "Centre of Excellence in Cable Technology",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "S10 (new)",
+      "source_ids": [
+        "S10"
+      ],
+      "notes": "Named in a secondary source but absent from v0.1 - confirm on manit.ac.in"
+    },
+    {
+      "department_id": "CTR-09",
+      "name": "Data Center",
+      "type": "Centre",
+      "building_id": null,
+      "building_raw": "UNRESOLVED",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "UNVERIFIED",
+      "origin": "S10 (new)",
+      "source_ids": [
+        "S10"
+      ],
+      "notes": "Named in a secondary source; may be part of CCF"
+    },
+    {
+      "department_id": "ORG-01",
+      "name": "IIIT Bhopal (hosted at MANIT)",
+      "type": "External institute",
+      "building_id": "MANIT-B07",
+      "building_raw": "MANIT-B07",
+      "floor": null,
+      "hod_office_room": null,
+      "dept_office_room": null,
+      "official_url": null,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "origin": "S08;S09;S13;S14;S16",
+      "source_ids": [
+        "S08",
+        "S09",
+        "S13",
+        "S14",
+        "S16"
+      ],
+      "notes": "Separate institute using part of NTB; rooms TC-102, TC-105"
+    }
+  ],
+  "hostels": [
+    {
+      "hostel_id": "H01",
+      "hostel_number": "1",
+      "official_name": "Homi Jehangir Bhabha Bhawan",
+      "gender": "Boys",
+      "building_id": "MANIT-B26",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18",
+        "S07",
+        "S04"
+      ],
+      "notes": null,
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H02",
+      "hostel_number": "2",
+      "official_name": "Vikram Sarabhai Bhawan",
+      "gender": "Boys",
+      "building_id": "MANIT-B27",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18",
+        "S07",
+        "S04"
+      ],
+      "notes": null,
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H03",
+      "hostel_number": "3",
+      "official_name": null,
+      "gender": "Boys",
+      "building_id": "MANIT-B28",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "First year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Rooms originally single-occupancy (S07, historical)",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H04",
+      "hostel_number": "4",
+      "official_name": null,
+      "gender": "Boys",
+      "building_id": "MANIT-B29",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Rooms originally single-occupancy (S07, historical)",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H05",
+      "hostel_number": "5",
+      "official_name": "Mokshagundam Visvesvarayya Bhawan",
+      "gender": "Boys",
+      "building_id": "MANIT-B30",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Rooms originally single-occupancy (S07, historical)",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H06",
+      "hostel_number": "6",
+      "official_name": "Jagadish Chandra Bose Bhawan",
+      "gender": "Boys",
+      "building_id": "MANIT-B31",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "Second year [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Rooms originally single-occupancy (S07, historical)",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H07",
+      "hostel_number": "7",
+      "official_name": "Kalpana Chawla Bhawan",
+      "gender": "Girls",
+      "building_id": "MANIT-B18",
+      "room_data_status": "Blocks A-E; official room ranges available",
+      "allocation_historical": "Girls, all years [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Room ranges from v0.1 (source not documented). Verify against hostel page",
+      "room_ranges": [
+        {
+          "hostel_id": "H07",
+          "block": "A",
+          "room_range_or_space": "7001-7012; 7101-7112",
+          "accommodation_type": "Double",
+          "published_count": "24",
+          "count_computed_from_ranges": "24",
+          "difference": "0",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H07",
+          "block": "B",
+          "room_range_or_space": "7013-7024; 7113-7124",
+          "accommodation_type": "Double",
+          "published_count": "24",
+          "count_computed_from_ranges": "24",
+          "difference": "0",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H07",
+          "block": "C",
+          "room_range_or_space": "7025-7050; 7125-7150",
+          "accommodation_type": "Double",
+          "published_count": "50",
+          "count_computed_from_ranges": "52",
+          "difference": "2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H07",
+          "block": "D",
+          "room_range_or_space": "70015-70060; 71015-71060; 72015-72060",
+          "accommodation_type": "Double",
+          "published_count": "136",
+          "count_computed_from_ranges": "138",
+          "difference": "2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H07",
+          "block": "D",
+          "room_range_or_space": "70001-70014; 71001-71014; 72001-72014",
+          "accommodation_type": "Single",
+          "published_count": "42",
+          "count_computed_from_ranges": "42",
+          "difference": "0",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H07",
+          "block": "E",
+          "room_range_or_space": "70001-70028; 71001-71028; 72001-72028",
+          "accommodation_type": "Single",
+          "published_count": "94",
+          "count_computed_from_ranges": "84",
+          "difference": "-10",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ]
+    },
+    {
+      "hostel_id": "H08",
+      "hostel_number": "8",
+      "official_name": "Ramanujan Bhavan",
+      "gender": "Boys",
+      "building_id": "MANIT-B32",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "Third year (Blocks A, B) [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "Block A completed 2013, Block B 2014 (S07, LOW)",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H09",
+      "hostel_number": "9",
+      "official_name": "Raja Ramanna Bhawan",
+      "gender": "CONFLICTING (Boys per v0.1 list; Unknown per v0.2)",
+      "building_id": "MANIT-B34",
+      "room_data_status": "Blocks A-E + Office/Store; room count/quarters structure published",
+      "allocation_historical": "NRI students [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18",
+        "S07"
+      ],
+      "notes": "v0.1 Hostels lists Boys, v0.1 ranges show quarters-type blocks, v0.2 says gender Unknown, circular says NRI students - CONFLICT",
+      "room_ranges": [
+        {
+          "hostel_id": "H09",
+          "block": "A",
+          "room_range_or_space": "Block-level structure published; 24 rooms; four Type IV quarters",
+          "accommodation_type": "Residential",
+          "published_count": "24",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H09",
+          "block": "B",
+          "room_range_or_space": "Block-level structure published; 24 rooms; four Type IV quarters",
+          "accommodation_type": "Residential",
+          "published_count": "24",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H09",
+          "block": "C",
+          "room_range_or_space": "Bachelor Quarters",
+          "accommodation_type": "Residential",
+          "published_count": "8",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H09",
+          "block": "D",
+          "room_range_or_space": "Bachelor Quarters",
+          "accommodation_type": "Residential",
+          "published_count": "4",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H09",
+          "block": "E",
+          "room_range_or_space": "VIII Quarters",
+          "accommodation_type": "Residential",
+          "published_count": "7",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H09",
+          "block": "Office & Store",
+          "room_range_or_space": "Office & Store",
+          "accommodation_type": "Service",
+          "published_count": "2",
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ]
+    },
+    {
+      "hostel_id": "H10",
+      "hostel_number": "10",
+      "official_name": null,
+      "gender": "Boys",
+      "building_id": "MANIT-B35",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": "Blocks A-C fourth year; Block D M.Tech/MBA/MCA [HISTORICAL ~2014; S07; LOW]",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18",
+        "S07",
+        "S15"
+      ],
+      "notes": "S15 (2023, anecdotal): freshers get Blocks C and D; 4 floors/block; 32 rooms/floor; 2-seater. Contradicts 2014 circular - allocation changes by year",
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H11",
+      "hostel_number": "11",
+      "official_name": null,
+      "gender": "Boys",
+      "building_id": "MANIT-B33",
+      "room_data_status": "Room structure not found publicly in this pass",
+      "allocation_historical": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null,
+      "room_ranges": []
+    },
+    {
+      "hostel_id": "H12",
+      "hostel_number": "12",
+      "official_name": "Bhagini Nivedita Bhavan",
+      "gender": "Girls",
+      "building_id": "MANIT-P01",
+      "room_data_status": "Blocks A-E; official room ranges available",
+      "allocation_historical": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Room ranges from v0.1 (source not documented). Verify against hostel page",
+      "room_ranges": [
+        {
+          "hostel_id": "H12",
+          "block": "A",
+          "room_range_or_space": "12001-12018; 12101-12119; 12201-12219; 12301-12319",
+          "accommodation_type": "Double",
+          "published_count": "73",
+          "count_computed_from_ranges": "75",
+          "difference": "2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H12",
+          "block": "B",
+          "room_range_or_space": "12019-12036; 12120-12137; 12220-12237; 12320-12337",
+          "accommodation_type": "Double",
+          "published_count": "74",
+          "count_computed_from_ranges": "72",
+          "difference": "-2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H12",
+          "block": "C",
+          "room_range_or_space": "12037-12055; 12138-12156; 12238-12256; 12338-12356",
+          "accommodation_type": "Double",
+          "published_count": "74",
+          "count_computed_from_ranges": "76",
+          "difference": "2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H12",
+          "block": "D",
+          "room_range_or_space": "12056-12073; 12157-12174; 12257-12274; 12357-12374",
+          "accommodation_type": "Double",
+          "published_count": "74",
+          "count_computed_from_ranges": "72",
+          "difference": "-2",
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        },
+        {
+          "hostel_id": "H12",
+          "block": "E",
+          "room_range_or_space": "Warden Room; Caretaker Room; Visitor's Room; Mess; Guest Room; Sick Room; TV Room; Gym Room",
+          "accommodation_type": "Common/Service",
+          "published_count": null,
+          "count_computed_from_ranges": null,
+          "difference": null,
+          "verification_status": "UNVERIFIED",
+          "source_ids": [
+            "S18"
+          ]
+        }
+      ]
+    }
+  ],
+  "floors": [
+    {
+      "floor_id": "FLR-B06-G",
+      "building_id": "MANIT-B06",
+      "floor_name": "Ground",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Ground-floor spaces in Library_Floorplan"
+    },
+    {
+      "floor_id": "FLR-B06-1",
+      "building_id": "MANIT-B06",
+      "floor_name": "First",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "floor_id": "FLR-B06-2",
+      "building_id": "MANIT-B06",
+      "floor_name": "Second",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": null
+    },
+    {
+      "floor_id": "FLR-B08-2",
+      "building_id": "MANIT-B08",
+      "floor_name": "2nd Floor, B-Block (as stated)",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Inferred from room B-308 claim only; other floors unknown"
+    },
+    {
+      "floor_id": "FLR-B07-1",
+      "building_id": "MANIT-B07",
+      "floor_name": "1st Floor (as stated)",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Claimed for TB-201 and TC-208; other floors unknown"
+    },
+    {
+      "floor_id": "FLR-P02-G",
+      "building_id": "MANIT-P02",
+      "floor_name": "Ground (as stated)",
+      "floor_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Claimed for G1-G4 only"
+    },
+    {
+      "floor_id": "FLR-B04-CIVIL-G",
+      "building_id": "MANIT-B04-CIVIL",
+      "floor_name": "Ground Floor",
+      "floor_number": 0,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-CIVIL-1",
+      "building_id": "MANIT-B04-CIVIL",
+      "floor_name": "First Floor",
+      "floor_number": 1,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-CIVIL-2",
+      "building_id": "MANIT-B04-CIVIL",
+      "floor_name": "Second Floor",
+      "floor_number": 2,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-MECH-G",
+      "building_id": "MANIT-B04-MECH",
+      "floor_name": "Ground Floor",
+      "floor_number": 0,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-MECH-1",
+      "building_id": "MANIT-B04-MECH",
+      "floor_name": "First Floor",
+      "floor_number": 1,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-MECH-2",
+      "building_id": "MANIT-B04-MECH",
+      "floor_name": "Second Floor",
+      "floor_number": 2,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-CHEM-G",
+      "building_id": "MANIT-B04-CHEM",
+      "floor_name": "Ground Floor",
+      "floor_number": 0,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-CHEM-1",
+      "building_id": "MANIT-B04-CHEM",
+      "floor_name": "First Floor",
+      "floor_number": 1,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-CHEM-2",
+      "building_id": "MANIT-B04-CHEM",
+      "floor_name": "Second Floor",
+      "floor_number": 2,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-ELEC-G",
+      "building_id": "MANIT-B04-ELEC",
+      "floor_name": "Ground Floor",
+      "floor_number": 0,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-ELEC-1",
+      "building_id": "MANIT-B04-ELEC",
+      "floor_name": "First Floor",
+      "floor_number": 1,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    },
+    {
+      "floor_id": "FLR-B04-ELEC-2",
+      "building_id": "MANIT-B04-ELEC",
+      "floor_name": "Second Floor",
+      "floor_number": 2,
+      "verification_status": "PARTIALLY_VERIFIED",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Level structure derived from OSM building:levels=3 on split department block; individual floor-plan upload and room coordinates pending."
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "ROOM-CH-201",
+      "building_id": null,
+      "building_as_sourced": "Chemical Engineering Dept",
+      "floor": null,
+      "room_number": "CH-201",
+      "room_name": null,
+      "room_type": "Room (venue)",
+      "department": "Chemical Engineering",
+      "person": null,
+      "evidence": "Venue named in a public document",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Floor/wing not stated; do not infer from number"
+    },
+    {
+      "room_id": "ROOM-CH-207",
+      "building_id": null,
+      "building_as_sourced": "Chemical Engineering Dept",
+      "floor": null,
+      "room_number": "CH-207",
+      "room_name": null,
+      "room_type": "Faculty Office",
+      "department": "Chemical Engineering",
+      "person": "NOT FOUND (name not in v0.1)",
+      "evidence": "Faculty profile gives 'Room CH207'",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Add faculty name + profile URL"
+    },
+    {
+      "room_id": "ROOM-B-308",
+      "building_id": "MANIT-B08",
+      "building_as_sourced": "CSE Department, B-Block",
+      "floor": "2nd Floor (as stated)",
+      "room_number": "B-308",
+      "room_name": null,
+      "room_type": "Faculty Office",
+      "department": "Computer Science & Engineering",
+      "person": "NOT FOUND (name not in v0.1)",
+      "evidence": "Public faculty profile",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Add faculty name + profile URL"
+    },
+    {
+      "room_id": "ROOM-EE-322",
+      "building_id": null,
+      "building_as_sourced": "Electrical Engineering Dept",
+      "floor": null,
+      "room_number": "EE 322",
+      "room_name": null,
+      "room_type": "Faculty Office",
+      "department": "Electrical Engineering",
+      "person": "NOT FOUND (name not in v0.1)",
+      "evidence": "Public faculty profile",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Add faculty name + profile URL"
+    },
+    {
+      "room_id": "ROOM-F-206",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": null,
+      "room_number": "F-206",
+      "room_name": null,
+      "room_type": "Room",
+      "department": "Electronics (label needs verification)",
+      "person": null,
+      "evidence": "CPWD tender names room F-206",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Purpose unknown"
+    },
+    {
+      "room_id": "ROOM-F-207",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": null,
+      "room_number": "F-207",
+      "room_name": null,
+      "room_type": "Room",
+      "department": "Electronics (label needs verification)",
+      "person": null,
+      "evidence": "CPWD tender names room F-207",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-F-208",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": null,
+      "room_number": "F-208",
+      "room_name": null,
+      "room_type": "Room",
+      "department": "Electronics (label needs verification)",
+      "person": null,
+      "evidence": "CPWD tender names room F-208",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-G1",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": "Ground (as stated)",
+      "room_number": "G1",
+      "room_name": null,
+      "room_type": "Classroom",
+      "department": "UNKNOWN",
+      "person": null,
+      "evidence": "CPWD tender names G1",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-G2",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": "Ground (as stated)",
+      "room_number": "G2",
+      "room_name": null,
+      "room_type": "Classroom",
+      "department": "UNKNOWN",
+      "person": null,
+      "evidence": "CPWD tender names G2",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-G3",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": "Ground (as stated)",
+      "room_number": "G3",
+      "room_name": null,
+      "room_type": "Classroom",
+      "department": "UNKNOWN",
+      "person": null,
+      "evidence": "CPWD tender names G3",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-G4",
+      "building_id": "MANIT-P02",
+      "building_as_sourced": "Institutional Building (unconfirmed)",
+      "floor": "Ground (as stated)",
+      "room_number": "G4",
+      "room_name": null,
+      "room_type": "Classroom",
+      "department": "UNKNOWN",
+      "person": null,
+      "evidence": "CPWD tender names G4",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "MODERATE",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Dropped from v0.2 HTML; restored"
+    },
+    {
+      "room_id": "ROOM-TB-201",
+      "building_id": "MANIT-B07",
+      "building_as_sourced": "New Teaching Block",
+      "floor": "1st Floor (as stated)",
+      "room_number": "TB-201",
+      "room_name": null,
+      "room_type": "Office",
+      "department": "IIIT Bhopal / teaching",
+      "person": null,
+      "evidence": "Public IIIT address",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Not re-found in my searches"
+    },
+    {
+      "room_id": "ROOM-TC-102",
+      "building_id": "MANIT-B07",
+      "building_as_sourced": "New Teaching Block",
+      "floor": null,
+      "room_number": "TC-102",
+      "room_name": "IIIT Bhopal office",
+      "room_type": "Office",
+      "department": "IIIT Bhopal",
+      "person": null,
+      "evidence": "Listed as IIIT Bhopal address: 'Room No TC 102, New Teaching Block'",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "v01_claimed_confidence": "LOW",
+      "source_ids": [
+        "S13",
+        "S18"
+      ],
+      "notes": "v0.1 said 'likely teaching space' - speculation removed"
+    },
+    {
+      "room_id": "ROOM-TC-105",
+      "building_id": "MANIT-B07",
+      "building_as_sourced": "New Teaching Block",
+      "floor": null,
+      "room_number": "TC-105",
+      "room_name": "IIIT Bhopal contact room",
+      "room_type": "Office",
+      "department": "IIIT Bhopal",
+      "person": null,
+      "evidence": "2020 IIIT job notice gives contact 'Room No TC-105, New Teaching Block'",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "v01_claimed_confidence": "LOW",
+      "source_ids": [
+        "S14",
+        "S18"
+      ],
+      "notes": "v0.1 said 'Research/Academic'; source seen says IIIT Bhopal contact"
+    },
+    {
+      "room_id": "ROOM-TC-208",
+      "building_id": "MANIT-B07",
+      "building_as_sourced": "New Teaching Block",
+      "floor": "1st Floor (as stated)",
+      "room_number": "TC-208",
+      "room_name": "Conference Room",
+      "room_type": "Conference Room",
+      "department": "IIIT Bhopal",
+      "person": null,
+      "evidence": "IIIT admission notice calls it Conference Room",
+      "verification_status": "UNVERIFIED",
+      "v01_claimed_confidence": "HIGH",
+      "source_ids": [
+        "S18"
+      ],
+      "notes": "Not re-found in my searches"
+    }
+  ],
+  "library_spaces": [
+    {
+      "space_id": "LRC-A-G-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Property Counter",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-02",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Group Study Area",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-03",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Independent Cubicles",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-04",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Multipurpose Hall",
+      "space_type": "Hall",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-05",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "e-Resource Access Area",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-06",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Security Cabin & Desk",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-07",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Ladies Restroom",
+      "space_type": "Toilet",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-G-08",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Ground",
+      "space_name": "Staff Restroom",
+      "space_type": "Toilet",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-F-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "First",
+      "space_name": "Independent Cubicles",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-F-02",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "First",
+      "space_name": "e-Resource Access Area",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-A-S-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Outer Reading Room",
+      "floor": "Second",
+      "space_name": "Independent Cubicles",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Librarian's Cabin",
+      "space_type": "Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-02",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Deputy Librarian's Cabin",
+      "space_type": "Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-03",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Assistant Librarian's Cabin",
+      "space_type": "Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-04",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Circulation Desk",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-05",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Security Desk",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-06",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Library Office",
+      "space_type": "Administrative Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-07",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Binding Section",
+      "space_type": "Administrative Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-08",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Pantry",
+      "space_type": "Pantry",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-09",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Drinking Water",
+      "space_type": "Drinking Water",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-10",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "Kibo Station",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-G-11",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Ground",
+      "space_name": "e-Catalogue",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-F-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "First",
+      "space_name": "Book Bank",
+      "space_type": "Stack Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-B-S-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building",
+      "floor": "Second",
+      "space_name": "Book Bank",
+      "space_type": "Stack Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Reference Hall",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-02",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Acquisition Section",
+      "space_type": "Administrative Office",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-03",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Reading Hall (2*2)",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-04",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "BIS Corner",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-05",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Newspaper/Magazine Reading Area",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-06",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Independent Cubicles",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-07",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "e-Resource Access Area",
+      "space_type": "Other",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-08",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Reference Section",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-09",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Help Desk",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-G-10",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Ground",
+      "space_name": "Stack Area",
+      "space_type": "Stack Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-F-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "First",
+      "space_name": "General Reading Hall (2*2)",
+      "space_type": "Reading Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-F-02",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "First",
+      "space_name": "Help Desk",
+      "space_type": "Service Desk",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-F-03",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "First",
+      "space_name": "Stack Area",
+      "space_type": "Stack Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    },
+    {
+      "space_id": "LRC-C-S-01",
+      "building_id": "MANIT-B06",
+      "part_as_sourced": "Main Building, Stack & Reading Area",
+      "floor": "Second",
+      "space_name": "Books Stack",
+      "space_type": "Stack Room",
+      "room_number": null,
+      "verification_status": "UNVERIFIED",
+      "source_ids": [
+        "S18"
+      ]
+    }
+  ],
+  "residential_units": [
+    {
+      "unit_id": "RES-II-08",
+      "unit_ref": "II/08",
+      "type": "Type II quarter (per number format)",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": "No floor or coordinates"
+    },
+    {
+      "unit_id": "RES-II-09",
+      "unit_ref": "II/09",
+      "type": "Type II quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-II-11",
+      "unit_ref": "II/11",
+      "type": "Type II quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-III-08",
+      "unit_ref": "III/08",
+      "type": "Type III quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-III-10",
+      "unit_ref": "III/10",
+      "type": "Type III quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-III-12",
+      "unit_ref": "III/12",
+      "type": "Type III quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-III-14",
+      "unit_ref": "III/14",
+      "type": "Type III quarter",
+      "location": "colony sector",
+      "source_ids": "S02",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (existence)",
+      "notes": null
+    },
+    {
+      "unit_id": "RES-VIII-xx",
+      "unit_ref": "3 units, numbers NOT FOUND",
+      "type": "Type VIII quarters",
+      "location": "NOT FOUND",
+      "source_ids": "S05",
+      "confidence": "LOW",
+      "verification_status": "PARTIALLY_VERIFIED",
+      "notes": "Renovation tender title only"
+    },
+    {
+      "unit_id": "RES-TOTAL",
+      "unit_ref": "368 staff quarters (2011-12)",
+      "type": "aggregate",
+      "location": "campus",
+      "source_ids": "S06",
+      "confidence": "MEDIUM",
+      "verification_status": "VERIFIED (historical)",
+      "notes": "Individual numbering not available"
+    }
+  ],
+  "facilities": [
+    {
+      "poi_id": "POI-01",
+      "name": "Radhakrishnan Auditorium",
+      "type": "Auditorium",
+      "building_id": "MANIT-B02",
+      "building_raw": "MANIT-B02",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "note": "capacity conflict (1000 vs ~800)"
+    },
+    {
+      "poi_id": "POI-02",
+      "name": "Dispensary",
+      "type": "Medical",
+      "building_id": "MANIT-B05",
+      "building_raw": "MANIT-B05",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S09",
+        "S12"
+      ],
+      "note": "Free for students/staff per S12"
+    },
+    {
+      "poi_id": "POI-03",
+      "name": "Sports complex (indoor games, badminton, TT, chess, meditation hall)",
+      "type": "Sports",
+      "building_id": "MANIT-B24",
+      "building_raw": "MANIT-B24",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "note": null
+    },
+    {
+      "poi_id": "POI-04",
+      "name": "Central Library / LRC",
+      "type": "Library",
+      "building_id": "MANIT-B06",
+      "building_raw": "MANIT-B06",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S12",
+        "S11"
+      ],
+      "note": null
+    },
+    {
+      "poi_id": "POI-05",
+      "name": "State Bank of India branch + ATM",
+      "type": "Bank/ATM",
+      "building_id": null,
+      "building_raw": "NOT FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "note": "Location on campus not found"
+    },
+    {
+      "poi_id": "POI-06",
+      "name": "Post office",
+      "type": "Post",
+      "building_id": null,
+      "building_raw": "NOT FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S09",
+        "S11"
+      ],
+      "note": "Location not found"
+    },
+    {
+      "poi_id": "POI-07",
+      "name": "Canteen / cafeteria",
+      "type": "Food",
+      "building_id": "MANIT-B02",
+      "building_raw": "MANIT-B02 (v0.1 says canteen is with auditorium)",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S09",
+        "S18"
+      ],
+      "note": "Others not located"
+    },
+    {
+      "poi_id": "POI-08",
+      "name": "Shopping complex",
+      "type": "Commercial",
+      "building_id": null,
+      "building_raw": "NOT FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11"
+      ],
+      "note": "Cooperative Store is B40 per v0.1 - may differ"
+    },
+    {
+      "poi_id": "POI-09",
+      "name": "Lotus Lake and MANIT Boat Club",
+      "type": "Recreation",
+      "building_id": null,
+      "building_raw": "NOT FOUND",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11"
+      ],
+      "note": "Secondary only"
+    },
+    {
+      "poi_id": "POI-10",
+      "name": "Temple",
+      "type": "Religious",
+      "building_id": "MANIT-B49",
+      "building_raw": "MANIT-B49",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S18"
+      ],
+      "note": null
+    },
+    {
+      "poi_id": "POI-11",
+      "name": "Government Primary School",
+      "type": "Education",
+      "building_id": "MANIT-B23",
+      "building_raw": "MANIT-B23",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11",
+        "S18"
+      ],
+      "note": null
+    },
+    {
+      "poi_id": "POI-12",
+      "name": "Guest house (faculty/VIP)",
+      "type": "Accommodation",
+      "building_id": "MANIT-B10",
+      "building_raw": "MANIT-B10",
+      "coordinates_status": "NOT_FOUND",
+      "source_ids": [
+        "S11",
+        "S18"
+      ],
+      "note": "May be two different buildings"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "CF01",
+      "topic": "Campus hostel count",
+      "values_by_source": "S06: 11 (8 boys, 3 girls) in 2011-12; S07 circular lists hostels 1-10; S10 'around twelve'; v0.1: 12 (H01-H12)",
+      "resolution_in_this_dataset": "Resolved by time: 12 is current per v0.1, 11 is 2011-12. Not independently confirmed for today"
+    },
+    {
+      "conflict_id": "CF02",
+      "topic": "Auditorium capacity",
+      "values_by_source": "S11 Wikipedia: 1000; S12 AglaSem: ~800",
+      "resolution_in_this_dataset": "UNRESOLVED - measure/seat count on site; store both"
+    },
+    {
+      "conflict_id": "CF03",
+      "topic": "Hostel 9 type",
+      "values_by_source": "v0.1 Buildings: boys hostel; v0.1 ranges: Type IV/VIII/bachelor quarters; v0.2: gender Unknown; S07: for NRI students",
+      "resolution_in_this_dataset": "UNRESOLVED - treat as hostel/quarters hybrid until verified"
+    },
+    {
+      "conflict_id": "CF04",
+      "topic": "Hostel 7 range counts vs published counts",
+      "values_by_source": "Block A 24=24; B 24=24; C computed 52 vs published 50; D double computed 138 vs 136; D single 42=42; E computed 84 vs published 94",
+      "resolution_in_this_dataset": "UNRESOLVED - see Hostel_Room_Ranges col G"
+    },
+    {
+      "conflict_id": "CF05",
+      "topic": "Hostel 12 range counts",
+      "values_by_source": "Computed A 75/B 72/C 76/D 72 (total 295) vs published 73/74/74/74 (total 295)",
+      "resolution_in_this_dataset": "Totals match, block split does not; UNRESOLVED"
+    },
+    {
+      "conflict_id": "CF06",
+      "topic": "H07 numbering overlap",
+      "values_by_source": "Block D singles 70001-70014 and block E 70001-70028 share numbers",
+      "resolution_in_this_dataset": "Key by hostel+block+room"
+    },
+    {
+      "conflict_id": "CF07",
+      "topic": "NTB floor count",
+      "values_by_source": "v0.2 'G+1 (Min)'; v0.1 only labels two rooms '1st Floor'; no source states count",
+      "resolution_in_this_dataset": "Stored as REQUIRES VERIFICATION"
+    },
+    {
+      "conflict_id": "CF08",
+      "topic": "Hostel 1/2 allocation confidence",
+      "values_by_source": "v0.2 gave HIGH citing PaGaLGuY/Tender; those are LOW/secondary",
+      "resolution_in_this_dataset": "Downgraded to LOW + HISTORICAL"
+    },
+    {
+      "conflict_id": "CF09",
+      "topic": "First-year hostels",
+      "values_by_source": "S07 (~2014): Hostels 1-3; S15 (2023): Hostel 10 Blocks C, D",
+      "resolution_in_this_dataset": "Allocation changes by year - not a spatial fact; store as historical only"
+    },
+    {
+      "conflict_id": "CF10",
+      "topic": "6 x 250-seat classroom complex",
+      "values_by_source": "v0.2: 'Planned'; tender title gives no status",
+      "resolution_in_this_dataset": "Status UNKNOWN; provisional ID MANIT-P03"
+    },
+    {
+      "conflict_id": "CF11",
+      "topic": "ID schemes",
+      "values_by_source": "v0.2 used BLD-NTB, BLD-LRC, BLD-NEW; v0.1 uses MANIT-B07 (NTB), MANIT-B06 (LRC)",
+      "resolution_in_this_dataset": "v0.1 IDs adopted; provisional IDs use MANIT-P##"
+    },
+    {
+      "conflict_id": "CF12",
+      "topic": "v0.2 omitted v0.1 data",
+      "values_by_source": "v0.2 HTML dropped rooms F-207, F-208, G1-G4, TC-102, TC-105, TC-208, the library plan, Hostel 12 and Hostel 9 ranges",
+      "resolution_in_this_dataset": "All restored in this dataset"
+    },
+    {
+      "conflict_id": "CF13",
+      "topic": "TC-105 description",
+      "values_by_source": "v0.1: 'Research/Academic' (paper address); S14: IIIT Bhopal contact room",
+      "resolution_in_this_dataset": "Recorded as IIIT Bhopal office, LOW"
+    },
+    {
+      "conflict_id": "CF14",
+      "topic": "Campus boundary source",
+      "values_by_source": "v0.2 table cites compendium as boundary_source",
+      "resolution_in_this_dataset": "S06 gives area only; boundary = NOT FOUND"
+    },
+    {
+      "conflict_id": "CF15",
+      "topic": "Guest house",
+      "values_by_source": "v0.1: 'VIP Guest House'; S11: 'Faculty Guest House'",
+      "resolution_in_this_dataset": "UNRESOLVED - may be two buildings"
+    },
+    {
+      "conflict_id": "CF16",
+      "topic": "Unit list",
+      "values_by_source": "v0.1 has no CoE for AI or Cable Technology; S10 names both",
+      "resolution_in_this_dataset": "Added as CTR-07/08, UNVERIFIED"
+    }
+  ],
+  "missing_data": [
+    {
+      "building / scope": "MANIT-B07 NTB",
+      "missing": "Floor count, floor names, all room numbers except 4, stairs, lifts, toilets, corridors, entrances",
+      "search_performed": "Generic + NTB queries; room-number queries",
+      "result": "Only IIIT contact rooms TC-102/TC-105 corroborated",
+      "best_next_source": "CPWD EE-I Bhopal drawings; field survey"
+    },
+    {
+      "building / scope": "MANIT-B06 LRC",
+      "missing": "Floor plan source document, stairs, lifts, entrances, room numbers",
+      "search_performed": "Not searched individually; v0.1 has a text-only space list",
+      "result": "Spaces listed, no geometry or access points",
+      "best_next_source": "Library office plan; field survey"
+    },
+    {
+      "building / scope": "MANIT-B01 Main Building",
+      "missing": "Everything (floors, offices, Director/Registrar/Dean rooms)",
+      "search_performed": "Not searched individually",
+      "result": "NOT FOUND",
+      "best_next_source": "Telephone Directory PDF (open manually); survey"
+    },
+    {
+      "building / scope": "Department blocks (B04) and all 14 departments",
+      "missing": "Building, floors, HOD office, dept office, faculty rooms, labs, classrooms",
+      "search_performed": "Faculty room-number query",
+      "result": "Only CH-201, CH-207, B-308, EE 322 (from v0.1)",
+      "best_next_source": "Each department's faculty page; survey"
+    },
+    {
+      "building / scope": "Labs (all)",
+      "missing": "Lab numbers/names",
+      "search_performed": "Not searched individually",
+      "result": "NOT FOUND",
+      "best_next_source": "Department lab pages; annual reports"
+    },
+    {
+      "building / scope": "Hostels 1-6, 8, 10, 11",
+      "missing": "Blocks, floors, room ranges, warden/common rooms, stairs",
+      "search_performed": "Hostel tender and numbering queries",
+      "result": "NOT FOUND (only S15 anecdote for H10)",
+      "best_next_source": "Chief Warden; Hostel 1/2 CPWD tender BoQ; hostel page"
+    },
+    {
+      "building / scope": "Hostels 7, 9, 12",
+      "missing": "Verification of v0.1 ranges; floors; stairs",
+      "search_performed": "Not verified",
+      "result": "Range counts disagree with published counts",
+      "best_next_source": "Official MANIT hostel page; Chief Warden"
+    },
+    {
+      "building / scope": "Auditorium, sports complex, dispensary, workshop, guest house",
+      "missing": "Rooms, floors, entrances",
+      "search_performed": "Facilities query",
+      "result": "Existence only",
+      "best_next_source": "Survey"
+    },
+    {
+      "building / scope": "All buildings",
+      "missing": "Latitude/longitude, footprint, OSM IDs",
+      "search_performed": "Not searched successfully",
+      "result": "NOT FOUND",
+      "best_next_source": "Overpass Turbo query by you; satellite digitising"
+    },
+    {
+      "building / scope": "Campus",
+      "missing": "Boundary, gates, roads, paths",
+      "search_performed": "Not searched successfully",
+      "result": "NOT FOUND",
+      "best_next_source": "OSM; survey"
+    },
+    {
+      "building / scope": "All buildings",
+      "missing": "Staircase, lift, entrance, toilet, corridor data",
+      "search_performed": "All queries",
+      "result": "NOT FOUND (except 2 LRC restrooms in v0.1)",
+      "best_next_source": "Field survey"
+    },
+    {
+      "building / scope": "v0.1 workbook",
+      "missing": "Source URLs for every row (Sources sheet is empty)",
+      "search_performed": "n/a",
+      "result": "Cannot verify provenance",
+      "best_next_source": "You: supply the URL/page for each row"
+    },
+    {
+      "building / scope": "Faculty",
+      "missing": "Names for rooms CH-207, B-308, EE 322",
+      "search_performed": "n/a",
+      "result": "NOT in v0.1",
+      "best_next_source": "Faculty profile pages"
+    }
+  ],
+  "floorplan_sources": [
+    {
+      "building": "MANIT-B06 LRC",
+      "floor": "Ground, First, Second",
+      "document": "Text-structure floor plan inside v0.1 (Library_Floorplan)",
+      "url": "NOT PROVIDED in v0.1",
+      "page": "NOT PROVIDED",
+      "usability": "Text only; no geometry; original needed"
+    },
+    {
+      "building": "MANIT-B26/B27 Hostels 1 and 2",
+      "floor": "corridors, rooms, toilets",
+      "document": "CPWD renovation tenders 50374766, 50372155",
+      "url": "https://www.tenderdetail.com/Indian-tender/cpwd-bhopal-tenders",
+      "page": "unknown",
+      "usability": "Unverified; drawings may be attached"
+    },
+    {
+      "building": "Quarters",
+      "floor": "unknown",
+      "document": "MANIT tender PDFs 2335 and 194",
+      "url": "see Sources S02, S03",
+      "page": "unknown",
+      "usability": "Probably BoQ/text only; not opened"
+    },
+    {
+      "building": "MANIT-B18 / MANIT-P01 Hostels 7 and 12",
+      "floor": "all",
+      "document": "Official hostel page (per v0.1; no URL)",
+      "url": "NOT PROVIDED",
+      "page": "n/a",
+      "usability": "Room ranges only, no layout"
+    },
+    {
+      "building": "All other buildings",
+      "floor": "-",
+      "document": "No floor plan found",
+      "url": "NOT FOUND",
+      "page": "-",
+      "usability": "None"
+    }
+  ],
+  "survey_priority": [
+    {
+      "priority": "P0",
+      "building_id": "MANIT-B07",
+      "building": "New Teaching Block (NTB)",
+      "rationale (my judgement, not data)": "Heavy daily classroom use by multiple institutes; large, complex; room series TB/TC; CRF inside",
+      "capture": "All floors, room numbers, stairs, lifts, toilets, entrances"
+    },
+    {
+      "priority": "P0",
+      "building_id": "MANIT-B06",
+      "building": "Learning Resource Centre",
+      "rationale (my judgement, not data)": "High traffic; 3 floors; multi-part; plan exists as text only",
+      "capture": "Stairs, lifts, entrances; match the 38 spaces to physical rooms"
+    },
+    {
+      "priority": "P0",
+      "building_id": "MANIT-B01",
+      "building": "Institute Main Building",
+      "rationale (my judgement, not data)": "Admin offices students need; nothing is known",
+      "capture": "Floors, offices, entrances"
+    },
+    {
+      "priority": "P0",
+      "building_id": "MANIT-B04 / MANIT-B08",
+      "building": "Department blocks (4) incl. CSE B-Block",
+      "rationale (my judgement, not data)": "Faculty/lab/classroom search is a core use case; only 4 rooms known",
+      "capture": "Per block: floors, labs, HOD/dept offices, faculty doors"
+    },
+    {
+      "priority": "P0",
+      "building_id": "MANIT-B26/B27/B35",
+      "building": "Hostels 1, 2 and 10 (fresher hostels in different years)",
+      "rationale (my judgement, not data)": "High traffic; allocation varies by year",
+      "capture": "Blocks, floors, room ranges, entrances"
+    },
+    {
+      "priority": "P1",
+      "building_id": "MANIT-B02",
+      "building": "Auditorium & canteen",
+      "rationale (my judgement, not data)": "Events; capacity conflict",
+      "capture": "Capacity, entrances, floors"
+    },
+    {
+      "priority": "P1",
+      "building_id": "MANIT-B18 / MANIT-P01",
+      "building": "Hostels 7 and 12 (girls)",
+      "rationale (my judgement, not data)": "Ranges exist but counts conflict",
+      "capture": "Verify ranges; entrances"
+    },
+    {
+      "priority": "P1",
+      "building_id": "MANIT-B28-B34",
+      "building": "Hostels 3-6, 8, 9, 11",
+      "rationale (my judgement, not data)": "No room data",
+      "capture": "Blocks, floors, ranges"
+    },
+    {
+      "priority": "P1",
+      "building_id": "MANIT-B24, B05, B50, B51",
+      "building": "Sports complex, dispensary, CCF, CRF",
+      "rationale (my judgement, not data)": "Student services",
+      "capture": "Rooms, entrances"
+    },
+    {
+      "priority": "P1",
+      "building_id": "MANIT-P02",
+      "building": "Institutional Building (rooms F-206..208, G1..G4)",
+      "rationale (my judgement, not data)": "Identity unknown - identify first",
+      "capture": "Which building it is"
+    },
+    {
+      "priority": "P2",
+      "building_id": "MANIT-B40..B49",
+      "building": "Co-op store, substation, estate office, NCC, flats, sheds, labs, temple",
+      "rationale (my judgement, not data)": "Low student traffic / simple",
+      "capture": "Entrances, coordinates"
+    },
+    {
+      "priority": "P2",
+      "building_id": "RES",
+      "building": "Residential quarters",
+      "rationale (my judgement, not data)": "Restricted; simple",
+      "capture": "Coordinates only"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "MANIT Telephone Directory 2021 (PDF)",
+      "organization": "MANIT",
+      "url": "https://www.manit.ac.in/sites/default/files/documents/Nov_17_2021Telephone%20Directory%202021.pdf",
+      "type": "Official PDF",
+      "date": "2021-11",
+      "reliability": "HIGH for what it states (extensions); NOT opened by me (robots-blocked); seen via search snippet only",
+      "used_for": "Lists 4-digit phone extensions per faculty, NOT room numbers"
+    },
+    {
+      "source_id": "S02",
+      "title": "Tender MANIT/BS/2018/2335 - renovation of quarters II/08,09,11; III/08,10,12,14",
+      "organization": "MANIT",
+      "url": "https://www.manit.ac.in/sites/default/files/documents/Revised_TenderDocuments2335.pdf",
+      "type": "Official tender",
+      "date": "2018-04-09",
+      "reliability": "MEDIUM",
+      "used_for": "Quarter identifiers (seen via search snippet)"
+    },
+    {
+      "source_id": "S03",
+      "title": "Tender CM/2024/NIT/194 - painting of newly allotted residential quarters",
+      "organization": "MANIT",
+      "url": "https://www.manit.ac.in/sites/default/files/documents/Tenderdocdp194.pdf",
+      "type": "Official tender",
+      "date": "2024-01-31",
+      "reliability": "MEDIUM",
+      "used_for": "Residential quarters existence"
+    },
+    {
+      "source_id": "S04",
+      "title": "CPWD Bhopal tender listing (tenderdetail.com)",
+      "organization": "tenderdetail.com (aggregator)",
+      "url": "https://www.tenderdetail.com/Indian-tender/cpwd-bhopal-tenders",
+      "type": "Tender aggregator",
+      "date": "2025",
+      "reliability": "LOW (title text of CPWD tenders only)",
+      "used_for": "Hostel 1&2 renovation tender IDs 50374766, 50372155"
+    },
+    {
+      "source_id": "S05",
+      "title": "CPWD Bhopal tenders in Madhya Pradesh (tenderdetail.com)",
+      "organization": "tenderdetail.com (aggregator)",
+      "url": "https://www.tenderdetail.com/State-tenders/madhya%20pradesh-tenders/cpwd%20bhopal-tenders",
+      "type": "Tender aggregator",
+      "date": "2025",
+      "reliability": "LOW (title text only)",
+      "used_for": "Type VIII quarters (3 nos) renovation; 6 x 250-capacity classroom complex tender 37765057"
+    },
+    {
+      "source_id": "S06",
+      "title": "University Report (DCF-I) 2011-12, MANIT - Govt of India compendium",
+      "organization": "Ministry of Education",
+      "url": "https://education.gov.in/sites/upload_files/mhrd/files/ebook/universirt-compendium/mp/Maulana-Azad-National-Institute-of-Technology-Bhopal.pdf",
+      "type": "Government document",
+      "date": "2011-12 (generated 2014-05-08)",
+      "reliability": "MEDIUM; HISTORICAL",
+      "used_for": "Area 650 acres; hostels 8 boys/3 girls; intake; 368 staff quarters"
+    },
+    {
+      "source_id": "S07",
+      "title": "Hostel shortage issue solved at MANIT",
+      "organization": "PaGaLGuY",
+      "url": "https://www.pagalguy.com/articles/hostel-shortage-issue-solved-at-manit-4329?amp=1",
+      "type": "Student news",
+      "date": "c.2014",
+      "reliability": "LOW; HISTORICAL",
+      "used_for": "Hostel year-wise allocation circular; Hostel 8 blocks A (2013) and B (2014)"
+    },
+    {
+      "source_id": "S08",
+      "title": "IIIT Bhopal campus facilities",
+      "organization": "PaGaLGuY",
+      "url": "https://www.pagalguy.com/colleges/indian-institute-of-information-technology-iiit-bhopal/campus-facilities",
+      "type": "College listing",
+      "date": "n/a",
+      "reliability": "LOW",
+      "used_for": "IIIT classes held at New Teaching Block"
+    },
+    {
+      "source_id": "S09",
+      "title": "What facilities are available on the IIIT Bhopal campus?",
+      "organization": "Careers360 Q&A",
+      "url": "https://www.careers360.com/question-what-facilities-are-available-on-the-iiit-bhopal-campus",
+      "type": "Q&A",
+      "date": "2022-12-22",
+      "reliability": "LOW",
+      "used_for": "NTB shared with IIIT; SBI, dispensary, canteen, post office"
+    },
+    {
+      "source_id": "S10",
+      "title": "What are facilities available in MANIT Bhopal?",
+      "organization": "Careers360 Q&A",
+      "url": "https://www.careers360.com/question-what-are-facilities-available-in-manit-bhopal",
+      "type": "Q&A",
+      "date": "n/a",
+      "reliability": "LOW",
+      "used_for": "CoEs (AI, Smart Manufacturing, Water, Cable Technology); CCF, CRF, Data Center; ~12 hostels"
+    },
+    {
+      "source_id": "S11",
+      "title": "Maulana Azad National Institute of Technology",
+      "organization": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Maulana_Azad_National_Institute_of_Technology",
+      "type": "Encyclopedia",
+      "date": "accessed 2026-10",
+      "reliability": "LOW",
+      "used_for": "Auditorium 1000; sports complex; Lotus Lake & Boat Club; guest house; school; bank/ATM; post office"
+    },
+    {
+      "source_id": "S12",
+      "title": "MANIT Bhopal: Facilities",
+      "organization": "AglaSem",
+      "url": "https://institutes.aglasem.com/manit-bhopal-facilities/",
+      "type": "Education site",
+      "date": "2019-12-25",
+      "reliability": "LOW",
+      "used_for": "Auditorium ~800; dispensary; library; sports complex"
+    },
+    {
+      "source_id": "S13",
+      "title": "IIIT Bhopal (getmyuni)",
+      "organization": "getmyuni",
+      "url": "https://getmyuni.com/college/indian-institute-of-information-technology-iiit-bhopal",
+      "type": "College listing",
+      "date": "accessed 2026-10",
+      "reliability": "LOW",
+      "used_for": "IIIT address: Room No TC 102, New Teaching Block"
+    },
+    {
+      "source_id": "S14",
+      "title": "Temporary Faculty Position in IIIT Bhopal",
+      "organization": "researchersjob.com",
+      "url": "https://researchersjob.com/temporary-faculty-position/",
+      "type": "Job notice repost",
+      "date": "2020-10",
+      "reliability": "LOW",
+      "used_for": "IIIT contact: Room No TC-105, New Teaching Block"
+    },
+    {
+      "source_id": "S15",
+      "title": "How are the boys hostels alloted for freshers at MANIT Bhopal?",
+      "organization": "Collegedunia Q&A (user-written)",
+      "url": "https://s3.collegedunia.com/qna/question/30929-how-are-the-boys-hostels-alloted-for-freshers-at-manit-bhopal",
+      "type": "Q&A",
+      "date": "2023-11-11",
+      "reliability": "LOW (anecdotal)",
+      "used_for": "Hostel 10 fresher blocks C and D; 4 floors; 32 rooms/floor"
+    },
+    {
+      "source_id": "S16",
+      "title": "IIIT Bhopal Admission Experience",
+      "organization": "GeeksforGeeks (user-written)",
+      "url": "https://www.geeksforgeeks.org/?p=1050962",
+      "type": "Blog",
+      "date": "2023-08-22",
+      "reliability": "LOW (anecdotal)",
+      "used_for": "IIIT confined to part of NTB"
+    },
+    {
+      "source_id": "S17",
+      "title": "MANIT Bhopal Temporary/Faculty recruitment notice (reposted)",
+      "organization": "constructionplacements.com",
+      "url": "https://www.constructionplacements.com/manit-recruitment/",
+      "type": "Job notice repost",
+      "date": "2023-08",
+      "reliability": "LOW",
+      "used_for": "Postal address: Link Road No. 3, Near Kali Mata Mandir, Bhopal 462003"
+    },
+    {
+      "source_id": "S18",
+      "title": "MANIT_Campus_Map_Master_Data_v0_1.xlsx",
+      "organization": "User-supplied",
+      "url": "(none - Sources sheet in file is EMPTY)",
+      "type": "User workbook",
+      "date": "unknown",
+      "reliability": "UNKNOWN provenance; claims 'MANIT official', 'campus base plan', faculty profiles, CPWD tender",
+      "used_for": "Buildings, departments, 15 rooms, library spaces, hostels, hostel ranges. NOT independently verified, except where noted"
+    },
+    {
+      "source_id": "S19",
+      "title": "MANIT Bhopal GIS Dataset v0.2 (gemini-code HTML)",
+      "organization": "User-supplied",
+      "url": "(local file)",
+      "type": "Derived merge",
+      "date": "unknown",
+      "reliability": "Derived; not a primary source",
+      "used_for": "Cross-checked; contradictions listed in Conflicts"
+    },
+    {
+      "source_id": "S20",
+      "title": "Second-Pass Search Report (this conversation)",
+      "organization": "Claude",
+      "url": "(MANIT_Second_Pass_Report.docx)",
+      "type": "Research report",
+      "date": "2026-10",
+      "reliability": "Derived from S01-S06",
+      "used_for": "Tender IDs, leads, limits"
+    }
+  ]
+}

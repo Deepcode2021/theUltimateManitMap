@@ -1,0 +1,7 @@
+﻿floor_id,building_id,floor_name,floor_number,verification_status,source_ids,notes
+FLR-B06-G,MANIT-B06,Ground,NOT FOUND,UNVERIFIED,S18,Ground-floor spaces in Library_Floorplan
+FLR-B06-1,MANIT-B06,First,NOT FOUND,UNVERIFIED,S18,
+FLR-B06-2,MANIT-B06,Second,NOT FOUND,UNVERIFIED,S18,
+FLR-B08-2,MANIT-B08,"2nd Floor, B-Block (as stated)",NOT FOUND,UNVERIFIED,S18,Inferred from room B-308 claim only; other floors unknown
+FLR-B07-1,MANIT-B07,1st Floor (as stated),NOT FOUND,UNVERIFIED,S18,Claimed for TB-201 and TC-208; other floors unknown
+FLR-P02-G,MANIT-P02,Ground (as stated),NOT FOUND,UNVERIFIED,S18,Claimed for G1-G4 only

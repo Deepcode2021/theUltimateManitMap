@@ -1,0 +1,39 @@
+﻿space_id,building_id,part_as_sourced,floor,space_name,space_type (mapped by me),room_number,verification_status,source_ids
+LRC-A-G-01,MANIT-B06,Outer Reading Room,Ground,Property Counter,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-02,MANIT-B06,Outer Reading Room,Ground,Group Study Area,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-03,MANIT-B06,Outer Reading Room,Ground,Independent Cubicles,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-04,MANIT-B06,Outer Reading Room,Ground,Multipurpose Hall,Hall,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-05,MANIT-B06,Outer Reading Room,Ground,e-Resource Access Area,Other,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-06,MANIT-B06,Outer Reading Room,Ground,Security Cabin & Desk,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-07,MANIT-B06,Outer Reading Room,Ground,Ladies Restroom,Toilet,NOT FOUND,UNVERIFIED,S18
+LRC-A-G-08,MANIT-B06,Outer Reading Room,Ground,Staff Restroom,Toilet,NOT FOUND,UNVERIFIED,S18
+LRC-A-F-01,MANIT-B06,Outer Reading Room,First,Independent Cubicles,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-A-F-02,MANIT-B06,Outer Reading Room,First,e-Resource Access Area,Other,NOT FOUND,UNVERIFIED,S18
+LRC-A-S-01,MANIT-B06,Outer Reading Room,Second,Independent Cubicles,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-01,MANIT-B06,Main Building,Ground,Librarian's Cabin,Office,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-02,MANIT-B06,Main Building,Ground,Deputy Librarian's Cabin,Office,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-03,MANIT-B06,Main Building,Ground,Assistant Librarian's Cabin,Office,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-04,MANIT-B06,Main Building,Ground,Circulation Desk,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-05,MANIT-B06,Main Building,Ground,Security Desk,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-06,MANIT-B06,Main Building,Ground,Library Office,Administrative Office,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-07,MANIT-B06,Main Building,Ground,Binding Section,Administrative Office,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-08,MANIT-B06,Main Building,Ground,Pantry,Pantry,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-09,MANIT-B06,Main Building,Ground,Drinking Water,Drinking Water,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-10,MANIT-B06,Main Building,Ground,Kibo Station,Other,NOT FOUND,UNVERIFIED,S18
+LRC-B-G-11,MANIT-B06,Main Building,Ground,e-Catalogue,Other,NOT FOUND,UNVERIFIED,S18
+LRC-B-F-01,MANIT-B06,Main Building,First,Book Bank,Stack Room,NOT FOUND,UNVERIFIED,S18
+LRC-B-S-01,MANIT-B06,Main Building,Second,Book Bank,Stack Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-01,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Reference Hall,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-02,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Acquisition Section,Administrative Office,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-03,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Reading Hall (2*2),Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-04,MANIT-B06,"Main Building, Stack & Reading Area",Ground,BIS Corner,Other,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-05,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Newspaper/Magazine Reading Area,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-06,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Independent Cubicles,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-07,MANIT-B06,"Main Building, Stack & Reading Area",Ground,e-Resource Access Area,Other,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-08,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Reference Section,Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-09,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Help Desk,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-C-G-10,MANIT-B06,"Main Building, Stack & Reading Area",Ground,Stack Area,Stack Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-F-01,MANIT-B06,"Main Building, Stack & Reading Area",First,General Reading Hall (2*2),Reading Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-F-02,MANIT-B06,"Main Building, Stack & Reading Area",First,Help Desk,Service Desk,NOT FOUND,UNVERIFIED,S18
+LRC-C-F-03,MANIT-B06,"Main Building, Stack & Reading Area",First,Stack Area,Stack Room,NOT FOUND,UNVERIFIED,S18
+LRC-C-S-01,MANIT-B06,"Main Building, Stack & Reading Area",Second,Books Stack,Stack Room,NOT FOUND,UNVERIFIED,S18

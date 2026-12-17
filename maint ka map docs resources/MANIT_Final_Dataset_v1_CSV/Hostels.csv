@@ -1,0 +1,13 @@
+﻿hostel_id,hostel_number,official_name,gender,building_id,room_data_status,allocation_historical,verification_status,source_ids,notes
+H01,1,Homi Jehangir Bhabha Bhawan,Boys,MANIT-B26,Room structure not found publicly in this pass,First year [HISTORICAL ~2014; S07; LOW],PARTIALLY_VERIFIED,S18;S07;S04,
+H02,2,Vikram Sarabhai Bhawan,Boys,MANIT-B27,Room structure not found publicly in this pass,First year [HISTORICAL ~2014; S07; LOW],PARTIALLY_VERIFIED,S18;S07;S04,
+H03,3,NOT FOUND,Boys,MANIT-B28,Room structure not found publicly in this pass,First year [HISTORICAL ~2014; S07; LOW],UNVERIFIED,S18;S07,"Rooms originally single-occupancy (S07, historical)"
+H04,4,NOT FOUND,Boys,MANIT-B29,Room structure not found publicly in this pass,Second year [HISTORICAL ~2014; S07; LOW],UNVERIFIED,S18;S07,"Rooms originally single-occupancy (S07, historical)"
+H05,5,Mokshagundam Visvesvarayya Bhawan,Boys,MANIT-B30,Room structure not found publicly in this pass,Second year [HISTORICAL ~2014; S07; LOW],UNVERIFIED,S18;S07,"Rooms originally single-occupancy (S07, historical)"
+H06,6,Jagadish Chandra Bose Bhawan,Boys,MANIT-B31,Room structure not found publicly in this pass,Second year [HISTORICAL ~2014; S07; LOW],UNVERIFIED,S18;S07,"Rooms originally single-occupancy (S07, historical)"
+H07,7,Kalpana Chawla Bhawan,Girls,MANIT-B18,Blocks A-E; official room ranges available,"Girls, all years [HISTORICAL ~2014; S07; LOW]",UNVERIFIED,S18;S07,Room ranges from v0.1 (source not documented). Verify against hostel page
+H08,8,Ramanujan Bhavan,Boys,MANIT-B32,Room structure not found publicly in this pass,"Third year (Blocks A, B) [HISTORICAL ~2014; S07; LOW]",PARTIALLY_VERIFIED,S18;S07,"Block A completed 2013, Block B 2014 (S07, LOW)"
+H09,9,Raja Ramanna Bhawan,CONFLICTING (Boys per v0.1 list; Unknown per v0.2),MANIT-B34,Blocks A-E + Office/Store; room count/quarters structure published,NRI students [HISTORICAL ~2014; S07; LOW],UNVERIFIED,S18;S07,"v0.1 Hostels lists Boys, v0.1 ranges show quarters-type blocks, v0.2 says gender Unknown, circular says NRI students - CONFLICT"
+H10,10,NOT FOUND,Boys,MANIT-B35,Room structure not found publicly in this pass,Blocks A-C fourth year; Block D M.Tech/MBA/MCA [HISTORICAL ~2014; S07; LOW],PARTIALLY_VERIFIED,S18;S07;S15,"S15 (2023, anecdotal): freshers get Blocks C and D; 4 floors/block; 32 rooms/floor; 2-seater. Contradicts 2014 circular - allocation changes by year"
+H11,11,NOT FOUND,Boys,MANIT-B33,Room structure not found publicly in this pass,NOT FOUND,UNVERIFIED,S18,
+H12,12,Bhagini Nivedita Bhavan,Girls,MANIT-P01,Blocks A-E; official room ranges available,NOT FOUND,UNVERIFIED,S18,Room ranges from v0.1 (source not documented). Verify against hostel page

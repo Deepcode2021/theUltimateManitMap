@@ -1,0 +1,68 @@
+{
+  "source_file": "maint ka map docs resources/map.osm",
+  "osm_bounds": {
+    "minlat": "23.2054400",
+    "minlon": "77.3953300",
+    "maxlat": "23.2214300",
+    "maxlon": "77.4204400"
+  },
+  "campus_boundary": {
+    "osm_id": "way/360267597",
+    "osm_type": "way",
+    "osm_numeric_id": "360267597",
+    "name": "Maulana Azad National Insititute of Technology",
+    "short_name": "MANIT",
+    "source_note": "OSM community-mapped university perimeter (way/360267597); official govt boundary pending",
+    "bbox": [
+      77.3974325,
+      23.206046,
+      77.4183623,
+      23.2208254
+    ],
+    "centroid": [
+      77.4083382,
+      23.2142858
+    ],
+    "tags": {
+      "amenity": "university",
+      "barrier": "wall",
+      "fax": "+91 755 2670562",
+      "name": "Maulana Azad National Insititute of Technology",
+      "name:en": "Maulana Azad National Insititute of Technology",
+      "name:etymology:wikidata": "Q196617",
+      "name:hi": "मौलाना आज़ाद राष्ट्रीय प्रोद्योगिकी संस्थान भोपाल",
+      "phone": "+91 755 4051000",
+      "short_name": "MANIT",
+      "website": "http://www.manit.ac.in/",
+      "wikidata": "Q6792425",
+      "wikipedia": "en:Maulana Azad National Institute of Technology"
+    }
+  },
+  "counts": {
+    "osm_nodes_total": 21771,
+    "osm_ways_total": 4003,
+    "osm_relations_total": 27,
+    "buildings_total": 3301,
+    "buildings_from_multipolygon_relations": 21,
+    "buildings_from_ways": 3280,
+    "buildings_inside_campus": 168,
+    "buildings_inside_campus_named": 25,
+    "buildings_outside_campus": 3133,
+    "roads_total": 550,
+    "roads_inside_campus": 96,
+    "walking_paths_total": 18,
+    "walking_paths_inside_campus": 16,
+    "pois_total": 38,
+    "pois_inside_campus": 18,
+    "context_polygons_total": 33
+  },
+  "poi_categories_inside_campus": {
+    "bank_atm": 2,
+    "food_dining": 5,
+    "gate": 7,
+    "greenspace": 1,
+    "other": 1,
+    "post_office": 1,
+    "sports_recreation": 1
+  }
+}

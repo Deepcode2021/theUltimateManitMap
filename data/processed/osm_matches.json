@@ -1,0 +1,472 @@
+[
+  {
+    "building_id": "MANIT-B01",
+    "building_name": "Institute Main Building",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/7256249"
+    ],
+    "osm_names": [
+      "Manit Main Building"
+    ],
+    "reason": "Direct OSM name match: relation/7256249 ('Manit Main Building', multipolygon with 5 courtyards)."
+  },
+  {
+    "building_id": "MANIT-B02",
+    "building_name": "Radhakrishnan Auditorium & Canteen",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/1221493494"
+    ],
+    "osm_names": [
+      "canteen"
+    ],
+    "reason": "way/1221493494 is tagged 'canteen' only; Radhakrishnan Auditorium footprint is not separately tagged in OSM."
+  },
+  {
+    "building_id": "MANIT-B03",
+    "building_name": "Energy Centre",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B04",
+    "building_name": "Department Blocks (4 blocks)",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/1212521337",
+      "relation/5355976"
+    ],
+    "osm_names": [
+      "Departments Manit",
+      "Bio Informatics Depertment"
+    ],
+    "reason": "Legacy v1.0 aggregate entry ('Department Blocks (4 blocks)'). Individual blocks are split into MANIT-B04-MECH, MANIT-B04-CHEM, MANIT-B04-ELEC, and MANIT-B04-CIVIL; way/1212521337 ('Departments Manit', overlapping Mechanical Block) and relation/5355976 ('Bio Informatics Depertment') remain under review."
+  },
+  {
+    "building_id": "MANIT-B05",
+    "building_name": "MANIT Dispensary",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B06",
+    "building_name": "Learning Resource Centre (LRC)",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/1359981467"
+    ],
+    "osm_names": [
+      "learning resource center"
+    ],
+    "reason": "Direct OSM name match: way/1359981467 ('learning resource center', 3 levels)."
+  },
+  {
+    "building_id": "MANIT-B07",
+    "building_name": "New Teaching Block (NTB)",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B08",
+    "building_name": "CSE Department",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/1359981437",
+      "way/1359981466"
+    ],
+    "osm_names": [
+      "cse department",
+      "cse department"
+    ],
+    "reason": "Two separate OSM ways are labeled 'cse department'; confirm which corresponds to B-Block vs adjacent wing."
+  },
+  {
+    "building_id": "MANIT-B09",
+    "building_name": "ROLTA Incubation Centre",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B10",
+    "building_name": "VIP Guest House",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/359826164"
+    ],
+    "osm_names": [
+      "Faculty Guest House"
+    ],
+    "reason": "Conflict CF15: dataset names 'VIP Guest House' while OSM way/359826164 is 'Faculty Guest House' (may be separate buildings)."
+  },
+  {
+    "building_id": "MANIT-B11",
+    "building_name": "Director Bungalow",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B12",
+    "building_name": "Chairman House",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B15",
+    "building_name": "Officers' Club",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/361405170"
+    ],
+    "osm_names": [
+      "Officers Club MANIT"
+    ],
+    "reason": "Direct OSM name match: way/361405170 ('Officers Club MANIT', 1 level)."
+  },
+  {
+    "building_id": "MANIT-B17",
+    "building_name": "Children Park",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B18",
+    "building_name": "Kalpana Chawla Girls Hostel (Hostel 7)",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/5380290"
+    ],
+    "osm_names": [
+      "Hostel no. 7"
+    ],
+    "reason": "Direct OSM name match: relation/5380290 (outer way/361405191 'Hostel no. 7')."
+  },
+  {
+    "building_id": "MANIT-B23",
+    "building_name": "Government Primary School",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B24",
+    "building_name": "Sports Complex",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/359826163"
+    ],
+    "osm_names": [
+      "MANIT Sports Complex"
+    ],
+    "reason": "Direct OSM name match: way/359826163 ('MANIT Sports Complex')."
+  },
+  {
+    "building_id": "MANIT-B25",
+    "building_name": "MPSTEP Building",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B26",
+    "building_name": "Hostel 1 - Homi Jehangir Bhabha Bhawan",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/359826165"
+    ],
+    "osm_names": [
+      "Hostel no. 1"
+    ],
+    "reason": "Direct OSM name match: way/359826165 ('Hostel no. 1')."
+  },
+  {
+    "building_id": "MANIT-B27",
+    "building_name": "Hostel 2 - Vikram Sarabhai Bhawan",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/359826167"
+    ],
+    "osm_names": [
+      "Hostel no. 2"
+    ],
+    "reason": "Direct OSM name match: way/359826167 ('Hostel no. 2')."
+  },
+  {
+    "building_id": "MANIT-B28",
+    "building_name": "Hostel 3",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/359826166"
+    ],
+    "osm_names": [
+      "Hostel no. 3"
+    ],
+    "reason": "Direct OSM name match: way/359826166 ('Hostel no. 3')."
+  },
+  {
+    "building_id": "MANIT-B29",
+    "building_name": "Hostel 4",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/359826168"
+    ],
+    "osm_names": [
+      "Hostel no. 4"
+    ],
+    "reason": "Direct OSM name match: way/359826168 ('Hostel no. 4')."
+  },
+  {
+    "building_id": "MANIT-B30",
+    "building_name": "Hostel 5 - Mokshagundam Visvesvarayya Bhawan",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/361405116"
+    ],
+    "osm_names": [
+      "Hostel no. 5"
+    ],
+    "reason": "Direct OSM name match: way/361405116 ('Hostel no. 5')."
+  },
+  {
+    "building_id": "MANIT-B31",
+    "building_name": "Hostel 6 - Jagadish Chandra Bose Bhawan",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "way/361405102"
+    ],
+    "osm_names": [
+      "Hostel no. 6"
+    ],
+    "reason": "Direct OSM name match: way/361405102 ('Hostel no. 6')."
+  },
+  {
+    "building_id": "MANIT-B32",
+    "building_name": "Hostel 8 - Ramanujan Bhavan",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/5380291"
+    ],
+    "osm_names": [
+      "Hostel no. 8"
+    ],
+    "reason": "Direct OSM name match: relation/5380291 (outer way/361405129 'Hostel no. 8')."
+  },
+  {
+    "building_id": "MANIT-B33",
+    "building_name": "Hostel 11",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B34",
+    "building_name": "Hostel 9 - Raja Ramanna Bhawan",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/361405354",
+      "way/361405377"
+    ],
+    "osm_names": [
+      "NRI Hostel",
+      "NRI Hostel"
+    ],
+    "reason": "Conflict CF03: Two OSM structures are labeled 'NRI Hostel'; verify Hostel 9 (Raja Ramanna Bhawan) vs Old NRI Quarters (MANIT-B45)."
+  },
+  {
+    "building_id": "MANIT-B35",
+    "building_name": "Hostel 10",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B40",
+    "building_name": "Cooperative Store",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B41",
+    "building_name": "Electric Substation",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B42",
+    "building_name": "Estate Office",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B43",
+    "building_name": "NCC and 2 Barracks",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B44",
+    "building_name": "Bachelor Flats",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B45",
+    "building_name": "Old NRI Quarters",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B46",
+    "building_name": "Vehicle Shed",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B47",
+    "building_name": "Hydraulic Machine Research & Testing Lab",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B48",
+    "building_name": "Workshop",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B49",
+    "building_name": "MANIT Temple",
+    "match_status": "review_needed",
+    "osm_ids": [
+      "way/1221491895"
+    ],
+    "osm_names": [
+      null
+    ],
+    "reason": "way/1221491895 is tagged amenity=place_of_worship (religion=hindu) inside campus without a name tag."
+  },
+  {
+    "building_id": "MANIT-B50",
+    "building_name": "Central Computing Facility (CCF)",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B51",
+    "building_name": "Central Research Facility (CRF)",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-P01",
+    "building_name": "Hostel 12 - Bhagini Nivedita Bhavan",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-P02",
+    "building_name": "Institutional Building (identity unconfirmed)",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-P03",
+    "building_name": "New Classroom Complex (6 blocks x 250 seats) - status unknown",
+    "match_status": "unmatched",
+    "osm_ids": [],
+    "osm_names": [],
+    "reason": "No matching named building polygon identified in current map.osm extract."
+  },
+  {
+    "building_id": "MANIT-B04-CIVIL",
+    "building_name": "Civil Engineering Department Block",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/7256248"
+    ],
+    "osm_names": [
+      "Civil Department"
+    ],
+    "reason": "Direct OSM name match: relation/7256248 ('Civil Department', 3 levels in OSM tags)."
+  },
+  {
+    "building_id": "MANIT-B04-MECH",
+    "building_name": "Mechanical Engineering Department Block",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/7232771"
+    ],
+    "osm_names": [
+      "Mechanical Department"
+    ],
+    "reason": "Direct OSM name match: relation/7232771 ('Mechanical Department', 3 levels in OSM tags)."
+  },
+  {
+    "building_id": "MANIT-B04-CHEM",
+    "building_name": "Metallurgical & Chemical Engineering Department Block",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/7256246"
+    ],
+    "osm_names": [
+      "Metallurgical and Chemical Department"
+    ],
+    "reason": "Direct OSM name match: relation/7256246 ('Metallurgical and Chemical Department', 3 levels in OSM tags)."
+  },
+  {
+    "building_id": "MANIT-B04-ELEC",
+    "building_name": "Electrical Engineering Department Block",
+    "match_status": "matched_osm_candidate",
+    "osm_ids": [
+      "relation/7256247"
+    ],
+    "osm_names": [
+      "Electrical Department"
+    ],
+    "reason": "Direct OSM name match: relation/7256247 ('Electrical Department', 3 levels in OSM tags)."
+  }
+]

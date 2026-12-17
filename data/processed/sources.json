@@ -1,0 +1,202 @@
+[
+  {
+    "source_id": "S01",
+    "title": "MANIT Telephone Directory 2021 (PDF)",
+    "organization": "MANIT",
+    "url": "https://www.manit.ac.in/sites/default/files/documents/Nov_17_2021Telephone%20Directory%202021.pdf",
+    "type": "Official PDF",
+    "date": "2021-11",
+    "reliability": "HIGH for what it states (extensions); NOT opened by me (robots-blocked); seen via search snippet only",
+    "used_for": "Lists 4-digit phone extensions per faculty, NOT room numbers"
+  },
+  {
+    "source_id": "S02",
+    "title": "Tender MANIT/BS/2018/2335 - renovation of quarters II/08,09,11; III/08,10,12,14",
+    "organization": "MANIT",
+    "url": "https://www.manit.ac.in/sites/default/files/documents/Revised_TenderDocuments2335.pdf",
+    "type": "Official tender",
+    "date": "2018-04-09",
+    "reliability": "MEDIUM",
+    "used_for": "Quarter identifiers (seen via search snippet)"
+  },
+  {
+    "source_id": "S03",
+    "title": "Tender CM/2024/NIT/194 - painting of newly allotted residential quarters",
+    "organization": "MANIT",
+    "url": "https://www.manit.ac.in/sites/default/files/documents/Tenderdocdp194.pdf",
+    "type": "Official tender",
+    "date": "2024-01-31",
+    "reliability": "MEDIUM",
+    "used_for": "Residential quarters existence"
+  },
+  {
+    "source_id": "S04",
+    "title": "CPWD Bhopal tender listing (tenderdetail.com)",
+    "organization": "tenderdetail.com (aggregator)",
+    "url": "https://www.tenderdetail.com/Indian-tender/cpwd-bhopal-tenders",
+    "type": "Tender aggregator",
+    "date": "2025",
+    "reliability": "LOW (title text of CPWD tenders only)",
+    "used_for": "Hostel 1&2 renovation tender IDs 50374766, 50372155"
+  },
+  {
+    "source_id": "S05",
+    "title": "CPWD Bhopal tenders in Madhya Pradesh (tenderdetail.com)",
+    "organization": "tenderdetail.com (aggregator)",
+    "url": "https://www.tenderdetail.com/State-tenders/madhya%20pradesh-tenders/cpwd%20bhopal-tenders",
+    "type": "Tender aggregator",
+    "date": "2025",
+    "reliability": "LOW (title text only)",
+    "used_for": "Type VIII quarters (3 nos) renovation; 6 x 250-capacity classroom complex tender 37765057"
+  },
+  {
+    "source_id": "S06",
+    "title": "University Report (DCF-I) 2011-12, MANIT - Govt of India compendium",
+    "organization": "Ministry of Education",
+    "url": "https://education.gov.in/sites/upload_files/mhrd/files/ebook/universirt-compendium/mp/Maulana-Azad-National-Institute-of-Technology-Bhopal.pdf",
+    "type": "Government document",
+    "date": "2011-12 (generated 2014-05-08)",
+    "reliability": "MEDIUM; HISTORICAL",
+    "used_for": "Area 650 acres; hostels 8 boys/3 girls; intake; 368 staff quarters"
+  },
+  {
+    "source_id": "S07",
+    "title": "Hostel shortage issue solved at MANIT",
+    "organization": "PaGaLGuY",
+    "url": "https://www.pagalguy.com/articles/hostel-shortage-issue-solved-at-manit-4329?amp=1",
+    "type": "Student news",
+    "date": "c.2014",
+    "reliability": "LOW; HISTORICAL",
+    "used_for": "Hostel year-wise allocation circular; Hostel 8 blocks A (2013) and B (2014)"
+  },
+  {
+    "source_id": "S08",
+    "title": "IIIT Bhopal campus facilities",
+    "organization": "PaGaLGuY",
+    "url": "https://www.pagalguy.com/colleges/indian-institute-of-information-technology-iiit-bhopal/campus-facilities",
+    "type": "College listing",
+    "date": "n/a",
+    "reliability": "LOW",
+    "used_for": "IIIT classes held at New Teaching Block"
+  },
+  {
+    "source_id": "S09",
+    "title": "What facilities are available on the IIIT Bhopal campus?",
+    "organization": "Careers360 Q&A",
+    "url": "https://www.careers360.com/question-what-facilities-are-available-on-the-iiit-bhopal-campus",
+    "type": "Q&A",
+    "date": "2022-12-22",
+    "reliability": "LOW",
+    "used_for": "NTB shared with IIIT; SBI, dispensary, canteen, post office"
+  },
+  {
+    "source_id": "S10",
+    "title": "What are facilities available in MANIT Bhopal?",
+    "organization": "Careers360 Q&A",
+    "url": "https://www.careers360.com/question-what-are-facilities-available-in-manit-bhopal",
+    "type": "Q&A",
+    "date": "n/a",
+    "reliability": "LOW",
+    "used_for": "CoEs (AI, Smart Manufacturing, Water, Cable Technology); CCF, CRF, Data Center; ~12 hostels"
+  },
+  {
+    "source_id": "S11",
+    "title": "Maulana Azad National Institute of Technology",
+    "organization": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Maulana_Azad_National_Institute_of_Technology",
+    "type": "Encyclopedia",
+    "date": "accessed 2026-10",
+    "reliability": "LOW",
+    "used_for": "Auditorium 1000; sports complex; Lotus Lake & Boat Club; guest house; school; bank/ATM; post office"
+  },
+  {
+    "source_id": "S12",
+    "title": "MANIT Bhopal: Facilities",
+    "organization": "AglaSem",
+    "url": "https://institutes.aglasem.com/manit-bhopal-facilities/",
+    "type": "Education site",
+    "date": "2019-12-25",
+    "reliability": "LOW",
+    "used_for": "Auditorium ~800; dispensary; library; sports complex"
+  },
+  {
+    "source_id": "S13",
+    "title": "IIIT Bhopal (getmyuni)",
+    "organization": "getmyuni",
+    "url": "https://getmyuni.com/college/indian-institute-of-information-technology-iiit-bhopal",
+    "type": "College listing",
+    "date": "accessed 2026-10",
+    "reliability": "LOW",
+    "used_for": "IIIT address: Room No TC 102, New Teaching Block"
+  },
+  {
+    "source_id": "S14",
+    "title": "Temporary Faculty Position in IIIT Bhopal",
+    "organization": "researchersjob.com",
+    "url": "https://researchersjob.com/temporary-faculty-position/",
+    "type": "Job notice repost",
+    "date": "2020-10",
+    "reliability": "LOW",
+    "used_for": "IIIT contact: Room No TC-105, New Teaching Block"
+  },
+  {
+    "source_id": "S15",
+    "title": "How are the boys hostels alloted for freshers at MANIT Bhopal?",
+    "organization": "Collegedunia Q&A (user-written)",
+    "url": "https://s3.collegedunia.com/qna/question/30929-how-are-the-boys-hostels-alloted-for-freshers-at-manit-bhopal",
+    "type": "Q&A",
+    "date": "2023-11-11",
+    "reliability": "LOW (anecdotal)",
+    "used_for": "Hostel 10 fresher blocks C and D; 4 floors; 32 rooms/floor"
+  },
+  {
+    "source_id": "S16",
+    "title": "IIIT Bhopal Admission Experience",
+    "organization": "GeeksforGeeks (user-written)",
+    "url": "https://www.geeksforgeeks.org/?p=1050962",
+    "type": "Blog",
+    "date": "2023-08-22",
+    "reliability": "LOW (anecdotal)",
+    "used_for": "IIIT confined to part of NTB"
+  },
+  {
+    "source_id": "S17",
+    "title": "MANIT Bhopal Temporary/Faculty recruitment notice (reposted)",
+    "organization": "constructionplacements.com",
+    "url": "https://www.constructionplacements.com/manit-recruitment/",
+    "type": "Job notice repost",
+    "date": "2023-08",
+    "reliability": "LOW",
+    "used_for": "Postal address: Link Road No. 3, Near Kali Mata Mandir, Bhopal 462003"
+  },
+  {
+    "source_id": "S18",
+    "title": "MANIT_Campus_Map_Master_Data_v0_1.xlsx",
+    "organization": "User-supplied",
+    "url": "(none - Sources sheet in file is EMPTY)",
+    "type": "User workbook",
+    "date": "unknown",
+    "reliability": "UNKNOWN provenance; claims 'MANIT official', 'campus base plan', faculty profiles, CPWD tender",
+    "used_for": "Buildings, departments, 15 rooms, library spaces, hostels, hostel ranges. NOT independently verified, except where noted"
+  },
+  {
+    "source_id": "S19",
+    "title": "MANIT Bhopal GIS Dataset v0.2 (gemini-code HTML)",
+    "organization": "User-supplied",
+    "url": "(local file)",
+    "type": "Derived merge",
+    "date": "unknown",
+    "reliability": "Derived; not a primary source",
+    "used_for": "Cross-checked; contradictions listed in Conflicts"
+  },
+  {
+    "source_id": "S20",
+    "title": "Second-Pass Search Report (this conversation)",
+    "organization": "Claude",
+    "url": "(MANIT_Second_Pass_Report.docx)",
+    "type": "Research report",
+    "date": "2026-10",
+    "reliability": "Derived from S01-S06",
+    "used_for": "Tender IDs, leads, limits"
+  }
+]

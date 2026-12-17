@@ -1,0 +1,10 @@
+﻿unit_id,unit_ref,type,location,source_ids,confidence,verification_status,notes
+RES-II-08,II/08,Type II quarter (per number format),colony sector,S02,MEDIUM,VERIFIED (existence),No floor or coordinates
+RES-II-09,II/09,Type II quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-II-11,II/11,Type II quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-III-08,III/08,Type III quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-III-10,III/10,Type III quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-III-12,III/12,Type III quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-III-14,III/14,Type III quarter,colony sector,S02,MEDIUM,VERIFIED (existence),
+RES-VIII-xx,"3 units, numbers NOT FOUND",Type VIII quarters,NOT FOUND,S05,LOW,PARTIALLY_VERIFIED,Renovation tender title only
+RES-TOTAL,368 staff quarters (2011-12),aggregate,campus,S06,MEDIUM,VERIFIED (historical),Individual numbering not available

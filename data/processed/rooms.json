@@ -1,0 +1,274 @@
+[
+  {
+    "room_id": "ROOM-CH-201",
+    "building_id": null,
+    "building_as_sourced": "Chemical Engineering Dept",
+    "floor": null,
+    "room_number": "CH-201",
+    "room_name": null,
+    "room_type": "Room (venue)",
+    "department": "Chemical Engineering",
+    "person": null,
+    "evidence": "Venue named in a public document",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Floor/wing not stated; do not infer from number"
+  },
+  {
+    "room_id": "ROOM-CH-207",
+    "building_id": null,
+    "building_as_sourced": "Chemical Engineering Dept",
+    "floor": null,
+    "room_number": "CH-207",
+    "room_name": null,
+    "room_type": "Faculty Office",
+    "department": "Chemical Engineering",
+    "person": "NOT FOUND (name not in v0.1)",
+    "evidence": "Faculty profile gives 'Room CH207'",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Add faculty name + profile URL"
+  },
+  {
+    "room_id": "ROOM-B-308",
+    "building_id": "MANIT-B08",
+    "building_as_sourced": "CSE Department, B-Block",
+    "floor": "2nd Floor (as stated)",
+    "room_number": "B-308",
+    "room_name": null,
+    "room_type": "Faculty Office",
+    "department": "Computer Science & Engineering",
+    "person": "NOT FOUND (name not in v0.1)",
+    "evidence": "Public faculty profile",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Add faculty name + profile URL"
+  },
+  {
+    "room_id": "ROOM-EE-322",
+    "building_id": null,
+    "building_as_sourced": "Electrical Engineering Dept",
+    "floor": null,
+    "room_number": "EE 322",
+    "room_name": null,
+    "room_type": "Faculty Office",
+    "department": "Electrical Engineering",
+    "person": "NOT FOUND (name not in v0.1)",
+    "evidence": "Public faculty profile",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Add faculty name + profile URL"
+  },
+  {
+    "room_id": "ROOM-F-206",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": null,
+    "room_number": "F-206",
+    "room_name": null,
+    "room_type": "Room",
+    "department": "Electronics (label needs verification)",
+    "person": null,
+    "evidence": "CPWD tender names room F-206",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Purpose unknown"
+  },
+  {
+    "room_id": "ROOM-F-207",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": null,
+    "room_number": "F-207",
+    "room_name": null,
+    "room_type": "Room",
+    "department": "Electronics (label needs verification)",
+    "person": null,
+    "evidence": "CPWD tender names room F-207",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-F-208",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": null,
+    "room_number": "F-208",
+    "room_name": null,
+    "room_type": "Room",
+    "department": "Electronics (label needs verification)",
+    "person": null,
+    "evidence": "CPWD tender names room F-208",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-G1",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": "Ground (as stated)",
+    "room_number": "G1",
+    "room_name": null,
+    "room_type": "Classroom",
+    "department": "UNKNOWN",
+    "person": null,
+    "evidence": "CPWD tender names G1",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-G2",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": "Ground (as stated)",
+    "room_number": "G2",
+    "room_name": null,
+    "room_type": "Classroom",
+    "department": "UNKNOWN",
+    "person": null,
+    "evidence": "CPWD tender names G2",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-G3",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": "Ground (as stated)",
+    "room_number": "G3",
+    "room_name": null,
+    "room_type": "Classroom",
+    "department": "UNKNOWN",
+    "person": null,
+    "evidence": "CPWD tender names G3",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-G4",
+    "building_id": "MANIT-P02",
+    "building_as_sourced": "Institutional Building (unconfirmed)",
+    "floor": "Ground (as stated)",
+    "room_number": "G4",
+    "room_name": null,
+    "room_type": "Classroom",
+    "department": "UNKNOWN",
+    "person": null,
+    "evidence": "CPWD tender names G4",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "MODERATE",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Dropped from v0.2 HTML; restored"
+  },
+  {
+    "room_id": "ROOM-TB-201",
+    "building_id": "MANIT-B07",
+    "building_as_sourced": "New Teaching Block",
+    "floor": "1st Floor (as stated)",
+    "room_number": "TB-201",
+    "room_name": null,
+    "room_type": "Office",
+    "department": "IIIT Bhopal / teaching",
+    "person": null,
+    "evidence": "Public IIIT address",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Not re-found in my searches"
+  },
+  {
+    "room_id": "ROOM-TC-102",
+    "building_id": "MANIT-B07",
+    "building_as_sourced": "New Teaching Block",
+    "floor": null,
+    "room_number": "TC-102",
+    "room_name": "IIIT Bhopal office",
+    "room_type": "Office",
+    "department": "IIIT Bhopal",
+    "person": null,
+    "evidence": "Listed as IIIT Bhopal address: 'Room No TC 102, New Teaching Block'",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "v01_claimed_confidence": "LOW",
+    "source_ids": [
+      "S13",
+      "S18"
+    ],
+    "notes": "v0.1 said 'likely teaching space' - speculation removed"
+  },
+  {
+    "room_id": "ROOM-TC-105",
+    "building_id": "MANIT-B07",
+    "building_as_sourced": "New Teaching Block",
+    "floor": null,
+    "room_number": "TC-105",
+    "room_name": "IIIT Bhopal contact room",
+    "room_type": "Office",
+    "department": "IIIT Bhopal",
+    "person": null,
+    "evidence": "2020 IIIT job notice gives contact 'Room No TC-105, New Teaching Block'",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "v01_claimed_confidence": "LOW",
+    "source_ids": [
+      "S14",
+      "S18"
+    ],
+    "notes": "v0.1 said 'Research/Academic'; source seen says IIIT Bhopal contact"
+  },
+  {
+    "room_id": "ROOM-TC-208",
+    "building_id": "MANIT-B07",
+    "building_as_sourced": "New Teaching Block",
+    "floor": "1st Floor (as stated)",
+    "room_number": "TC-208",
+    "room_name": "Conference Room",
+    "room_type": "Conference Room",
+    "department": "IIIT Bhopal",
+    "person": null,
+    "evidence": "IIIT admission notice calls it Conference Room",
+    "verification_status": "UNVERIFIED",
+    "v01_claimed_confidence": "HIGH",
+    "source_ids": [
+      "S18"
+    ],
+    "notes": "Not re-found in my searches"
+  }
+]

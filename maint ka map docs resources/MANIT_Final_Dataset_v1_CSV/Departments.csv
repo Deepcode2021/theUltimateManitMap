@@ -1,0 +1,25 @@
+﻿department_id,name,type,building_id,floor,hod_office_room,dept_office_room,official_url,verification_status,origin,source_ids,notes
+DEP-01,Architecture and Planning,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-02,Biological Science and Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-03,Chemical Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-04,Chemistry,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-05,Civil Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-06,Computer Science and Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-07,Electrical Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-08,Electronics and Communication Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-09,Humanities,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-10,Management Studies,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-11,Materials and Metallurgical Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-12,"Mathematics, Bioinformatics and Computer Application",Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-13,Mechanical Engineering,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+DEP-14,Physics,Academic,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-01,Energy Centre,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-02,Centre of Excellence in Water Management,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-03,Centre of Excellence in Product Design and Smart Manufacturing,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-04,Central Computing Facility,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-05,ROLTA Incubation Centre,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,v0.1,S18,
+CTR-06,Central Research Facility (CRF),Centre,MANIT-B07 (per v0.1; NTB),NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,PARTIALLY_VERIFIED,S10 + v0.1,S10;S18,Existence from S10; NTB location from v0.1 only
+CTR-07,Centre of Excellence in Artificial Intelligence,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,S10 (new),S10,Named in a secondary source but absent from v0.1 - confirm on manit.ac.in
+CTR-08,Centre of Excellence in Cable Technology,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,S10 (new),S10,Named in a secondary source but absent from v0.1 - confirm on manit.ac.in
+CTR-09,Data Center,Centre,UNRESOLVED,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,UNVERIFIED,S10 (new),S10,Named in a secondary source; may be part of CCF
+ORG-01,IIIT Bhopal (hosted at MANIT),External institute,MANIT-B07,NOT FOUND,NOT FOUND,NOT FOUND,NOT FOUND,PARTIALLY_VERIFIED,S08;S09;S13;S14;S16,S08;S09;S13;S14;S16,"Separate institute using part of NTB; rooms TC-102, TC-105"

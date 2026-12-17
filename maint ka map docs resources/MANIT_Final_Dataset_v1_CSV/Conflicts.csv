@@ -1,0 +1,17 @@
+﻿conflict_id,topic,values_by_source,resolution_in_this_dataset
+CF01,Campus hostel count,"S06: 11 (8 boys, 3 girls) in 2011-12; S07 circular lists hostels 1-10; S10 'around twelve'; v0.1: 12 (H01-H12)","Resolved by time: 12 is current per v0.1, 11 is 2011-12. Not independently confirmed for today"
+CF02,Auditorium capacity,S11 Wikipedia: 1000; S12 AglaSem: ~800,UNRESOLVED - measure/seat count on site; store both
+CF03,Hostel 9 type,v0.1 Buildings: boys hostel; v0.1 ranges: Type IV/VIII/bachelor quarters; v0.2: gender Unknown; S07: for NRI students,UNRESOLVED - treat as hostel/quarters hybrid until verified
+CF04,Hostel 7 range counts vs published counts,Block A 24=24; B 24=24; C computed 52 vs published 50; D double computed 138 vs 136; D single 42=42; E computed 84 vs published 94,UNRESOLVED - see Hostel_Room_Ranges col G
+CF05,Hostel 12 range counts,Computed A 75/B 72/C 76/D 72 (total 295) vs published 73/74/74/74 (total 295),"Totals match, block split does not; UNRESOLVED"
+CF06,H07 numbering overlap,Block D singles 70001-70014 and block E 70001-70028 share numbers,Key by hostel+block+room
+CF07,NTB floor count,v0.2 'G+1 (Min)'; v0.1 only labels two rooms '1st Floor'; no source states count,Stored as REQUIRES VERIFICATION
+CF08,Hostel 1/2 allocation confidence,v0.2 gave HIGH citing PaGaLGuY/Tender; those are LOW/secondary,Downgraded to LOW + HISTORICAL
+CF09,First-year hostels,"S07 (~2014): Hostels 1-3; S15 (2023): Hostel 10 Blocks C, D",Allocation changes by year - not a spatial fact; store as historical only
+CF10,6 x 250-seat classroom complex,v0.2: 'Planned'; tender title gives no status,Status UNKNOWN; provisional ID MANIT-P03
+CF11,ID schemes,"v0.2 used BLD-NTB, BLD-LRC, BLD-NEW; v0.1 uses MANIT-B07 (NTB), MANIT-B06 (LRC)",v0.1 IDs adopted; provisional IDs use MANIT-P##
+CF12,v0.2 omitted v0.1 data,"v0.2 HTML dropped rooms F-207, F-208, G1-G4, TC-102, TC-105, TC-208, the library plan, Hostel 12 and Hostel 9 ranges",All restored in this dataset
+CF13,TC-105 description,v0.1: 'Research/Academic' (paper address); S14: IIIT Bhopal contact room,"Recorded as IIIT Bhopal office, LOW"
+CF14,Campus boundary source,v0.2 table cites compendium as boundary_source,S06 gives area only; boundary = NOT FOUND
+CF15,Guest house,v0.1: 'VIP Guest House'; S11: 'Faculty Guest House',UNRESOLVED - may be two buildings
+CF16,Unit list,v0.1 has no CoE for AI or Cable Technology; S10 names both,"Added as CTR-07/08, UNVERIFIED"

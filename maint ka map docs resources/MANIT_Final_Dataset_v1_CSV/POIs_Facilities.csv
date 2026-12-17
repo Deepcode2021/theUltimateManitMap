@@ -1,0 +1,13 @@
+﻿poi_id,name,type,building_id,latitude/longitude,source_ids,note
+POI-01,Radhakrishnan Auditorium,Auditorium,MANIT-B02,NOT FOUND,S11;S12,capacity conflict (1000 vs ~800)
+POI-02,Dispensary,Medical,MANIT-B05,NOT FOUND,S09;S12,Free for students/staff per S12
+POI-03,"Sports complex (indoor games, badminton, TT, chess, meditation hall)",Sports,MANIT-B24,NOT FOUND,S11;S12,
+POI-04,Central Library / LRC,Library,MANIT-B06,NOT FOUND,S12;S11,
+POI-05,State Bank of India branch + ATM,Bank/ATM,NOT FOUND,NOT FOUND,S09;S10;S11,Location on campus not found
+POI-06,Post office,Post,NOT FOUND,NOT FOUND,S09;S11,Location not found
+POI-07,Canteen / cafeteria,Food,MANIT-B02 (v0.1 says canteen is with auditorium),NOT FOUND,S09;S18,Others not located
+POI-08,Shopping complex,Commercial,NOT FOUND,NOT FOUND,S11,Cooperative Store is B40 per v0.1 - may differ
+POI-09,Lotus Lake and MANIT Boat Club,Recreation,NOT FOUND,NOT FOUND,S11,Secondary only
+POI-10,Temple,Religious,MANIT-B49,NOT FOUND,S18,
+POI-11,Government Primary School,Education,MANIT-B23,NOT FOUND,S11;S18,
+POI-12,Guest house (faculty/VIP),Accommodation,MANIT-B10,NOT FOUND,S11;S18,May be two different buildings

@@ -1,0 +1,14 @@
+﻿building / scope,missing,search_performed,result,best_next_source
+MANIT-B07 NTB,"Floor count, floor names, all room numbers except 4, stairs, lifts, toilets, corridors, entrances",Generic + NTB queries; room-number queries,Only IIIT contact rooms TC-102/TC-105 corroborated,CPWD EE-I Bhopal drawings; field survey
+MANIT-B06 LRC,"Floor plan source document, stairs, lifts, entrances, room numbers",Not searched individually; v0.1 has a text-only space list,"Spaces listed, no geometry or access points",Library office plan; field survey
+MANIT-B01 Main Building,"Everything (floors, offices, Director/Registrar/Dean rooms)",Not searched individually,NOT FOUND,Telephone Directory PDF (open manually); survey
+Department blocks (B04) and all 14 departments,"Building, floors, HOD office, dept office, faculty rooms, labs, classrooms",Faculty room-number query,"Only CH-201, CH-207, B-308, EE 322 (from v0.1)",Each department's faculty page; survey
+Labs (all),Lab numbers/names,Not searched individually,NOT FOUND,Department lab pages; annual reports
+"Hostels 1-6, 8, 10, 11","Blocks, floors, room ranges, warden/common rooms, stairs",Hostel tender and numbering queries,NOT FOUND (only S15 anecdote for H10),Chief Warden; Hostel 1/2 CPWD tender BoQ; hostel page
+"Hostels 7, 9, 12",Verification of v0.1 ranges; floors; stairs,Not verified,Range counts disagree with published counts,Official MANIT hostel page; Chief Warden
+"Auditorium, sports complex, dispensary, workshop, guest house","Rooms, floors, entrances",Facilities query,Existence only,Survey
+All buildings,"Latitude/longitude, footprint, OSM IDs",Not searched successfully,NOT FOUND,Overpass Turbo query by you; satellite digitising
+Campus,"Boundary, gates, roads, paths",Not searched successfully,NOT FOUND,OSM; survey
+All buildings,"Staircase, lift, entrance, toilet, corridor data",All queries,NOT FOUND (except 2 LRC restrooms in v0.1),Field survey
+v0.1 workbook,Source URLs for every row (Sources sheet is empty),n/a,Cannot verify provenance,You: supply the URL/page for each row
+Faculty,"Names for rooms CH-207, B-308, EE 322",n/a,NOT in v0.1,Faculty profile pages

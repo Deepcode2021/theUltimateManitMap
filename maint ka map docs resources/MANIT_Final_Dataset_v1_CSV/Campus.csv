@@ -1,0 +1,14 @@
+﻿campus_id,attribute,value,as_of,source_id,confidence,verification_status,note
+MANIT-001,official_name,"Maulana Azad National Institute of Technology (MANIT), Bhopal",current,S06; S11,MEDIUM,PARTIALLY_VERIFIED,
+MANIT-001,former_names,"Maulana Azad College of Technology (MACT); Regional Engineering College, Bhopal",historical,S11,LOW,PARTIALLY_VERIFIED,
+MANIT-001,established,1960,historical,S06; S11,MEDIUM,VERIFIED,
+MANIT-001,postal_address,"Link Road No. 3, Near Kali Mata Mandir, Bhopal, Madhya Pradesh 462003",current,S17,LOW,PARTIALLY_VERIFIED,From recruitment notice text
+MANIT-001,area_acres,650,2011-12,S06,MEDIUM,PARTIALLY_VERIFIED,Govt compendium; repeated by S11
+MANIT-001,latitude / longitude,NOT FOUND,,,,NOT_FOUND,"No sourced campus centroid. The Overpass query uses an approximate centre (23.2160, 77.4070) that is UNVERIFIED and must not be stored as data"
+MANIT-001,boundary_polygon,NOT FOUND,,,,NOT_FOUND,"S06 gives area only, not a boundary (v0.2 HTML wrongly cited it as boundary_source)"
+MANIT-001,osm_relation_id,NOT FOUND,,,,NOT_FOUND,OSM not searched successfully
+MANIT-001,gates_and_entrances,NOT FOUND,,,,NOT_FOUND,
+MANIT-001,hostels_count,"11 (8 boys, 3 girls)",2011-12 HISTORICAL,S06,MEDIUM,VERIFIED,Current count is 12 per v0.1 (see Hostels); do not mix
+MANIT-001,hostel_intake,"1840 total (1465 boys, 375 girls); residing 1765",2011-12 HISTORICAL,S06,MEDIUM,VERIFIED,
+MANIT-001,students_total,"4021 (3357 male, 664 female)",2011-12 HISTORICAL,S06,MEDIUM,VERIFIED,
+MANIT-001,staff_quarters,"368 (177 teaching, 191 non-teaching)",2011-12 HISTORICAL,S06,MEDIUM,VERIFIED,
